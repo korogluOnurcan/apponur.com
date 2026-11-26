@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-26T08:13:16Z",
+ "checkedAt": "2026-11-26T21:28:57Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -168,8 +168,7 @@
    "delegate": null,
    "governor": {
     "name": "Kay Ivey",
-    "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-Governor-Kay-Ivey%20%28cropped%202%29.jpg?width=320"
+    "party": "Republican"
    },
    "name": "Alabama",
    "representatives": [
@@ -361,7 +360,7 @@
    "governor": {
     "name": "Gavin Newsom",
     "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20of%20California%20Gavin%20Newsom%20%28cropped%203x4%29.jpg?width=320"
+    "photo": "https://governors.library.ca.gov/images/governors/photos/gnewsom.jpg"
    },
    "name": "California",
    "representatives": [
@@ -696,8 +695,7 @@
    "delegate": null,
    "governor": {
     "name": "Jared Polis",
-    "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jared%20Polis%20official%20photo.jpg?width=320"
+    "party": "Democratic"
    },
    "name": "Colorado",
    "representatives": [
@@ -865,8 +863,7 @@
    "delegate": null,
    "governor": {
     "name": "Ron DeSantis",
-    "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ron%20DeSantis%20113th%20Congress.jpg?width=320"
+    "party": "Republican"
    },
    "name": "Florida",
    "representatives": [
@@ -1056,7 +1053,7 @@
    "governor": {
     "name": "Brian P. Kemp",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Kemp%20portrait%2C%202024%20%28cropped%29%20%28cropped%29.jpg?width=320"
+    "photo": "https://gov.georgia.gov/sites/gov.georgia.gov/files/styles/flexheight/public/2022-06/Headshot%202022.JPG?itok=KYKoui1E"
    },
    "name": "Georgia",
    "representatives": [
@@ -1487,7 +1484,7 @@
    "governor": {
     "name": "Laura Kelly",
     "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Laura%20Kelly%20official%20photo%20%28cropped%29.jpg?width=320"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Laura_Kelly_official_photo.jpg/960px-Laura_Kelly_official_photo.jpg"
    },
    "name": "Kansas",
    "representatives": [
@@ -1804,8 +1801,7 @@
    "delegate": null,
    "governor": {
     "name": "Janet T. Mills",
-    "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Maine%20congressional%20delegation%20meets%20with%20Gov%20Janet%20Mills%20%28cropped%29.jpg?width=320"
+    "party": "Democratic"
    },
    "name": "Maine",
    "representatives": [
@@ -1840,8 +1836,7 @@
    "delegate": null,
    "governor": {
     "name": "Gretchen Whitmer",
-    "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Gretchen%20Whitmer%20%28cropped%29.jpg?width=320"
+    "party": "Democratic"
    },
    "name": "Michigan",
    "representatives": [
@@ -2482,8 +2477,7 @@
    "delegate": null,
    "governor": {
     "name": "Michelle Lujan Grisham",
-    "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Lujan%20Grisham%20official%20photo.jpg?width=320"
+    "party": "Democratic"
    },
    "name": "New Mexico",
    "representatives": [
@@ -2525,7 +2519,7 @@
    "governor": {
     "name": "Joe Lombardo",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonathan%20Carrington%20receives%20certificate%20from%20Joseph%20Lombardo%20%28cropped%29.jpg?width=320"
+    "photo": "https://gov.nv.gov/uploadedImages/gov2022nvgov/content/AboutUs/Governor%20Joe%20Lombardo_Official%20Photo_600px.jpg"
    },
    "name": "Nevada",
    "representatives": [
@@ -2753,7 +2747,7 @@
    "governor": {
     "name": "Mike DeWine",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gov-Mike-DeWine.jpg?width=320"
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Gov-Mike-DeWine.jpg/960px-Gov-Mike-DeWine.jpg"
    },
    "name": "Ohio",
    "representatives": [
@@ -2867,7 +2861,7 @@
    "governor": {
     "name": "J. Kevin Stitt",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Stitt%202020.jpg?width=320"
+    "photo": "https://oklahoma.gov/content/dam/ok/en/governor/images/gov-stitt-official-photo.jpg"
    },
    "name": "Oklahoma",
    "representatives": [
@@ -3106,7 +3100,7 @@
    "governor": {
     "name": "Dan McKee",
     "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/RI%20Governor%20Daniel%20McKee.jpg?width=320"
+    "photo": "https://governor.ri.gov/sites/g/files/xkgbur236/files/styles/max_1300x1300/public/2021-08/Gov.%20Dan%20Mckee%20Headshot%20July%202021_1.jpg?itok=W6R-LV-G"
    },
    "name": "Rhode Island",
    "representatives": [
@@ -3142,7 +3136,7 @@
    "governor": {
     "name": "Henry McMaster",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SC%20Governor%20Henry%20McMaster%202019%20%28cropped%29.jpg?width=320"
+    "photo": "https://governor.sc.gov/sites/governor/files/Documents/Images/newsImage_0.jpg"
    },
    "name": "South Carolina",
    "representatives": [
@@ -3237,8 +3231,7 @@
    "delegate": null,
    "governor": {
     "name": "Bill Lee",
-    "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hob%20Nob%20on%20the%20State%20Line%20with%20Tennessee%20Governor%20Bill%20Lee%2C%20Bristol%20%28cropped%29.2.jpg?width=320"
+    "party": "Republican"
    },
    "name": "Tennessee",
    "representatives": [
@@ -3316,7 +3309,7 @@
    "governor": {
     "name": "Greg Abbott",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Greg%20Abbott%20at%20NASA%202024%20%28cropped%29.jpg?width=320"
+    "photo": "https://gov.texas.gov/uploads/images/general/2015-GovernorAbbott-Portrait.jpg"
    },
    "name": "Texas",
    "representatives": [
@@ -3818,7 +3811,7 @@
    "governor": {
     "name": "Tony Evers",
     "party": "Democratic",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony%20Evers%20-%202022%20%28crop%29.jpg?width=320"
+    "photo": "https://evers.wi.gov/PublishingImages/Pages/About_Tony/Governor.png"
    },
    "name": "Wisconsin",
    "representatives": [
@@ -3926,7 +3919,7 @@
    "governor": {
     "name": "Mark Gordon",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Wyoming%20Governor%20Mark%20Gordon%20expands%20partnership%20with%20Tunisia%20to%20enhance%20agriculture%20and%20civil%20protection%20%284%29%20%28cropped%29.jpg?width=320"
+    "photo": "https://governor.wyo.gov/assets/markgordon-B8-zFG2R.jpg"
    },
    "name": "Wyoming",
    "representatives": [
