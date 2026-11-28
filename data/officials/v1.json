@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-28T07:44:25Z",
+ "checkedAt": "2026-11-28T19:59:21Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -3308,8 +3308,7 @@
    "delegate": null,
    "governor": {
     "name": "Greg Abbott",
-    "party": "Republican",
-    "photo": "https://gov.texas.gov/uploads/images/general/2015-GovernorAbbott-Portrait.jpg"
+    "party": "Republican"
    },
    "name": "Texas",
    "representatives": [
