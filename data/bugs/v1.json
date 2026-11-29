@@ -1,4 +1,36 @@
 {
   "updated": "2026-11-29",
-  "bugs": []
+  "bugs": [
+    {
+      "id": 1,
+      "status": "fixed",
+      "en": "A wrong answer made the phone vibrate the same way as a right answer.",
+      "es": "Una respuesta incorrecta hacía vibrar el teléfono igual que una respuesta correcta.",
+      "platforms": [
+        "ios"
+      ],
+      "apps": [
+        "en",
+        "es"
+      ],
+      "reported": "2026-11-22",
+      "fixed": "2026-11-22",
+      "fixed_in": "4.1"
+    },
+    {
+      "id": 2,
+      "status": "fixed",
+      "en": "In the 2008 tests, the question “If both the President and the Vice President can no longer serve, who becomes President?” had a 65/20 star (*) it shouldn't have.",
+      "es": "En los exámenes de 2008, la pregunta “If both the President and the Vice President can no longer serve, who becomes President?” tenía una estrella 65/20 (*) que no le correspondía.",
+      "platforms": [
+        "ios"
+      ],
+      "apps": [
+        "en"
+      ],
+      "reported": "2026-11-22",
+      "fixed": "2026-11-22",
+      "fixed_in": "4.1"
+    }
+  ]
 }
