@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Hidden page: opened only from the apps (Contact Us › Bug Reward). Nothing on the site links here,
+     and it is left out of sitemap.xml on purpose. The list comes from /data/bugs/v1.json, which
+     .github/scripts/bugs.py edits. -->
+<title>Known bugs | Apponur</title>
+<meta name="title-en" content="Known bugs | Apponur">
+<meta name="title-es" content="Errores conocidos | Apponur">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F6F8FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1729" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico?v=3" sizes="32x32">
+<link rel="icon" href="/assets/brand/favicon.svg?v=3" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+  // The app passes ?theme=dark|light so the page matches the app's own theme setting.
+  (function () {
+    var t = new URLSearchParams(location.search).get("theme");
+    if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
+<script src="/assets/lang.js"></script>
+<style>
+  .kb{max-width:720px;padding:20px 0 80px}
+  .kb h1{font-weight:900;font-size:clamp(32px,6vw,48px);line-height:1.05;letter-spacing:-.035em;margin:0 0 12px}
+  .kb .lead{color:var(--muted);margin:0 0 24px;font-size:18px}
+  .kb .note{display:flex;gap:12px;align-items:flex-start;background:var(--blue-soft);border-radius:16px;padding:16px 18px;margin:0 0 28px;font-size:16px}
+  .kb .note svg{flex:none;width:22px;height:22px;margin-top:2px;color:var(--accent)}
+  .kb .note p{margin:0}
+  .kb .search{position:relative;margin:0 0 8px}
+  .kb .search svg{position:absolute;left:16px;top:50%;width:20px;height:20px;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+  .kb .search input{width:100%;font:500 17px "Libre Franklin",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px 14px 46px;-webkit-appearance:none;appearance:none}
+  .kb .search input:focus{outline:3px solid var(--accent);outline-offset:1px}
+  .kb .search input::placeholder{color:var(--muted)}
+  .kb h2{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;letter-spacing:-.02em;margin:36px 0 6px}
+  .kb h2 .count{font-size:14px;font-weight:700;color:var(--muted);background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:1px 10px;letter-spacing:0}
+  .kb .sub{color:var(--muted);margin:0 0 12px;font-size:15px}
+  .kb ul.list{list-style:none;margin:0;padding:0}
+  .kb ul.list li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 10px}
+  .kb .dot{flex:none;width:12px;height:12px;border-radius:50%;margin-top:7px}
+  .kb .fixing .dot{background:#E8912D;box-shadow:0 0 0 4px rgba(232,145,45,.18)}
+  .kb .fixed .dot{background:#3E9B5B;box-shadow:0 0 0 4px rgba(62,155,91,.18)}
+  .kb .body{min-width:0;flex:1}
+  .kb .title{font-weight:700;overflow-wrap:anywhere}
+  .kb .meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px;color:var(--muted);font-size:14px}
+  .kb .tag{font-weight:700;font-size:12px;letter-spacing:.04em;text-transform:uppercase;border:1.5px solid var(--line);border-radius:999px;padding:1px 8px}
+  .kb .fixed .ver{font-weight:700;color:#2E7D47}
+  :root[data-theme="dark"] .kb .fixed .ver{color:#7FD39A}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .kb .fixed .ver{color:#7FD39A}}
+  .kb .empty{color:var(--muted);background:var(--card);border:1.5px dashed var(--line);border-radius:16px;padding:18px;margin:0}
+  .kb .kb-msg{color:var(--muted);margin:24px 0 0}
+  .kb .report{border:1.5px solid var(--line);background:var(--card);border-radius:20px;padding:22px 24px;margin:40px 0 0}
+  .kb .report h2{margin:0 0 6px;font-size:20px}
+  .kb .report p{margin:0 0 6px;color:var(--muted)}
+  .kb .report .mail{font-weight:800;font-size:20px;text-decoration:none;border-bottom:3px solid var(--red);overflow-wrap:anywhere}
+  .kb .updated{color:var(--muted);font-size:14px;margin:28px 0 0}
+  .kb [hidden]{display:none!important}
+  .kb-foot{border-top:1.5px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--muted)}
+  .kb-foot p{margin:0;max-width:74ch}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/" data-href-en="/" data-href-es="/es/" aria-label="Apponur"><img class="brand-mark" src="/assets/brand/mark.svg" alt="" width="25" height="44"><span class="brand-text"><span class="brand-name">Apponur</span><span class="brand-orn" aria-hidden="true"><i></i><b></b><i></i></span><span class="brand-tag" data-en="Your key to U.S. citizenship" data-es="Tu llave a la ciudadanía">Your key to U.S. citizenship</span></span></a>
+    <nav aria-label="Language">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="kb" id="main">
+    <h1 data-en="Known bugs" data-es="Errores conocidos">Known bugs</h1>
+    <p class="lead" data-en="Bugs people have already told us about, and what we're doing about them." data-es="Errores que ya nos han reportado y lo que estamos haciendo con ellos.">Bugs people have already told us about, and what we're doing about them.</p>
+
+    <div class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <p data-en="Check here before you report a bug. If it's already on this list, we know about it and there's no need to report it again. Bugs that are already listed don't qualify for the bug reward." data-es="Revisa aquí antes de reportar un error. Si ya está en esta lista, lo conocemos y no hace falta reportarlo de nuevo. Los errores que ya están en la lista no califican para la recompensa por errores.">Check here before you report a bug. If it's already on this list, we know about it and there's no need to report it again. Bugs that are already listed don't qualify for the bug reward.</p>
+    </div>
+
+    <label class="search">
+      <span class="sr-only" data-en="Search known bugs" data-es="Buscar errores conocidos">Search known bugs</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search, e.g. audio, flashcards">
+    </label>
+
+    <p class="kb-msg" id="status" data-en="Loading the list…" data-es="Cargando la lista…">Loading the list…</p>
+
+    <section id="fixing" hidden>
+      <h2><span data-en="Being fixed" data-es="En reparación">Being fixed</span> <span class="count" id="fixing-count">0</span></h2>
+      <p class="sub" data-en="We know about these and are working on a fix." data-es="Ya los conocemos y estamos trabajando en la solución.">We know about these and are working on a fix.</p>
+      <ul class="list" id="fixing-list"></ul>
+      <p class="empty" id="fixing-empty" hidden></p>
+    </section>
+
+    <section id="fixed" hidden>
+      <h2><span data-en="Fixed" data-es="Solucionados">Fixed</span> <span class="count" id="fixed-count">0</span></h2>
+      <p class="sub" data-en="Still seeing one of these? Update the app to the version shown." data-es="¿Todavía ves alguno? Actualiza la app a la versión indicada.">Still seeing one of these? Update the app to the version shown.</p>
+      <ul class="list" id="fixed-list"></ul>
+      <p class="empty" id="fixed-empty" hidden></p>
+    </section>
+
+    <div class="report">
+      <h2 data-en="Not on the list?" data-es="¿No está en la lista?">Not on the list?</h2>
+      <p data-en="Report it from the app: Settings › Contact Us › Report a problem. Or email us:" data-es="Repórtalo desde la app: Ajustes › Contáctanos › Reportar un problema. O escríbenos:">Report it from the app: Settings › Contact Us › Report a problem. Or email us:</p>
+      <a class="mail" href="mailto:support@apponur.com?subject=Bug%20report">support@apponur.com</a>
+    </div>
+
+    <p class="updated" id="updated" hidden></p>
+  </main>
+
+  <footer class="kb-foot">
+    <p data-en="Apponur is an independent developer. Our apps are not affiliated with or endorsed by USCIS or any government agency." data-es="Apponur es un desarrollador independiente. Nuestras apps no están afiliadas ni respaldadas por USCIS ni por ninguna agencia del gobierno.">Apponur is an independent developer. Our apps are not affiliated with or endorsed by USCIS or any government agency.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var T = {
+    en: {
+      placeholder: "Search, e.g. audio, flashcards",
+      failed: "The list couldn't be loaded. Check your connection and try again.",
+      noneFixing: "Nothing is being fixed right now.",
+      noneFixed: "No fixes listed yet.",
+      noMatch: "No known bug matches your search. If you found a new one, please report it.",
+      reported: "Reported",
+      fixedIn: "Fixed in version",
+      fixedSoon: "Fixed, coming in the next update",
+      updated: "List updated",
+      ios: "iPhone", android: "Android",
+      appEn: "English app", appEs: "Spanish app"
+    },
+    es: {
+      placeholder: "Buscar, p. ej. audio, tarjetas",
+      failed: "No se pudo cargar la lista. Revisa tu conexión e inténtalo de nuevo.",
+      noneFixing: "No hay nada en reparación ahora mismo.",
+      noneFixed: "Todavía no hay soluciones en la lista.",
+      noMatch: "Ningún error conocido coincide con tu búsqueda. Si encontraste uno nuevo, repórtalo.",
+      reported: "Reportado",
+      fixedIn: "Solucionado en la versión",
+      fixedSoon: "Solucionado, llega en la próxima actualización",
+      updated: "Lista actualizada",
+      ios: "iPhone", android: "Android",
+      appEn: "App en inglés", appEs: "App en español"
+    }
+  };
+
+  var data = null, failed = false;
+  var $ = function (id) { return document.getElementById(id); };
+  var lang = function () { return document.documentElement.lang === "es" ? "es" : "en"; };
+
+  function fold(s) {
+    return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  }
+
+  function date(iso) {
+    if (!iso) return "";
+    var d = new Date(iso + "T12:00:00");
+    if (isNaN(d)) return iso;
+    return d.toLocaleDateString(lang() === "es" ? "es-US" : "en-US", { year: "numeric", month: "short", day: "numeric" });
+  }
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function item(b, t, l) {
+    var li = el("li", b.status === "fixed" ? "fixed" : "fixing");
+    li.appendChild(el("span", "dot"));
+    var body = el("div", "body");
+    body.appendChild(el("div", "title", (l === "es" && b.es) ? b.es : b.en));
+    var meta = el("div", "meta");
+    var p = b.platforms || [];
+    if (p.length === 1) meta.appendChild(el("span", "tag", t[p[0]] || p[0]));
+    var a = b.apps || [];
+    if (a.length === 1) meta.appendChild(el("span", "tag", a[0] === "es" ? t.appEs : t.appEn));
+    if (b.status === "fixed") {
+      meta.appendChild(el("span", "ver", b.fixed_in ? t.fixedIn + " " + b.fixed_in : t.fixedSoon));
+    } else if (b.reported) {
+      meta.appendChild(el("span", null, t.reported + " " + date(b.reported)));
+    }
+    body.appendChild(meta);
+    li.appendChild(body);
+    return li;
+  }
+
+  function fill(kind, bugs, query, t, l) {
+    var list = $(kind + "-list"), empty = $(kind + "-empty");
+    list.textContent = "";
+    var shown = bugs.filter(function (b) {
+      return !query || fold(b.en + " " + (b.es || "")).indexOf(query) !== -1;
+    });
+    shown.forEach(function (b) { list.appendChild(item(b, t, l)); });
+    $(kind + "-count").textContent = shown.length;
+    empty.hidden = shown.length > 0 || !!query;
+    empty.textContent = kind === "fixing" ? t.noneFixing : t.noneFixed;
+    $(kind).hidden = !!query && shown.length === 0;
+    return shown.length;
+  }
+
+  function render() {
+    var l = lang(), t = T[l];
+    $("q").placeholder = t.placeholder;
+    if (failed) { $("status").textContent = t.failed; $("status").hidden = false; return; }
+    if (!data) return;
+
+    var bugs = Array.isArray(data.bugs) ? data.bugs : [];
+    // Newest first: fixing by report date, fixed by fix date.
+    var fixing = bugs.filter(function (b) { return b.status !== "fixed"; })
+      .sort(function (a, b) { return (b.reported || "").localeCompare(a.reported || "") || b.id - a.id; });
+    var fixed = bugs.filter(function (b) { return b.status === "fixed"; })
+      .sort(function (a, b) { return (b.fixed || "").localeCompare(a.fixed || "") || b.id - a.id; });
+
+    var query = fold($("q").value.trim());
+    var n = fill("fixing", fixing, query, t, l) + fill("fixed", fixed, query, t, l);
+
+    $("status").hidden = !(query && n === 0);
+    $("status").textContent = t.noMatch;
+
+    if (data.updated) {
+      $("updated").textContent = t.updated + ": " + date(data.updated);
+      $("updated").hidden = false;
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    // lang.js switches <html lang>; redraw the list in the new language.
+    new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+    $("q").addEventListener("input", render);
+
+    fetch("/data/bugs/v1.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (json) { data = json; render(); })
+      .catch(function () { failed = true; render(); });
+  });
+})();
+</script>
+</body>
+</html>
