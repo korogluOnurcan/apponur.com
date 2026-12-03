@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T02:19:24Z",
+ "checkedAt": "2026-12-03T07:11:23Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -38,7 +38,7 @@
    "legislators"
   ]
  },
- "generatedAt": "2026-11-18T12:42:58Z",
+ "generatedAt": "2026-12-03T07:11:23Z",
  "national": {
   "chiefJustice": {
    "answers": [
@@ -2867,9 +2867,9 @@
    "representatives": [
     {
      "district": 1,
-     "name": "Kevin Hern",
+     "name": "Mark Tedford",
      "party": "Republican",
-     "photo": "https://www.congress.gov/img/member/h001082_200.jpg"
+     "photo": "https://www.congress.gov/img/member/6b0f1b16534cdaf097b19d65_200.jpg"
     },
     {
      "district": 2,
