@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T01:57:36Z",
+ "checkedAt": "2026-12-08T18:18:35Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -359,8 +359,7 @@
    "delegate": null,
    "governor": {
     "name": "Gavin Newsom",
-    "party": "Democratic",
-    "photo": "https://governors.library.ca.gov/images/governors/photos/gnewsom.jpg"
+    "party": "Democratic"
    },
    "name": "California",
    "representatives": [
