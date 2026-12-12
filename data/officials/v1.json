@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T15:00:12Z",
+ "checkedAt": "2026-12-12T09:31:18Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -38,7 +38,7 @@
    "legislators"
   ]
  },
- "generatedAt": "2026-12-03T07:11:23Z",
+ "generatedAt": "2026-12-12T09:31:18Z",
  "national": {
   "chiefJustice": {
    "answers": [
@@ -2902,8 +2902,9 @@
      "photo": "https://www.congress.gov/img/member/l000575_200.jpg"
     },
     {
-     "name": "Alan Armstrong",
-     "party": "Republican"
+     "name": "Kevin Hern",
+     "party": "Republican",
+     "photo": "https://www.congress.gov/img/member/h001082_200.jpg"
     }
    ]
   },
