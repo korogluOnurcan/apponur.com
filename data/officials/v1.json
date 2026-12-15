@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-14T13:58:47Z",
+ "checkedAt": "2026-12-15T13:54:57Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -2009,7 +2009,7 @@
    "governor": {
     "name": "Mike Kehoe",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Kehoe%20official%20photo.jpg?width=320"
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Kehoe%202025%20%28cropped%29.jpg?width=320"
    },
    "name": "Missouri",
    "representatives": [
@@ -2345,7 +2345,7 @@
    "governor": {
     "name": "Kelly Ayotte",
     "party": "Republican",
-    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelly%20Ayotte%2C%20Official%20Portrait%2C%20112th%20Congress%202.jpg?width=320"
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/NH%20Governor%20Kelly%20Ayotte%20%28December%2011%2C%202025%29.jpg?width=320"
    },
    "name": "New Hampshire",
    "representatives": [
@@ -3810,8 +3810,7 @@
    "delegate": null,
    "governor": {
     "name": "Tony Evers",
-    "party": "Democratic",
-    "photo": "https://evers.wi.gov/PublishingImages/Pages/About_Tony/Governor.png"
+    "party": "Democratic"
    },
    "name": "Wisconsin",
    "representatives": [
