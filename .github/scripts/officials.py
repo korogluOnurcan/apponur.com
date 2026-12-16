@@ -16,7 +16,8 @@ Nothing is published on the word of a single source. Every fact is read from two
   U.S. senators            congress-legislators                  Congress.gov API (Library of Congress);
                                                                  Wikidata when the API can't be reached
   U.S. representatives     Clerk of the House MemberData.xml     congress-legislators or Congress.gov API
-  Governors                Open States (openstates/people)       USA.gov state pages
+  Governors                Open States (openstates/people)       USA.gov state pages; Wikidata and
+                                                                 Wikipedia's list as third and fourth
   Capitals                 fixed table below (they don't change) checked against the previous file
 
 Each person also gets a "photo" URL when one is found: Congress.gov's member photo for senators and
@@ -24,9 +25,15 @@ representatives (the unitedstates/images copy without the Congress.gov API), Wik
 President, Vice President, Chief Justice and governors (Open States' for governors Wikidata has none for).
 Photos are only shown next to the names: a new photo alone doesn't count as a change of the facts.
 
+A source can lag days behind a change, so one slow source doesn't hold a fact back once two others agree:
+a House seat the Clerk lists as vacant is vacant as soon as one more source no longer lists the old member,
+and a governor whose term has ended by the calendar (Open States' dates) is replaced by the person two
+other sources name, sworn in by today.
+
 When the sources disagree, or one can't be reached, the previous value of that fact is kept, the run
 is reported as failed (exit code 1) and GitHub emails the repository owner. A file is never written
 when a check of the whole file fails (wrong number of states, seats, senators...): exit code 2.
+"checkedAt" moves only when every fact was confirmed; "unconfirmed" lists the ones that were not.
 
 Usage:
   python3 officials.py --out data/officials/v1.json [--previous data/officials/v1.json]
@@ -69,6 +76,8 @@ URLS = {
     "speaker": "https://www.speaker.gov/",
     "scotus": "https://www.supremecourt.gov/about/biographies.aspx",
     "wikidata": "https://query.wikidata.org/sparql",
+    "wikipedia_governors": "https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2"
+                           "&prop=wikitext&page=List_of_current_United_States_governors",
     "openstates": "https://codeload.github.com/openstates/people/tar.gz/refs/heads/main",
     "usagov": "https://www.usa.gov/states/{slug}",
     "photos": "https://unitedstates.github.io/images/congress/225x275/{bioguide}.jpg",
@@ -86,6 +95,8 @@ SOURCES = {
     "legislators": {"name": "congress-legislators", "url": "https://github.com/unitedstates/congress-legislators"},
     "openstates": {"name": "Open States", "url": "https://github.com/openstates/people"},
     "wikidata": {"name": "Wikidata", "url": "https://www.wikidata.org"},
+    "wikipedia": {"name": "Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/List_of_current_United_States_governors"},
 }
 
 # The 50 states and D.C., the places the apps let users pick.
@@ -135,7 +146,8 @@ WIKIDATA_OFFICES = {
 }
 
 # Third sources: a missing one doesn't fail the run while the other two agree.
-OPTIONAL_THIRD_SOURCES = {"Congress.gov API", "Wikidata associateJustice", "Wikidata president", "Wikidata vicePresident"}
+OPTIONAL_THIRD_SOURCES = {"Congress.gov API", "Wikidata associateJustice", "Wikidata president", "Wikidata vicePresident",
+                          "Wikidata governors", "Wikipedia governors"}
 
 NAME_SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
 
@@ -185,7 +197,7 @@ def page_title(raw):
 def wikidata_holders(office_id):
     """Living people holding the office: a start date and no end date, instances of human."""
     query = (
-        "SELECT ?person ?personLabel ?start (SAMPLE(?image) AS ?img) WHERE { ?person wdt:P31 wd:Q5; p:P39 ?st. "
+        "SELECT ?person ?personLabel ?start (MIN(STR(?image)) AS ?img) WHERE { ?person wdt:P31 wd:Q5; p:P39 ?st. "
         "?st ps:P39 wd:%s; pq:P580 ?start. FILTER NOT EXISTS { ?st pq:P582 ?end } "
         "FILTER NOT EXISTS { ?person wdt:P570 ?died } OPTIONAL { ?person wdt:P18 ?image } "
         'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } '
@@ -200,26 +212,57 @@ def wikidata_holders(office_id):
     ]
 
 
-def wikidata_governors():
-    """State code → [(name, photo)] of sitting governors on Wikidata ("Governor of <state>", no end date)."""
+def wikidata_governors(today):
+    """State code → sitting governors on Wikidata ("Governor of <state>"): in office today by their term's
+    dates, so a governor-elect or one whose term has ended is not among them."""
     labels = " ".join('"Governor of %s"@en' % name for code, name in STATES.items() if code != "DC")
     query = (
-        "SELECT ?label ?personLabel (SAMPLE(?image) AS ?img) WHERE { VALUES ?label { %s } "
+        "SELECT ?label ?personLabel ?start ?end ?partyLabel (MIN(STR(?image)) AS ?img) WHERE { VALUES ?label { %s } "
         "?office rdfs:label ?label. ?person wdt:P31 wd:Q5; p:P39 ?st. ?st ps:P39 ?office; pq:P580 ?start. "
-        "FILTER NOT EXISTS { ?st pq:P582 ?end } FILTER NOT EXISTS { ?person wdt:P570 ?died } "
-        "OPTIONAL { ?person wdt:P18 ?image } "
-        'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } GROUP BY ?label ?personLabel' % labels
+        "OPTIONAL { ?st pq:P582 ?end } FILTER NOT EXISTS { ?person wdt:P570 ?died } "
+        "OPTIONAL { ?person wdt:P18 ?image } OPTIONAL { ?person wdt:P102 ?party } "
+        'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } '
+        "GROUP BY ?label ?personLabel ?start ?end ?partyLabel" % labels
     )
     url = URLS["wikidata"] + "?" + urllib.parse.urlencode({"query": query, "format": "json"})
     codes = {name: code for code, name in STATES.items()}
     governors = {}
     for row in fetch_json(url)["results"]["bindings"]:
         code = codes.get(row["label"]["value"][len("Governor of "):])
-        if code:
-            governors.setdefault(code, []).append(
-                (row["personLabel"]["value"], commons_photo(row.get("img", {}).get("value"))))
+        start = row["start"]["value"][:10]
+        end = row.get("end", {}).get("value", "9999-12-31")[:10]
+        if not code or not start <= today < end:
+            continue
+        people = governors.setdefault(code, {})
+        name = row["personLabel"]["value"]
+        person = people.setdefault(name, {"name": name, "parties": set(), "since": start, "photo": None})
+        person["photo"] = person["photo"] or commons_photo(row.get("img", {}).get("value"))
+        if row.get("partyLabel"):
+            person["parties"].add(party_name(row["partyLabel"]["value"]))
     if len(governors) < 40:
         raise SourceError("Wikidata lists governors for %d states" % len(governors))
+    return {code: list(people.values()) for code, people in governors.items()}
+
+
+def wikipedia_governors(today):
+    """State code → the sitting governor in Wikipedia's list of current governors, once the term has begun."""
+    text = fetch_json(URLS["wikipedia_governors"])["parse"]["wikitext"]
+    codes = {name: code for code, name in STATES.items()}
+    governors = {}
+    for row in re.split(r"(?m)^\|-", text):
+        state = re.search(r"\[\[(?:List of governors of|Governor of) ([A-Z][A-Za-z ]+?)[|\]]", row)
+        name = re.search(r"\{\{sort ?name\|([^|{}]+)\|([^|{}]+)", row, re.I)
+        since = re.search(r"\{\{dts\|(\d{4})\|(\d{1,2})\|(\d{1,2})", row)
+        party = re.search(r"party color\|([A-Z][A-Za-z\-–]+)", row)
+        code = codes.get(state.group(1)) if state else None
+        if not code or not name or not since or code in governors:
+            continue
+        start = "%s-%02d-%02d" % (since.group(1), int(since.group(2)), int(since.group(3)))
+        if start <= today:
+            governors[code] = {"name": "%s %s" % (name.group(1).strip(), name.group(2).strip()), "since": start,
+                               "party": party_name(party.group(1)) if party else None}
+    if len(governors) < 40:
+        raise SourceError("Wikipedia lists governors for %d states" % len(governors))
     return governors
 
 
@@ -358,11 +401,17 @@ class Run:
         self.previous = previous or {}
         self.issues = []
         self.notes = []
+        # A governor taken from Wikidata and Wikipedia, for the sources shown with the fact.
+        self.used_encyclopedias = False
+        # The facts kept from before, for the file: "AK.governor", "OH.senators", "CA-34", "speaker".
+        self.unconfirmed = []
         self.today = dt.date.today().isoformat()
 
-    def issue(self, message):
+    def issue(self, message, fact=None):
         """A fact that couldn't be confirmed: the previous value is kept and the run fails."""
         self.issues.append(message)
+        if fact and fact not in self.unconfirmed:
+            self.unconfirmed.append(fact)
         print("ISSUE: " + message, file=sys.stderr)
 
     def note(self, message):
@@ -528,8 +577,9 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
     """Senators and representatives for every state; per-state fallback to the previous file."""
     by_state = {code: {"sen": [], "rep": {}} for code in STATES}
     for person in legislators:
-        term = person["terms"][-1]
-        code = term.get("state")
+        # By date: a member-elect is listed before the term starts.
+        term = current_term(person, "sen", run.today) or current_term(person, "rep", run.today)
+        code = term.get("state") if term else None
         if code not in by_state:
             continue
         entry = {
@@ -567,22 +617,22 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
         if code == "DC":
             sen_ok = not senators
         elif len(senators) > 2 or not senators:
-            run.issue("%s senators: congress-legislators lists %d" % (code, len(senators)))
+            run.issue("%s senators: congress-legislators lists %d" % (code, len(senators)), "%s.senators" % code)
             sen_ok = False
         elif congress_api is not None:
             # Congress.gov (Library of Congress) must list exactly the same senators.
             sen_ok = listed_ids == api_senators.get(code, set())
             if not sen_ok:
                 run.issue("%s senators: congress-legislators %s ≠ Congress.gov %s"
-                          % (code, sorted(s["name"] for s in senators), sorted(api_senators.get(code, set()))))
+                          % (code, sorted(s["name"] for s in senators), sorted(api_senators.get(code, set()))), "%s.senators" % code)
         elif wikidata_sens is not None:
             # Without Congress.gov: every senator must also be a sitting senator on Wikidata.
             sen_ok = listed_ids <= wikidata_sens
             if not sen_ok:
                 run.issue("%s senators: %s not confirmed by Wikidata"
-                          % (code, sorted(s["name"] for s in senators if s["bioguide"] not in wikidata_sens)))
+                          % (code, sorted(s["name"] for s in senators if s["bioguide"] not in wikidata_sens)), "%s.senators" % code)
         else:
-            run.issue("%s senators: no second source reachable, kept the previous list" % code)
+            run.issue("%s senators: no second source reachable, kept the previous list" % code, "%s.senators" % code)
             sen_ok = False
         if sen_ok:
             senator_list = [
@@ -606,7 +656,7 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
                 delegate = None
             else:
                 run.issue("DC delegate: Clerk %s ≠ congress-legislators %s"
-                          % (seat and seat["name"], listed and listed["name"]))
+                          % (seat and seat["name"], listed and listed["name"]), "DC.delegate")
                 delegate = previous.get("delegate")
         else:
             count = SEATS[code]
@@ -620,14 +670,20 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
                     api = next((b for b, (c, s, d, _) in congress_api.items()
                                 if c == "rep" and s == code and int(d or 0) == district), None)
                 if seat == "missing":
-                    run.issue("%s-%d: the Clerk doesn't list this seat" % (code, district))
+                    run.issue("%s-%d: the Clerk doesn't list this seat" % (code, district),
+                              "%s-%d" % (code, district))
                     agreed = "keep"
                 elif seat is None:
-                    # Vacant at the Clerk: the other sources must not list anyone either.
-                    agreed = "vacant" if listed is None and api is None else "keep"
+                    # Vacant at the Clerk, the House's own record: one more source without a member is enough.
+                    # The others can keep someone who has resigned on their lists for weeks.
+                    unlisted = [listed is None] + ([api is None] if congress_api is not None else [])
+                    agreed = "vacant" if any(unlisted) else "keep"
+                    if agreed == "vacant" and not all(unlisted):
+                        run.note("%s-%d: vacant at the Clerk, still listed elsewhere (%s / %s)"
+                                 % (code, district, listed and listed["name"], api))
                     if agreed == "keep":
                         run.issue("%s-%d: vacant at the Clerk, but listed elsewhere (%s / %s)"
-                                  % (code, district, listed and listed["name"], api))
+                                  % (code, district, listed and listed["name"], api), "%s-%d" % (code, district))
                 else:
                     votes = [listed and listed["bioguide"] == seat["bioguide"], api == seat["bioguide"]]
                     if congress_api is None:
@@ -636,7 +692,7 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
                         agreed = "seat" if any(votes) else "keep"
                     if agreed == "keep":
                         run.issue("%s-%d: Clerk %s isn't confirmed by congress-legislators or Congress.gov"
-                                  % (code, district, seat["name"]))
+                                  % (code, district, seat["name"]), "%s-%d" % (code, district))
                 if agreed == "seat":
                     name = listed["name"] if listed and listed["bioguide"] == seat["bioguide"] else seat["name"]
                     representatives.append(with_photo(
@@ -709,7 +765,7 @@ def usagov_governor(code):
     raise SourceError("usa.gov/%s doesn't name a governor" % slug)
 
 
-def governor_facts(run, openstates, wikidata_govs):
+def governor_facts(run, openstates, wikidata_govs, wikipedia_govs):
     result = {}
     for code in STATES:
         if code == "DC":
@@ -717,29 +773,58 @@ def governor_facts(run, openstates, wikidata_govs):
             continue
         previous = run.previous_state(code).get("governor")
         candidates = (openstates or {}).get(code, [])
+        listed = candidates[0] if len(candidates) == 1 else None
+        on_wikidata = (wikidata_govs or {}).get(code, [])
+        dated = on_wikidata[0] if len(on_wikidata) == 1 else None
+        encyclopedia = (wikipedia_govs or {}).get(code)
         try:
             official = usagov_governor(code)
         except SourceError as error:
             official = None
-            run.issue("%s governor: %s" % (code, error))
+            run.note("%s governor: %s" % (code, error))
         time.sleep(0.3)  # Polite to USA.gov.
-        if len(candidates) == 1 and official and same_person(candidates[0]["name"], official):
-            # The name as the government writes it (USA.gov), confirmed by Open States.
-            name = official if valid_name(official) else candidates[0]["name"]
-            photo = next((p for n, p in (wikidata_govs or {}).get(code, []) if p and same_person(n, name)), None)
-            if not photo:
-                photo = candidates[0].get("photo")
-            if not photo and previous and previous.get("name") == name:
-                photo = previous.get("photo")
-            result[code] = with_photo({"name": name, "party": candidates[0]["party"]}, photo)
-            continue
-        if official:
-            run.issue("%s governor: Open States %s ≠ USA.gov %s"
-                      % (code, [c["name"] for c in candidates], official))
-        if previous:
+
+        def agree(a, b):
+            return bool(a and b and same_person(a, b))
+
+        third = [p["name"] for p in (dated, encyclopedia) if p]
+        name = None
+        if listed and agree(listed["name"], official):
+            name = official if valid_name(official) else listed["name"]
+        elif official and len(third) == 2 and all(agree(official, n) for n in third):
+            name = official if valid_name(official) else third[0]
+        elif listed and len(third) == 2 and all(agree(listed["name"], n) for n in third):
+            name = listed["name"]
+        elif openstates is not None and not candidates and len(third) == 2 and agree(third[0], third[1]):
+            # The last governor's term is over and the official page still shows the one who left: the two
+            # others, both with the date of the oath, name the new one.
+            name = encyclopedia["name"]
+            run.note("%s governor: USA.gov still names %s, took %s (since %s)"
+                     % (code, official, name, encyclopedia["since"]))
+        if name and not agree(listed and listed["name"], official):
+            run.used_encyclopedias = True
+        if not name:
+            run.issue("%s governor: Open States %s, USA.gov %s, Wikidata and Wikipedia %s"
+                      % (code, [c["name"] for c in candidates], official, third), "%s.governor" % code)
+            if not previous:
+                raise SourceError("%s governor can't be confirmed and there is no previous value" % code)
             result[code] = previous
-        else:
-            raise SourceError("%s governor can't be confirmed and there is no previous value" % code)
+            continue
+
+        parties = [listed["party"]] if listed and same_person(listed["name"], name) else []
+        if encyclopedia and same_person(encyclopedia["name"], name):
+            parties.append(encyclopedia["party"])
+        if dated and len(dated["parties"]) == 1:
+            parties += dated["parties"]
+        if previous and same_person(previous["name"], name):
+            parties.append(previous.get("party"))
+        party = next((p for p in parties if p), None)
+        photo = next((p["photo"] for p in on_wikidata if p["photo"] and same_person(p["name"], name)), None)
+        if not photo and listed and same_person(listed["name"], name):
+            photo = listed.get("photo")
+        if not photo and previous and previous.get("name") == name:
+            photo = previous.get("photo")
+        result[code] = with_photo({"name": name, "party": party}, photo)
     return result
 
 
@@ -809,7 +894,7 @@ def content(doc):
             return [strip(v) for v in value]
         return value
 
-    return strip({k: v for k, v in doc.items() if k not in ("generatedAt", "checkedAt", "sources", "factSources")})
+    return strip({k: v for k, v in doc.items() if k not in ("generatedAt", "checkedAt", "sources", "factSources", "unconfirmed")})
 
 
 def national_fact(run, key, build):
@@ -817,7 +902,7 @@ def national_fact(run, key, build):
         return build()
     except SourceError as error:
         previous = run.previous_national(key)
-        run.issue("%s: %s" % (key, error))
+        run.issue("%s: %s" % (key, error), key)
         if previous is None:
             raise SourceError("%s can't be confirmed and there is no previous value" % key)
         return previous
@@ -851,7 +936,8 @@ def build(previous):
             run.issue("Wikidata lists %d senators: not used" % len(wikidata_sens))
             wikidata_sens = None
     openstates = optional("Open States", lambda: openstates_governors(run, fetch(URLS["openstates"], timeout=120)))
-    wikidata_govs = optional("Wikidata governors", wikidata_governors)
+    wikidata_govs = optional("Wikidata governors", lambda: wikidata_governors(run.today))
+    wikipedia_govs = optional("Wikipedia governors", lambda: wikipedia_governors(run.today))
 
     def need(value, label):
         if value is None:
@@ -872,7 +958,7 @@ def build(previous):
     try:
         chief_justice, justices = court()
     except SourceError as error:
-        run.issue("chiefJustice: %s" % error)
+        run.issue("chiefJustice: %s" % error, "chiefJustice")
         chief_justice = run.previous_national("chiefJustice")
         justices = run.previous_national("supremeCourtJustices")
         if chief_justice is None or justices is None:
@@ -904,7 +990,7 @@ def build(previous):
             run.note("%s: Wikidata lists %s, kept %s" % (key, [h["name"] for h in holders], person["name"]))
 
     congress = congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens)
-    governors = governor_facts(run, openstates, wikidata_govs)
+    governors = governor_facts(run, openstates, wikidata_govs, wikipedia_govs)
 
     states = {}
     for code, name in STATES.items():
@@ -945,7 +1031,7 @@ def build(previous):
         "supremeCourtJustices": ["scotus"],
         "senators": ["legislators", second_senate] if second_senate == "wikidata" else [second_senate, "legislators"],
         "representatives": ["clerk", second_house],
-        "governor": ["usagov", "openstates"],
+        "governor": ["usagov", "openstates"] + (["wikidata", "wikipedia"] if run.used_encyclopedias else []),
     }
     used = []
     for ids in fact_sources.values():
@@ -984,7 +1070,10 @@ def main():
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ")
     changed = previous is None or content(previous) != content(doc)
     doc["generatedAt"] = now if changed else previous.get("generatedAt", now)
-    doc["checkedAt"] = now
+    # When every fact was last confirmed. With one held back the date stays: the apps show it as the day the
+    # answers were verified, and must not say that of an answer the sources no longer agree on.
+    doc["checkedAt"] = now if not run.issues else (previous or {}).get("checkedAt", now)
+    doc["unconfirmed"] = sorted(run.unconfirmed)
 
     directory = os.path.dirname(os.path.abspath(args.out))
     os.makedirs(directory, exist_ok=True)
@@ -996,7 +1085,7 @@ def main():
 
     if previous is not None and changed:
         print_changes(previous, doc)
-    print("%s: %s, checked %s, %d issue(s)" % (args.out, "changed" if changed else "unchanged", now, len(run.issues)))
+    print("%s: %s, checked %s, %d issue(s)" % (args.out, "changed" if changed else "unchanged", doc["checkedAt"], len(run.issues)))
     if run.issues and "GITHUB_STEP_SUMMARY" in os.environ:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
             summary.write("### Facts kept from the previous file\n\n")
