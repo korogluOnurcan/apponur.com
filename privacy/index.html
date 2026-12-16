@@ -50,6 +50,7 @@
           <li><a href="#en-who">Who we are</a></li>
           <li><a href="#en-device">Stored on your device</a></li>
           <li><a href="#en-analytics">Analytics</a></li>
+          <li><a href="#en-voice">Voice and location on iOS</a></li>
           <li><a href="#en-notifications">Notifications</a></li>
           <li><a href="#en-purchases">Purchases</a></li>
           <li><a href="#en-web">Web pages in the app</a></li>
@@ -67,6 +68,7 @@
           <li><a href="#es-who">Quiénes somos</a></li>
           <li><a href="#es-device">Datos en tu dispositivo</a></li>
           <li><a href="#es-analytics">Analítica</a></li>
+          <li><a href="#es-voice">Voz y ubicación en iOS</a></li>
           <li><a href="#es-notifications">Notificaciones</a></li>
           <li><a href="#es-purchases">Compras</a></li>
           <li><a href="#es-web">Páginas web en la app</a></li>
@@ -83,13 +85,13 @@
     <!-- ===================== ENGLISH ===================== -->
     <article data-lang-block="en">
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated: December 14, 2026</p>
+      <p class="updated">Last updated: December 16, 2026</p>
 
       <div class="summary">
         <h2>The short version</h2>
         <ul>
           <li>You don't need an account. The apps never ask for your name, email address or phone number.</li>
-          <li>Your study progress, favorites, interview date and case receipt numbers stay on your device.</li>
+          <li>Your answers, favorites, interview date and case receipt numbers stay on your device. Analytics gets totals and settings, not those.</li>
           <li>We use Google Firebase to see how the apps are used, to find and fix crashes, to measure our ads and to send notifications.</li>
           <li>Apple or Google handles your payments. We never see your card details.</li>
           <li>We don't sell your personal information.</li>
@@ -106,17 +108,19 @@
 
       <section id="en-device">
         <h2>Information stored only on your device</h2>
-        <p>The following stays in the app's storage on your phone or tablet. We don't receive it and can't see it.</p>
+        <p>The following stays in the app's storage on your phone or tablet. We don't receive it as it is stored there; the totals and settings that analytics gets from it are listed in the next section.</p>
         <table>
           <thead><tr><th>What</th><th>Why</th></tr></thead>
           <tbody>
             <tr><td>Test results, answers, flashcard progress, favorites and mistakes</td><td>To show your progress and let you review</td></tr>
             <tr><td>Your state, test version, app language and display settings</td><td>To show the right questions and answers</td></tr>
-            <tr><td>Interview date and daily study streak</td><td>For your study plan and reminders</td></tr>
+            <tr><td>Interview date</td><td>For your study plan and reminders</td></tr>
+            <tr><td>Practice interviews and what you answered in them</td><td>To show your results and continue an unfinished interview</td></tr>
+            <tr><td>ZIP code and congressional district</td><td>To find your U.S. representative</td></tr>
             <tr><td>USCIS receipt numbers and nicknames you add to the case tracker</td><td>So you can open your case status quickly</td></tr>
           </tbody>
         </table>
-        <p>This data is removed when you use <em>Reset Progress</em> in the app's settings or delete the app. Your device's own backups (for example iCloud or Google backup) may include it, according to your device settings.</p>
+        <p><em>Reset Progress</em> in the app's settings removes the progress you choose there. You can delete receipt numbers in the case tracker and change your state and settings in the app. Deleting the app removes everything. Your device's own backups (for example iCloud or Google backup) may include it, according to your device settings.</p>
       </section>
 
       <section id="en-analytics">
@@ -125,7 +129,8 @@
         <ul>
           <li><strong>App activity:</strong> screens opened, features used, tests started and finished, and when the app is opened.</li>
           <li><strong>Device and app details:</strong> device model, operating system version, language, app version and an app instance ID created by Firebase.</li>
-          <li><strong>Approximate location:</strong> country, region and city, estimated from your IP address. We do not collect precise location.</li>
+          <li><strong>Your choices and progress in totals:</strong> the state you chose, test version, app language, theme and text size, whether notifications are on, test scores, how many questions you have answered, your readiness score, and how far away your interview is as a range (for example "8 to 30 days"), never the date.</li>
+          <li><strong>Approximate location:</strong> country, region and city, estimated from your IP address. Analytics does not get your precise location or your ZIP code.</li>
           <li><strong>Searches in the app:</strong> the words you type into a search box in the app (for example questions or the glossary), so we can see what people look for. Text that looks like an email address or a long number, such as a receipt number, is not sent.</li>
           <li><strong>Purchase events:</strong> which subscription was bought, its price and currency, and whether it was a free trial, a conversion or a renewal.</li>
           <li><strong>Install source on iOS:</strong> if you installed the app from an Apple Search Ads ad, the campaign, ad group and keyword IDs. Apple provides these through its AdServices framework without tracking you across other companies' apps. The iOS apps do not use the advertising identifier (IDFA).</li>
@@ -136,9 +141,15 @@
         <p>Learn more in <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase's privacy information</a> and <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>.</p>
       </section>
 
+      <section id="en-voice">
+        <h2>Voice and location on iOS</h2>
+        <p>If you allow the microphone and speech recognition, the iOS apps listen to your answers in the Interview Simulator and in Reading Practice. Apple's speech recognition turns them into text, on your device or on Apple's servers. The apps don't record or keep your voice, and we don't receive it.</p>
+        <p>If you ask the iOS apps to fill in your ZIP code by location, your location is used once and sent to Apple's map service to find the ZIP code. We don't receive or keep your location.</p>
+      </section>
+
       <section id="en-notifications">
         <h2>Notifications</h2>
-        <p>If you allow notifications, the apps schedule study reminders on your device and receive a push token from <strong>Firebase Cloud Messaging</strong> so we can send occasional messages, such as news about test changes. You can turn notifications off at any time in your device settings.</p>
+        <p>If you allow notifications, the apps schedule reminders on your device: some are about studying, some about free trials and Premium offers. The Android apps also receive a push token from <strong>Firebase Cloud Messaging</strong> so we can send occasional messages, such as news about test changes. You can turn notifications off at any time in your device settings.</p>
       </section>
 
       <section id="en-purchases">
@@ -196,13 +207,13 @@
     <!-- ===================== ESPAÑOL ===================== -->
     <article data-lang-block="es">
       <h1>Política de privacidad</h1>
-      <p class="updated">Última actualización: 14 de diciembre de 2026</p>
+      <p class="updated">Última actualización: 16 de diciembre de 2026</p>
 
       <div class="summary">
         <h2>En resumen</h2>
         <ul>
           <li>No necesitas una cuenta. Las apps nunca te piden tu nombre, correo electrónico ni teléfono.</li>
-          <li>Tu progreso, favoritos, fecha de entrevista y números de recibo se guardan en tu dispositivo.</li>
+          <li>Tus respuestas, favoritos, fecha de entrevista y números de recibo se guardan en tu dispositivo. La analítica recibe totales y ajustes, no esos datos.</li>
           <li>Usamos Google Firebase para saber cómo se usan las apps, encontrar y corregir fallos, medir nuestros anuncios y enviar notificaciones.</li>
           <li>Apple o Google procesan tus pagos. Nunca vemos los datos de tu tarjeta.</li>
           <li>No vendemos tu información personal.</li>
@@ -219,17 +230,19 @@
 
       <section id="es-device">
         <h2>Información que solo se guarda en tu dispositivo</h2>
-        <p>Lo siguiente se queda en el almacenamiento de la app en tu teléfono o tableta. No lo recibimos ni podemos verlo.</p>
+        <p>Lo siguiente se queda en el almacenamiento de la app en tu teléfono o tableta. No lo recibimos tal como está guardado; los totales y ajustes que recibe la analítica se indican en la sección siguiente.</p>
         <table>
           <thead><tr><th>Qué</th><th>Para qué</th></tr></thead>
           <tbody>
             <tr><td>Resultados de exámenes, respuestas, progreso de tarjetas, favoritos y errores</td><td>Mostrar tu progreso y permitirte repasar</td></tr>
             <tr><td>Tu estado, versión del examen, idioma y ajustes de pantalla</td><td>Mostrar las preguntas y respuestas correctas</td></tr>
-            <tr><td>Fecha de entrevista y racha diaria de estudio</td><td>Tu plan de estudio y recordatorios</td></tr>
+            <tr><td>Fecha de entrevista</td><td>Tu plan de estudio y recordatorios</td></tr>
+            <tr><td>Entrevistas de práctica y lo que respondiste en ellas</td><td>Mostrar tus resultados y continuar una entrevista sin terminar</td></tr>
+            <tr><td>Código postal y distrito congresional</td><td>Encontrar a tu representante en el Congreso</td></tr>
             <tr><td>Números de recibo de USCIS y nombres que agregas al seguimiento de casos</td><td>Abrir rápidamente el estado de tu caso</td></tr>
           </tbody>
         </table>
-        <p>Estos datos se borran cuando usas <em>Restablecer progreso</em> en los ajustes de la app o eliminas la app. Las copias de seguridad de tu dispositivo (por ejemplo iCloud o Google) pueden incluirlos, según tu configuración.</p>
+        <p><em>Restablecer progreso</em>, en los ajustes de la app, borra el progreso que elijas allí. Puedes eliminar los números de recibo en el seguimiento de casos y cambiar tu estado y tus ajustes en la app. Al eliminar la app se borra todo. Las copias de seguridad de tu dispositivo (por ejemplo iCloud o Google) pueden incluirlos, según tu configuración.</p>
       </section>
 
       <section id="es-analytics">
@@ -238,7 +251,8 @@
         <ul>
           <li><strong>Actividad en la app:</strong> pantallas abiertas, funciones usadas, exámenes iniciados y terminados, y cuándo se abre la app.</li>
           <li><strong>Datos del dispositivo y de la app:</strong> modelo, versión del sistema operativo, idioma, versión de la app y un identificador de instancia creado por Firebase.</li>
-          <li><strong>Ubicación aproximada:</strong> país, región y ciudad, estimados a partir de tu dirección IP. No recopilamos tu ubicación precisa.</li>
+          <li><strong>Tus elecciones y tu progreso en totales:</strong> el estado que elegiste, la versión del examen, el idioma, el tema y el tamaño del texto de la app, si las notificaciones están activadas, los resultados de los exámenes, cuántas preguntas has respondido, tu nivel de preparación y cuánto falta para tu entrevista como rango (por ejemplo, "de 8 a 30 días"), nunca la fecha.</li>
+          <li><strong>Ubicación aproximada:</strong> país, región y ciudad, estimados a partir de tu dirección IP. La analítica no recibe tu ubicación precisa ni tu código postal.</li>
           <li><strong>Búsquedas en la app:</strong> las palabras que escribes en un buscador de la app (por ejemplo preguntas o el glosario), para saber qué busca la gente. No se envía el texto que parece un correo electrónico o un número largo, como un número de recibo.</li>
           <li><strong>Eventos de compra:</strong> qué suscripción se compró, su precio y moneda, y si fue una prueba gratuita, una conversión o una renovación.</li>
           <li><strong>Origen de la instalación en iOS:</strong> si instalaste la app desde un anuncio de Apple Search Ads, los identificadores de campaña, grupo de anuncios y palabra clave. Apple los proporciona mediante su marco AdServices sin rastrearte en apps de otras empresas. Las apps de iOS no usan el identificador de publicidad (IDFA).</li>
@@ -249,9 +263,15 @@
         <p>Más información en la <a href="https://firebase.google.com/support/privacy" rel="noopener">información de privacidad de Firebase</a> y la <a href="https://policies.google.com/privacy?hl=es" rel="noopener">política de privacidad de Google</a>.</p>
       </section>
 
+      <section id="es-voice">
+        <h2>Voz y ubicación en iOS</h2>
+        <p>Si permites el micrófono y el reconocimiento de voz, las apps de iOS escuchan tus respuestas en el simulador de entrevista y en la práctica de lectura. El reconocimiento de voz de Apple las convierte en texto, en tu dispositivo o en los servidores de Apple. Las apps no graban ni guardan tu voz, y nosotros no la recibimos.</p>
+        <p>Si pides a las apps de iOS que completen tu código postal con tu ubicación, esta se usa una sola vez y se envía al servicio de mapas de Apple para encontrar el código postal. No recibimos ni guardamos tu ubicación.</p>
+      </section>
+
       <section id="es-notifications">
         <h2>Notificaciones</h2>
-        <p>Si permites las notificaciones, las apps programan recordatorios de estudio en tu dispositivo y reciben un token de <strong>Firebase Cloud Messaging</strong> para que podamos enviarte mensajes ocasionales, como novedades sobre cambios en el examen. Puedes desactivarlas cuando quieras en los ajustes de tu dispositivo.</p>
+        <p>Si permites las notificaciones, las apps programan recordatorios en tu dispositivo: algunos son sobre el estudio y otros sobre pruebas gratis y ofertas Premium. Las apps de Android también reciben un token de <strong>Firebase Cloud Messaging</strong> para que podamos enviarte mensajes ocasionales, como novedades sobre cambios en el examen. Puedes desactivarlas cuando quieras en los ajustes de tu dispositivo.</p>
       </section>
 
       <section id="es-purchases">
