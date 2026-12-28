@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-28T06:21:00Z",
+ "checkedAt": "2026-12-28T22:24:32Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -40,7 +40,7 @@
    "legislators"
   ]
  },
- "generatedAt": "2026-12-16T15:17:24Z",
+ "generatedAt": "2026-12-28T22:24:32Z",
  "national": {
   "chiefJustice": {
    "answers": [
@@ -727,9 +727,7 @@
     },
     {
      "district": 4,
-     "name": "Lauren Boebert",
-     "party": "Republican",
-     "photo": "https://www.congress.gov/img/member/b000825_200.jpg"
+     "vacant": true
     },
     {
      "district": 5,
