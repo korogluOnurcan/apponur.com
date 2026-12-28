@@ -63,7 +63,8 @@ a{color:inherit}
 .lang{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;padding:3px}
 .lang a,.lang button{font:600 13px "Libre Franklin",sans-serif;border:0;background:none;color:var(--muted);padding:5px 11px;border-radius:999px;cursor:pointer;text-decoration:none;line-height:1.4}
 .lang [aria-current="true"],.lang [aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-@media (max-width:700px){.top nav .navlink{display:none}}
+.top nav a{white-space:nowrap}
+@media (max-width:760px){.top nav .navlink{display:none}}
 
 /* ---------- hero ---------- */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:40px 0 80px}
@@ -390,3 +391,36 @@ html[lang="en"] [data-lang-block="en"],html[lang="es"] [data-lang-block="es"]{di
 html.is-android .stores .store.ios{order:2}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:860px){.guide aside{display:none}}
+
+/* home: the two features shown with a screenshot */
+.spot{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.spotcard{background:var(--card);border:1.5px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.spotcard img{display:block;width:100%;height:auto;border-bottom:1.5px solid var(--line);background:#fff}
+.spotcard div{padding:24px 26px 28px}
+.spotcard h3{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+.spotcard p{margin:0;color:var(--muted);font-size:16px}
+@media (max-width:760px){.spot{grid-template-columns:1fr}.spotcard div{padding:20px 22px 24px}}
+.app b .n{font-size:inherit;color:inherit}
+.features p a{font-weight:600;text-underline-offset:3px}
+
+/* tables with more than two columns name each value on a phone */
+@media (max-width:600px){.doc td[data-label]{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:12px}.doc td[data-label]::before{content:attr(data-label);color:var(--muted)}.doc .labeled th[scope="row"]{border:0;padding:4px 0;font-weight:700;font-size:17px;color:var(--ink)}}
+.doc .labeled th[scope="row"]{font-weight:700}
+.doc .labeled th small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+
+/* state answers */
+.picker{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px 26px;margin:0 0 44px}
+.picker label{display:block;font-weight:700;margin:0 0 8px}
+.picker select{width:100%;font:500 17px/1.3 "Libre Franklin",sans-serif;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px}
+.picker dl{margin:20px 0 0}
+.picker dl div{padding:12px 0;border-top:1.5px solid var(--line)}
+.picker dt{color:var(--muted);font-size:15px}
+.picker dd{margin:2px 0 0;font-weight:700;font-size:20px;letter-spacing:-.01em;line-height:1.35}
+.picker[hidden],.picker dl[hidden]{display:none}
+.doc tr[id]{scroll-margin-top:16px}
+/* names stay whole wherever the table has room for that */
+@media (max-width:600px),(min-width:720px) and (max-width:860px),(min-width:1000px){.nm{white-space:nowrap}}
+
+/* app comparison */
+.doc .facts{color:var(--muted);font-size:15px;margin:8px 0 0}
+.doc .fit{padding-left:22px}

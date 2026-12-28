@@ -51,6 +51,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tarfile
 import time
@@ -1086,11 +1087,26 @@ def main():
     if previous is not None and changed:
         print_changes(previous, doc)
     print("%s: %s, checked %s, %d issue(s)" % (args.out, "changed" if changed else "unchanged", doc["checkedAt"], len(run.issues)))
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        refresh_pages()
     if run.issues and "GITHUB_STEP_SUMMARY" in os.environ:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
             summary.write("### Facts kept from the previous file\n\n")
             summary.writelines("- %s\n" % issue for issue in run.issues)
     return 1 if run.issues else 0
+
+
+def refresh_pages():
+    """Writes the new names into the state answers pages and stages them for the workflow's commit.
+
+    The data file feeds the apps, so a page that can't be written never stops it: the page keeps its old
+    names, and assets/state-answers.js still shows visitors the new ones."""
+    script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state_pages.py")
+    try:
+        subprocess.run([sys.executable, script], check=True)
+        subprocess.run(["git", "add", "state-answers", "es/respuestas-por-estado"], check=True)
+    except (OSError, subprocess.SubprocessError) as error:
+        print("::warning::The state answers pages were not refreshed: %s" % error)
 
 
 def print_changes(old, new):

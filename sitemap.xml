@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/"/>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/"/>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -21,7 +21,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/civics-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/examen-civico/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/civics-test/"/>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -29,7 +29,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/civics-test/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/examen-civico/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/civics-test/"/>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://apponur.com/state-answers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/state-answers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/respuestas-por-estado/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/state-answers/"/>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://apponur.com/es/respuestas-por-estado/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/state-answers/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/respuestas-por-estado/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/state-answers/"/>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://apponur.com/best-citizenship-test-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/best-citizenship-test-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/mejores-apps-examen-ciudadania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/best-citizenship-test-apps/"/>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://apponur.com/es/mejores-apps-examen-ciudadania/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apponur.com/best-citizenship-test-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apponur.com/es/mejores-apps-examen-ciudadania/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apponur.com/best-citizenship-test-apps/"/>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
