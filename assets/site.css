@@ -64,7 +64,6 @@ a{color:inherit}
 .lang a,.lang button{font:600 13px "Libre Franklin",sans-serif;border:0;background:none;color:var(--muted);padding:5px 11px;border-radius:999px;cursor:pointer;text-decoration:none;line-height:1.4}
 .lang [aria-current="true"],.lang [aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .top nav a{white-space:nowrap}
-@media (max-width:760px){.top nav .navlink{display:none}}
 
 /* ---------- hero ---------- */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:40px 0 80px}
@@ -424,3 +423,18 @@ html.is-android .stores .store.ios{order:2}
 /* app comparison */
 .doc .facts{color:var(--muted);font-size:15px;margin:8px 0 0}
 .doc .fit{padding-left:22px}
+
+/* home: the free study pages */
+.study h3 a{text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-color:var(--red)}
+.study h3 a:hover{color:var(--red)}
+.version .more{margin-top:20px}
+
+/* narrow screens: the menu is a row under the name that scrolls sideways, and the language stays at the top right */
+@media (max-width:860px){
+  .top{position:relative;flex-wrap:wrap;gap:14px 16px;padding-bottom:14px}
+  .top nav{order:3;width:100%;gap:22px;overflow-x:auto;scrollbar-width:none;padding:4px 24px 6px 0}
+  .top nav::-webkit-scrollbar{display:none}
+  .top nav .navlink{display:inline-block;padding:6px 0}
+  .top .lang{position:absolute;right:0;top:28px}
+  .top::after{content:;position:absolute;right:0;bottom:14px;width:36px;height:40px;background:linear-gradient(90deg,transparent,var(--paper));pointer-events:none}
+}

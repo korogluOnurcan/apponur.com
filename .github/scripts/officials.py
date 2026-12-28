@@ -1097,16 +1097,19 @@ def main():
 
 
 def refresh_pages():
-    """Writes the new names into the state answers pages and stages them for the workflow's commit.
+    """Writes the new names into the state answers and question list pages and stages them for the workflow's commit.
 
     The data file feeds the apps, so a page that can't be written never stops it: the page keeps its old
-    names, and assets/state-answers.js still shows visitors the new ones."""
+    names, and the scripts on the pages still show visitors the new ones."""
     script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state_pages.py")
     try:
         subprocess.run([sys.executable, script], check=True)
-        subprocess.run(["git", "add", "state-answers", "es/respuestas-por-estado"], check=True)
+        subprocess.run(["git", "add", "state-answers", "es/respuestas-por-estado",
+                        "128-civics-questions", "100-civics-questions", "65-20-civics-questions", "practice-test",
+                        "es/128-preguntas-ciudadania", "es/100-preguntas-ciudadania", "es/preguntas-ciudadania-65-20",
+                        "es/examen-de-practica"], check=True)
     except (OSError, subprocess.SubprocessError) as error:
-        print("::warning::The state answers pages were not refreshed: %s" % error)
+        print("::warning::The pages with officials’ names were not refreshed: %s" % error)
 
 
 def print_changes(old, new):

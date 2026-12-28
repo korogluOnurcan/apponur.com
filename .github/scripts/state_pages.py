@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Writes the names on /state-answers/ and /es/respuestas-por-estado/ from data/officials/v1.json.
+"""Writes the names on the state answers and question list pages from data/officials/v1.json.
 
 Search engines and AI assistants read the HTML as it is served, so the current names are in the page itself.
-assets/state-answers.js reads the same JSON in the browser and corrects a name that changed since this ran.
+assets/state-answers.js and assets/questions.js read the same JSON in the browser and correct a name that changed
+since this ran.
 
-Only the text between <!-- officials:NAME --> and <!-- /officials:NAME --> is replaced. The rest of each page
-is edited by hand.
+Only the text between <!-- officials:NAME --> and <!-- /officials:NAME --> is replaced, and the year in the title of
+a question list ("... for 2027"). The rest of each page is edited by hand.
 
 officials.py runs this at the end of every run on GitHub. By hand, from the root of the repository:
   python3 .github/scripts/state_pages.py
@@ -47,6 +48,15 @@ TEXT = {
         "parties": {"Republican": "Republicano (Republican)", "Democratic": "Demócrata (Democratic)"},
     },
 }
+
+# Question lists that show the national officials (and the date they were checked), by language.
+LISTS = {
+    "en": ("128-civics-questions/index.html", "100-civics-questions/index.html", "65-20-civics-questions/index.html"),
+    "es": ("es/128-preguntas-ciudadania/index.html", "es/100-preguntas-ciudadania/index.html",
+           "es/preguntas-ciudadania-65-20/index.html"),
+}
+# These have the current year in the title too.
+YEARS = ("practice-test/index.html", "es/examen-de-practica/index.html")
 
 
 def slug(name):
@@ -101,6 +111,29 @@ def fill(page, name, value):
     return page
 
 
+def this_year(page, year):
+    """The year in the page's title and share title: "... for 2027", "... para 2027"."""
+    def line(match):
+        return re.sub(r"\b(for|para) 20\d\d\b", lambda m: f"{m[1]} {year}", match[0])
+    return re.sub(r'<title>[^<]*</title>|<meta property="og:title"[^>]*>', line, page)
+
+
+def refresh_list(path, lang, national, checked):
+    with open(path, encoding="utf-8") as f:
+        page = f.read()
+    values = {key: html.escape(national[key]["name"], quote=False)
+              for key in ("president", "vicePresident", "speaker", "chiefJustice")}
+    party = national["presidentParty"]
+    values["presidentParty"] = TEXT[lang]["parties"].get(party, party)
+    values["checked"] = f'<time datetime="{checked}">{day(checked, lang)}</time>'
+    for name in sorted(set(re.findall(r"<!-- officials:(\w+) -->", page))):
+        page = fill(page, name, values[name])
+    page = this_year(page, checked[:4])
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(page)
+    print(f"{path}: names confirmed {checked}")
+
+
 def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
@@ -121,6 +154,14 @@ def main():
         with open(text["page"], "w", encoding="utf-8") as f:
             f.write(page)
         print(f"{text['page']}: names confirmed {checked}")
+
+        for path in LISTS[lang]:
+            refresh_list(path, lang, national, checked)
+    for path in YEARS:
+        with open(path, encoding="utf-8") as f:
+            page = f.read()
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(this_year(page, data["checkedAt"][:4]))
 
 
 if __name__ == "__main__":
