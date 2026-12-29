@@ -25,6 +25,15 @@ representatives (the unitedstates/images copy without the Congress.gov API), Wik
 President, Vice President, Chief Justice and governors (Open States' for governors Wikidata has none for).
 Photos are only shown next to the names: a new photo alone doesn't count as a change of the facts.
 
+Senators, governors and D.C.'s Delegate get a "gender" ("female" or "male"), for the languages whose titles
+have two forms ("Senador" / "Senadora"). It is never guessed from a name, and is written only when two
+sources agree; without it the apps show the title they always did, and the run doesn't fail:
+
+  senators     congress-legislators        Congress.gov's title for the member (Mr., Mrs., Ms.); Wikidata
+                                           when it has none or the API can't be reached
+  Delegate     Clerk of the House (title)  congress-legislators
+  governors    Wikidata                    Wikipedia's list of female governors (no official file has it)
+
 A source can lag days behind a change, so one slow source doesn't hold a fact back once two others agree:
 a House seat the Clerk lists as vacant is vacant as soon as one more source no longer lists the old member,
 and a governor whose term has ended by the calendar (Open States' dates) is replaced by the person two
@@ -79,6 +88,8 @@ URLS = {
     "wikidata": "https://query.wikidata.org/sparql",
     "wikipedia_governors": "https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2"
                            "&prop=wikitext&page=List_of_current_United_States_governors",
+    "wikipedia_female_governors": "https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2"
+                                  "&prop=wikitext&page=List_of_female_governors_in_the_United_States",
     "openstates": "https://codeload.github.com/openstates/people/tar.gz/refs/heads/main",
     "usagov": "https://www.usa.gov/states/{slug}",
     "photos": "https://unitedstates.github.io/images/congress/225x275/{bioguide}.jpg",
@@ -148,7 +159,7 @@ WIKIDATA_OFFICES = {
 
 # Third sources: a missing one doesn't fail the run while the other two agree.
 OPTIONAL_THIRD_SOURCES = {"Congress.gov API", "Wikidata associateJustice", "Wikidata president", "Wikidata vicePresident",
-                          "Wikidata governors", "Wikipedia governors"}
+                          "Wikidata governors", "Wikipedia governors", "Wikipedia female governors"}
 
 NAME_SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
 
@@ -216,14 +227,18 @@ def wikidata_holders(office_id):
 def wikidata_governors(today):
     """State code → sitting governors on Wikidata ("Governor of <state>"): in office today by their term's
     dates, so a governor-elect or one whose term has ended is not among them."""
-    labels = " ".join('"Governor of %s"@en' % name for code, name in STATES.items() if code != "DC")
+    # Wikidata writes some offices "governor of Iowa", and keeps some names only under "mul" (every language).
+    labels = " ".join('"%s of %s"@en' % (title, name) for code, name in STATES.items() if code != "DC"
+                      for title in ("Governor", "governor"))
     query = (
-        "SELECT ?label ?personLabel ?start ?end ?partyLabel (MIN(STR(?image)) AS ?img) WHERE { VALUES ?label { %s } "
+        "SELECT ?label ?personLabel ?start ?end ?partyLabel ?gender (MIN(STR(?image)) AS ?img) "
+        "WHERE { VALUES ?label { %s } "
         "?office rdfs:label ?label. ?person wdt:P31 wd:Q5; p:P39 ?st. ?st ps:P39 ?office; pq:P580 ?start. "
         "OPTIONAL { ?st pq:P582 ?end } FILTER NOT EXISTS { ?person wdt:P570 ?died } "
         "OPTIONAL { ?person wdt:P18 ?image } OPTIONAL { ?person wdt:P102 ?party } "
-        'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } '
-        "GROUP BY ?label ?personLabel ?start ?end ?partyLabel" % labels
+        "OPTIONAL { ?person wdt:P21 ?gender } "
+        'SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". } } '
+        "GROUP BY ?label ?personLabel ?start ?end ?partyLabel ?gender" % labels
     )
     url = URLS["wikidata"] + "?" + urllib.parse.urlencode({"query": query, "format": "json"})
     codes = {name: code for code, name in STATES.items()}
@@ -236,10 +251,13 @@ def wikidata_governors(today):
             continue
         people = governors.setdefault(code, {})
         name = row["personLabel"]["value"]
-        person = people.setdefault(name, {"name": name, "parties": set(), "since": start, "photo": None})
+        person = people.setdefault(name, {"name": name, "parties": set(), "genders": set(), "since": start,
+                                          "photo": None})
         person["photo"] = person["photo"] or commons_photo(row.get("img", {}).get("value"))
         if row.get("partyLabel"):
             person["parties"].add(party_name(row["partyLabel"]["value"]))
+        if row.get("gender"):
+            person["genders"].add(wikidata_gender(row["gender"]["value"]))
     if len(governors) < 40:
         raise SourceError("Wikidata lists governors for %d states" % len(governors))
     return {code: list(people.values()) for code, people in governors.items()}
@@ -265,6 +283,24 @@ def wikipedia_governors(today):
     if len(governors) < 40:
         raise SourceError("Wikipedia lists governors for %d states" % len(governors))
     return governors
+
+
+def wikipedia_female_governors():
+    """State code → the women in Wikipedia's list of female governors, past and present."""
+    text = fetch_json(URLS["wikipedia_female_governors"])["parse"]["wikitext"]
+    codes = {name: code for code, name in STATES.items()}
+    women = {}
+    for row in re.split(r"(?m)^\|-", text):
+        # "{{sortname|Kay|Ivey}}" in most rows, "[[Kelly Ayotte]]" alone in its cell in some.
+        name = re.search(r"\{\{sort ?name\|([^|{}]+)\|([^|{}]+)", row, re.I) \
+            or re.search(r"(?m)^\|\s*\[\[(?:[^\]|]*\|)?([^\]|:]+?) ([^\]|: ]+)\]\]", row)
+        state = re.search(r"\{\{flag(?:icon)?\|([A-Z][A-Za-z ]+?)\}\}", row)
+        code = codes.get(state.group(1)) if state else None
+        if name and code:
+            women.setdefault(code, []).append("%s %s" % (name.group(1).strip(), name.group(2).strip()))
+    if sum(len(names) for names in women.values()) < 40:
+        raise SourceError("Wikipedia's list of female governors has rows for %d states" % len(women))
+    return women
 
 
 def commons_photo(url):
@@ -323,6 +359,33 @@ def wikidata_senators():
     url = URLS["wikidata"] + "?" + urllib.parse.urlencode({"query": query, "format": "json"})
     rows = fetch_json(url)["results"]["bindings"]
     return {row["bio"]["value"] for row in rows}
+
+
+def wikidata_gender(entity):
+    return {"Q6581072": "female", "Q6581097": "male"}.get(entity.rsplit("/", 1)[-1])
+
+
+def wikidata_member_genders(bioguides):
+    """Bioguide id → "female" or "male" on Wikidata; a member with another or several values isn't listed."""
+    query = "SELECT ?bio ?gender WHERE { VALUES ?bio { %s } ?person wdt:P1157 ?bio; wdt:P21 ?gender }" % " ".join(
+        '"%s"' % b for b in sorted(bioguides))
+    url = URLS["wikidata"] + "?" + urllib.parse.urlencode({"query": query, "format": "json"})
+    found = {}
+    for row in fetch_json(url)["results"]["bindings"]:
+        found.setdefault(row["bio"]["value"], set()).add(wikidata_gender(row["gender"]["value"]))
+    return {bio: next(iter(values)) for bio, values in found.items() if len(values) == 1 and None not in values}
+
+
+def title_gender(title):
+    """From the title an official source gives a person: Mr., Mrs., Ms., Miss; None for any other (Dr.)."""
+    title = (title or "").strip().rstrip(".").lower()
+    return {"mr": "male", "mrs": "female", "ms": "female", "miss": "female"}.get(title)
+
+
+def congress_title(bioguide, api_key):
+    query = urllib.parse.urlencode({"format": "json", "api_key": api_key})
+    member = fetch_json("%s/%s?%s" % (URLS["congress"], bioguide, query), attempts=1)["member"]
+    return member.get("honorificName")
 
 
 # MARK: - Names
@@ -392,6 +455,54 @@ def legislator_name(person):
     parts = [name.get("first"), name.get("middle"), name.get("last")]
     full = " ".join(p for p in parts if p)
     return full + (", " + name["suffix"] if name.get("suffix") else "")
+
+
+# MARK: - Gender
+
+
+def with_gender(run, label, person, first, second):
+    """The person with the gender two sources agree on; without one when either has none or they disagree."""
+    if first and second and first != second:
+        run.note("%s: the sources disagree on the gender of %s" % (label, person["name"]))
+    return dict(person, gender=first) if first and first == second else person
+
+
+def senator_genders(run, legislators, congress_api, api_key):
+    """Bioguide id → the second source's word on each senator's gender. Members the previous file already has
+    a confirmed gender for, the same as congress-legislators has today, aren't asked about again."""
+    known = {}
+    for state in (run.previous.get("states") or {}).values():
+        for person in state.get("senators") or []:
+            if person.get("gender"):
+                known[person["name"]] = person["gender"]
+    genders, asked = {}, []
+    for person in legislators:
+        if not current_term(person, "sen", run.today):
+            continue
+        listed = legislator_gender(person)
+        if listed and known.get(legislator_name(person)) == listed:
+            genders[person["id"]["bioguide"]] = listed
+        else:
+            asked.append(person["id"]["bioguide"])
+    if congress_api is not None:
+        for bioguide in asked:
+            try:
+                genders[bioguide] = title_gender(congress_title(bioguide, api_key))
+            except (SourceError, ValueError, KeyError) as error:
+                run.note("Congress.gov member titles unavailable: %s" % error)
+                break
+            time.sleep(0.1)
+    missing = [b for b in asked if not genders.get(b)]
+    if missing:
+        try:
+            genders.update(wikidata_member_genders(missing))
+        except (SourceError, ValueError, KeyError) as error:
+            run.note("Wikidata genders unavailable: %s" % error)
+    return genders
+
+
+def legislator_gender(person):
+    return {"F": "female", "M": "male"}.get((person.get("bio") or {}).get("gender"))
 
 
 # MARK: - Facts
@@ -568,13 +679,14 @@ def clerk_house(clerk_raw):
             "bioguide": info.findtext("bioguideID"),
             "name": name,
             "party": party_name(info.findtext("party")),
+            "gender": title_gender(info.findtext("courtesy")),
         }
     if len(seats) < 435:
         raise SourceError("Clerk MemberData.xml lists %d seats" % len(seats))
     return congress, seats
 
 
-def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
+def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens, sen_genders):
     """Senators and representatives for every state; per-state fallback to the previous file."""
     by_state = {code: {"sen": [], "rep": {}} for code in STATES}
     for person in legislators:
@@ -588,6 +700,7 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
             "name": legislator_name(person),
             "party": party_name(term.get("party")),
             "rank": term.get("state_rank"),
+            "gender": legislator_gender(person),
         }
         if term["type"] == "sen":
             by_state[code]["sen"].append(entry)
@@ -637,7 +750,8 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
             sen_ok = False
         if sen_ok:
             senator_list = [
-                with_photo({"name": s["name"], "party": s["party"]},
+                with_photo(with_gender(run, code, {"name": s["name"], "party": s["party"]},
+                                       s["gender"], sen_genders.get(s["bioguide"])),
                            member_photo(s["bioguide"], s["name"], previous.get("senators") or []))
                 for s in senators
             ]
@@ -651,7 +765,9 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens):
             seat = clerk_seats.get(("DC", 0))
             listed = by_state["DC"]["rep"].get(0)
             if seat and listed and seat["bioguide"] == listed["bioguide"]:
-                delegate = with_photo({"name": listed["name"], "party": listed["party"], "title": "Delegate"},
+                delegate = with_photo(with_gender(run, code, {"name": listed["name"], "party": listed["party"],
+                                                              "title": "Delegate"},
+                                                  seat["gender"], listed["gender"]),
                                       member_photo(listed["bioguide"], listed["name"], [previous.get("delegate")]))
             elif seat is None and listed is None:
                 delegate = None
@@ -766,7 +882,19 @@ def usagov_governor(code):
     raise SourceError("usa.gov/%s doesn't name a governor" % slug)
 
 
-def governor_facts(run, openstates, wikidata_govs, wikipedia_govs):
+def governor_gender(run, code, person, on_wikidata, women, previous):
+    """Wikidata's gender, when Wikipedia's list of female governors says the same: listed there or not."""
+    if women is None or not on_wikidata:
+        # A source out of reach: the same governor keeps what was confirmed before.
+        kept = previous.get("gender") if previous and previous.get("name") == person["name"] else None
+        return dict(person, gender=kept) if kept else person
+    genders = {g for p in on_wikidata if same_person(p["name"], person["name"]) for g in p["genders"]}
+    first = next(iter(genders)) if len(genders) == 1 else None
+    second = "female" if any(same_person(w, person["name"]) for w in women.get(code, [])) else "male"
+    return with_gender(run, code, person, first, second)
+
+
+def governor_facts(run, openstates, wikidata_govs, wikipedia_govs, women):
     result = {}
     for code in STATES:
         if code == "DC":
@@ -825,7 +953,8 @@ def governor_facts(run, openstates, wikidata_govs, wikipedia_govs):
             photo = listed.get("photo")
         if not photo and previous and previous.get("name") == name:
             photo = previous.get("photo")
-        result[code] = with_photo({"name": name, "party": party}, photo)
+        result[code] = with_photo(
+            governor_gender(run, code, {"name": name, "party": party}, on_wikidata, women, previous), photo)
     return result
 
 
@@ -879,6 +1008,8 @@ def check_file(doc):
     for person in people:
         if "photo" in person and not photo_url(person["photo"]):
             problems.append("bad photo URL %r" % person["photo"])
+        if "gender" in person and person["gender"] not in ("female", "male"):
+            problems.append("bad gender %r" % person["gender"])
     vacant = sum(1 for s in doc["states"].values() for r in s["representatives"] if r.get("vacant"))
     if vacant > 15:
         problems.append("%d vacant House seats looks wrong" % vacant)
@@ -886,11 +1017,11 @@ def check_file(doc):
 
 
 def content(doc):
-    """The facts, without timestamps, which sources confirmed them or photos: compared to see whether anything
-    changed."""
+    """The facts, without timestamps, which sources confirmed them, photos or genders (they only pick the form of
+    a title): compared to see whether anything changed."""
     def strip(value):
         if isinstance(value, dict):
-            return {k: strip(v) for k, v in value.items() if k != "photo"}
+            return {k: strip(v) for k, v in value.items() if k not in ("photo", "gender")}
         if isinstance(value, list):
             return [strip(v) for v in value]
         return value
@@ -939,6 +1070,7 @@ def build(previous):
     openstates = optional("Open States", lambda: openstates_governors(run, fetch(URLS["openstates"], timeout=120)))
     wikidata_govs = optional("Wikidata governors", lambda: wikidata_governors(run.today))
     wikipedia_govs = optional("Wikipedia governors", lambda: wikipedia_governors(run.today))
+    women = optional("Wikipedia female governors", wikipedia_female_governors)
 
     def need(value, label):
         if value is None:
@@ -990,8 +1122,9 @@ def build(previous):
         if holders is not None and not any(same_person(h["name"], person["name"]) for h in holders):
             run.note("%s: Wikidata lists %s, kept %s" % (key, [h["name"] for h in holders], person["name"]))
 
-    congress = congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens)
-    governors = governor_facts(run, openstates, wikidata_govs, wikipedia_govs)
+    sen_genders = senator_genders(run, legislators, congress_api, api_key)
+    congress = congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens, sen_genders)
+    governors = governor_facts(run, openstates, wikidata_govs, wikipedia_govs, women)
 
     states = {}
     for code, name in STATES.items():
