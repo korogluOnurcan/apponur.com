@@ -25,13 +25,13 @@ representatives (the unitedstates/images copy without the Congress.gov API), Wik
 President, Vice President, Chief Justice and governors (Open States' for governors Wikidata has none for).
 Photos are only shown next to the names: a new photo alone doesn't count as a change of the facts.
 
-Senators, governors and D.C.'s Delegate get a "gender" ("female" or "male"), for the languages whose titles
+Members of Congress and governors get a "gender" ("female" or "male"), for the languages whose titles
 have two forms ("Senador" / "Senadora"). It is never guessed from a name, and is written only when two
 sources agree; without it the apps show the title they always did, and the run doesn't fail:
 
   senators     congress-legislators        Congress.gov's title for the member (Mr., Mrs., Ms.); Wikidata
                                            when it has none or the API can't be reached
-  Delegate     Clerk of the House (title)  congress-legislators
+  House        Clerk of the House (title)  congress-legislators (representatives and D.C.'s Delegate)
   governors    Wikidata                    Wikipedia's list of female governors (no official file has it)
 
 A source can lag days behind a change, so one slow source doesn't hold a fact back once two others agree:
@@ -811,9 +811,12 @@ def congress_facts(run, legislators, clerk_seats, congress_api, wikidata_sens, s
                         run.issue("%s-%d: Clerk %s isn't confirmed by congress-legislators or Congress.gov"
                                   % (code, district, seat["name"]), "%s-%d" % (code, district))
                 if agreed == "seat":
-                    name = listed["name"] if listed and listed["bioguide"] == seat["bioguide"] else seat["name"]
+                    same = listed and listed["bioguide"] == seat["bioguide"]
+                    name = listed["name"] if same else seat["name"]
                     representatives.append(with_photo(
-                        {"district": district, "name": name, "party": seat["party"]},
+                        with_gender(run, "%s-%d" % (code, district),
+                                    {"district": district, "name": name, "party": seat["party"]},
+                                    seat["gender"], listed["gender"] if same else None),
                         member_photo(seat["bioguide"], name, [previous_reps.get(district)])))
                 elif agreed == "vacant":
                     representatives.append({"district": district, "vacant": True})
