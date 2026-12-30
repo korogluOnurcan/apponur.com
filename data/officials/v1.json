@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-30T06:16:39Z",
+ "checkedAt": "2026-12-30T06:18:33Z",
  "congress": 119,
  "factSources": {
   "chiefJustice": [
@@ -145,6 +145,7 @@
    "capital": "Juneau",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Jonathan Kreiss-Tomkins",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JKTphoto%20%28cropped%29.jpg?width=320"
@@ -160,11 +161,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Lisa Murkowski",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/m001153_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Dan Sullivan",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/s001198_200.jpg"
@@ -175,6 +178,7 @@
    "capital": "Montgomery",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Kay Ivey",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-Governor-Kay-Ivey%20%28cropped%202%29.jpg?width=320"
@@ -226,11 +230,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Tommy Tuberville",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/t000278_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Katie Boyd Britt",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/b001319_200.jpg"
@@ -241,9 +247,10 @@
    "capital": "Little Rock",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Sarah Huckabee Sanders",
     "party": "Republican",
-    "photo": "https://governor.arkansas.gov/wp-content/uploads/GovSHSOfficialHeadshot-2-683x1024.jpg"
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20Sarah%20Huckabee%20Sanders%202026.jpg?width=320"
    },
    "name": "Arkansas",
    "representatives": [
@@ -274,11 +281,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "John Boozman",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/b001236_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Tom Cotton",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c001095_200.jpg"
@@ -289,6 +298,7 @@
    "capital": "Phoenix",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Katie Hobbs",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Katie%20Hobbs%20in%202025.jpg?width=320"
@@ -352,11 +362,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Mark Kelly",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/k000377_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Ruben Gallego",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/c6870f487cf4bc9a568d8afbe61d754b_200.jpg"
@@ -367,6 +379,7 @@
    "capital": "Sacramento",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Gavin Newsom",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20of%20California%20Gavin%20Newsom%20%28cropped%203x4%29.jpg?width=320"
@@ -686,11 +699,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Alex Padilla",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/p000145_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Adam B. Schiff",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/677d870dfdb6cf36bbb649b3_200.jpg"
@@ -701,6 +716,7 @@
    "capital": "Denver",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Jared Polis",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jared%20Polis%20in%202026.jpg?width=320"
@@ -756,11 +772,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Michael F. Bennet",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/b001267_200.jpg"
     },
     {
+     "gender": "male",
      "name": "John W. Hickenlooper",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/h000273_200.jpg"
@@ -771,6 +789,7 @@
    "capital": "Hartford",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Ned Lamont",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20Ned%20Lamont%20of%20Connecticut%2C%20official%20portrait.jpg?width=320"
@@ -810,11 +829,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Richard Blumenthal",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/b001277_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Christopher Murphy",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/m001169_200.jpg"
@@ -824,6 +845,7 @@
   "DC": {
    "capital": null,
    "delegate": {
+    "gender": "female",
     "name": "Eleanor Holmes Norton",
     "party": "Democratic",
     "photo": "https://www.congress.gov/img/member/116_dg_dc_norton_eleanor_200.jpg",
@@ -838,6 +860,7 @@
    "capital": "Dover",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Matt Meyer",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Delmarva%20Chicken%20Association%20Booster%20BBQ%20-%2055313846273%20%28cropped%29.jpg?width=320"
@@ -853,11 +876,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Christopher A. Coons",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/c001088_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Lisa Blunt Rochester",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/b001303_200.jpg"
@@ -868,6 +893,7 @@
    "capital": "Tallahassee",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Ron DeSantis",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ron%20DeSantis%20113th%20Congress.jpg?width=320"
@@ -1043,11 +1069,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Rick Scott",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/s001217_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Ashley Moody",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/695d82c8550dfb80c3063bee_200.jpg"
@@ -1058,6 +1086,7 @@
    "capital": "Atlanta",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Brian P. Kemp",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Kemp%20portrait%2C%202024%20%28cropped%29%20%28cropped%29.jpg?width=320"
@@ -1151,11 +1180,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Jon Ossoff",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/o000174_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Raphael G. Warnock",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/w000790_200.jpg"
@@ -1166,6 +1197,7 @@
    "capital": "Honolulu",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Josh Green",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Green%20Official%20Photo%202022%20%28cropped%29.jpg?width=320"
@@ -1187,11 +1219,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Brian Schatz",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/s001194_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Mazie K. Hirono",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/h001042_200.jpg"
@@ -1202,8 +1236,10 @@
    "capital": "Des Moines",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Kim Reynolds",
-    "party": "Republican"
+    "party": "Republican",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim%20Reynolds%20-%20Official%20Portrait%20-%2083rd%20GA.jpg?width=320"
    },
    "name": "Iowa",
    "representatives": [
@@ -1234,11 +1270,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Chuck Grassley",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/b5b30dc4407d5ae57f15105d15cfec1e_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Joni Ernst",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/e000295_200.jpg"
@@ -1249,6 +1287,7 @@
    "capital": "Boise",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Brad Little",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Little%20official%20photo.jpg?width=320"
@@ -1270,11 +1309,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Mike Crapo",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c000880_200.jpg"
     },
     {
+     "gender": "male",
      "name": "James E. Risch",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/r000584_200.jpg"
@@ -1285,6 +1326,7 @@
    "capital": "Springfield",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "JB Pritzker",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20JB%20Pritzker%20Official%20Portrait.jpg?width=320"
@@ -1396,11 +1438,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Richard J. Durbin",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/d000563_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Tammy Duckworth",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/d000622_200.jpg"
@@ -1411,6 +1455,7 @@
    "capital": "Indianapolis",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Mike Braun",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Braun%2C%20Official%20Portrait%2C%20116th%20Congress.jpg?width=320"
@@ -1474,11 +1519,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Todd Young",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/y000064_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Jim Banks",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/677d83cbfdb6cf36bbb64998_200.jpg"
@@ -1489,6 +1536,7 @@
    "capital": "Topeka",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Laura Kelly",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Laura%20Kelly%20official%20photo%20%28cropped%29.jpg?width=320"
@@ -1522,11 +1570,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Jerry Moran",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/m000934_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Roger Marshall",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/m001198_200.jpg"
@@ -1537,6 +1587,7 @@
    "capital": "Frankfort",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Andy Beshear",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kentucky%20Air%20Guard%20supports%20governor%27s%20inauguration%20%281%29%20%28cropped%29.jpg?width=320"
@@ -1582,11 +1633,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Mitch McConnell",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/m000355_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Rand Paul",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/p000603_200.jpg"
@@ -1597,6 +1650,7 @@
    "capital": "Baton Rouge",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Jeff Landry",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Landry%202025.jpg?width=320"
@@ -1642,11 +1696,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Bill Cassidy",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c001075_200.jpg"
     },
     {
+     "gender": "male",
      "name": "John Kennedy",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/k000393_200.jpg"
@@ -1657,6 +1713,7 @@
    "capital": "Boston",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Maura Healey",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Maura%20Healey%2C%20official%20portrait%2C%20governor.jpg?width=320"
@@ -1720,11 +1777,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Elizabeth Warren",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/w000817_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Edward J. Markey",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/m000133_200.jpg"
@@ -1735,6 +1794,7 @@
    "capital": "Annapolis",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Wes Moore",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Wes%20Moore%20Official%20Governor%20Portrait.jpg?width=320"
@@ -1792,11 +1852,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Chris Van Hollen",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/bfd06b6d2baa5394bd0cf5ca0176014e_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Angela D. Alsobrooks",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/67acdbbf044eb506e25958f2_200.jpg"
@@ -1807,6 +1869,7 @@
    "capital": "Augusta",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Janet T. Mills",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Maine%20congressional%20delegation%20meets%20with%20Gov%20Janet%20Mills%20%28cropped%29.jpg?width=320"
@@ -1828,11 +1891,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Susan M. Collins",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c001035_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Angus S. King, Jr.",
      "party": "Independent",
      "photo": "https://www.congress.gov/img/member/k000383_200.jpg"
@@ -1843,6 +1908,7 @@
    "capital": "Lansing",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Gretchen Whitmer",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Gretchen%20Whitmer%20%28cropped%29.jpg?width=320"
@@ -1930,11 +1996,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Gary C. Peters",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/p000595_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Elissa Slotkin",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/6b243cfbfce0a8b6bfcc04dc_200.jpg"
@@ -1945,6 +2013,7 @@
    "capital": "Saint Paul",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Tim Walz",
     "party": "Democratic-Farmer-Labor",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim%20Walz%20by%20Gage%20Skidmore.jpg?width=320"
@@ -2002,11 +2071,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Amy Klobuchar",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/k000367_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Tina Smith",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/s001203_200.jpg"
@@ -2017,6 +2088,7 @@
    "capital": "Jefferson City",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Mike Kehoe",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Kehoe%202025%20%28cropped%29.jpg?width=320"
@@ -2074,11 +2146,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Josh Hawley",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/h001089_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Eric Schmitt",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/b66a0806e77f63e862391b15a0b1f753_200.jpg"
@@ -2089,6 +2163,7 @@
    "capital": "Jackson",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Tate Reeves",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gov.%20Tate%20Reeves%20Signs%20House%20Bill%201486%20%28cropped%29.jpg?width=320"
@@ -2122,11 +2197,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Roger F. Wicker",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/f49ac425119375e9fe6a075762734079_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Cindy Hyde-Smith",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/h001079_200.jpg"
@@ -2137,6 +2214,7 @@
    "capital": "Helena",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Greg Gianforte",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Greg%20Gianforte%20in%202025%20%28cropped%29.jpg?width=320"
@@ -2158,11 +2236,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Steve Daines",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/d000618_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Tim Sheehy",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/677d8231fdb6cf36bbb6498b_200.jpg"
@@ -2173,6 +2253,7 @@
    "capital": "Raleigh",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Josh Stein",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Stein.jpg?width=320"
@@ -2266,11 +2347,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Thom Tillis",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/t000476_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Ted Budd",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/b001305_200.jpg"
@@ -2281,6 +2364,7 @@
    "capital": "Bismarck",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Kelly Armstrong",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelly%20Armstrong.jpg?width=320"
@@ -2296,11 +2380,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "John Hoeven",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/h001061_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Kevin Cramer",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c001096_200.jpg"
@@ -2311,6 +2397,7 @@
    "capital": "Lincoln",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Jim Pillen",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jim%20Pillen%202023.jpg?width=320"
@@ -2338,11 +2425,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Deb Fischer",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/669ec7925d19788d1f2034a1_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Pete Ricketts",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/r000618_200.jpg"
@@ -2353,6 +2442,7 @@
    "capital": "Concord",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Kelly Ayotte",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/NH%20Governor%20Kelly%20Ayotte%20%28December%2011%2C%202025%29.jpg?width=320"
@@ -2374,11 +2464,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Jeanne Shaheen",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/s001181_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Margaret Wood Hassan",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/h001076_200.jpg"
@@ -2389,6 +2481,7 @@
    "capital": "Trenton",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Mikie Sherrill",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20of%20New%20Jersey%20Rebecca%20Michelle%20%22Mikie%22%20Sherrill.jpg?width=320"
@@ -2470,11 +2563,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Cory A. Booker",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/b001288_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Andy Kim",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/677d84cbfdb6cf36bbb649a1_200.jpg"
@@ -2485,6 +2580,7 @@
    "capital": "Santa Fe",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Michelle Lujan Grisham",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Lujan%20Grisham%20official%20photo.jpg?width=320"
@@ -2512,11 +2608,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Martin Heinrich",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/h001046_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Ben Ray Luján",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/444677102da26d1ab2e0365d4db904c5_200.jpg"
@@ -2527,6 +2625,7 @@
    "capital": "Carson City",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Joe Lombardo",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe%20Lombardo%20%2855512849370%29%28cropped%29.jpg?width=320"
@@ -2560,11 +2659,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Catherine Cortez Masto",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/c001113_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Jacky Rosen",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/r000608_200.jpg"
@@ -2575,6 +2676,7 @@
    "capital": "Albany",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Kathy Hochul",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathy%20Hochul%2C%20November%202017.jpeg?width=320"
@@ -2740,11 +2842,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Charles E. Schumer",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/s000148_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Kirsten E. Gillibrand",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/g000555_200.jpg"
@@ -2755,6 +2859,7 @@
    "capital": "Columbus",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Mike DeWine",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gov-Mike-DeWine.jpg?width=320"
@@ -2854,11 +2959,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Bernie Moreno",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/67c8694e6159152e59828afb_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Sherrod Brown",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/3b22e5443f6ef7a097b9a665568e0cf9_200.jpg"
@@ -2869,6 +2976,7 @@
    "capital": "Oklahoma City",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "J. Kevin Stitt",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Stitt%20%2855103789989%29%20%28cropped%29.jpg?width=320"
@@ -2908,11 +3016,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "James Lankford",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/l000575_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Kevin Hern",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/h001082_200.jpg"
@@ -2923,6 +3033,7 @@
    "capital": "Salem",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Tina Kotek",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tina%20Kotek%20official%20portrait%202021%283x4%20cropped%29.jpg?width=320"
@@ -2968,11 +3079,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Ron Wyden",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/w000779_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Jeff Merkley",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/m001176_200.jpg"
@@ -2983,6 +3096,7 @@
    "capital": "Harrisburg",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Josh Shapiro",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Shapiro%202022%20%28cropped%29.jpg?width=320"
@@ -3094,11 +3208,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "John Fetterman",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/f000479_200.jpg"
     },
     {
+     "gender": "male",
      "name": "David McCormick",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/677d85e0fdb6cf36bbb649aa_200.jpg"
@@ -3109,6 +3225,7 @@
    "capital": "Providence",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Dan McKee",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/RI%20Governor%20Daniel%20McKee.jpg?width=320"
@@ -3130,11 +3247,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Jack Reed",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/r000122_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Sheldon Whitehouse",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/w000802_200.jpg"
@@ -3145,6 +3264,7 @@
    "capital": "Columbia",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Henry McMaster",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20Henry%20McMaster.jpg?width=320"
@@ -3196,11 +3316,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Tim Scott",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/s001184_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Darline Graham",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/6ab6df93aeae0a5cbbfbea84_200.jpg"
@@ -3211,6 +3333,7 @@
    "capital": "Pierre",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Larry Rhoden",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Rhoden%202025%20%282%29%20%28cropped%29.jpg?width=320"
@@ -3226,11 +3349,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "John Thune",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/t000250_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Mike Rounds",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/r000605_200.jpg"
@@ -3241,6 +3366,7 @@
    "capital": "Nashville",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Bill Lee",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hob%20Nob%20on%20the%20State%20Line%20with%20Tennessee%20Governor%20Bill%20Lee%2C%20Bristol%20%28cropped%29.2.jpg?width=320"
@@ -3304,11 +3430,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Marsha Blackburn",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/b001243_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Bill Hagerty",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/h000601_200.jpg"
@@ -3319,6 +3447,7 @@
    "capital": "Austin",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Greg Abbott",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Greg%20Abbott%20at%20NASA%202024%20%28cropped%29.jpg?width=320"
@@ -3554,11 +3683,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "John Cornyn",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c001056_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Ted Cruz",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c001098_200.jpg"
@@ -3569,6 +3700,7 @@
    "capital": "Salt Lake City",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Spencer J. Cox",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Spencer%20Cox%20at%20the%20Economic%20Club%20of%20Washington%20D.C.%20%2853545313288%29.jpg?width=320"
@@ -3602,11 +3734,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Mike Lee",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/l000577_200.jpg"
     },
     {
+     "gender": "male",
      "name": "John R. Curtis",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/1b9d1007d6895a37da28a67cd8149803_200.jpg"
@@ -3617,6 +3751,7 @@
    "capital": "Richmond",
    "delegate": null,
    "governor": {
+    "gender": "female",
     "name": "Abigail Spanberger",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Abigail%20Spanberger%20-%20118th%20Congress.jpg?width=320"
@@ -3692,11 +3827,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Mark R. Warner",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/w000805_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Tim Kaine",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/k000384_200.jpg"
@@ -3707,6 +3844,7 @@
    "capital": "Montpelier",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Phil Scott",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Phil%20Scott%202019.png?width=320"
@@ -3722,11 +3860,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Bernard Sanders",
      "party": "Independent",
      "photo": "https://www.congress.gov/img/member/s000033_200.jpg"
     },
     {
+     "gender": "male",
      "name": "Peter Welch",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/fd3cb364b8bf93c25834cff750637802_200.jpg"
@@ -3737,6 +3877,7 @@
    "capital": "Olympia",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Bob Ferguson",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Ferguson%2003%20crop.jpg?width=320"
@@ -3806,11 +3947,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Patty Murray",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/1b52ad6d215684d847d1c2bf28b9b262_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Maria Cantwell",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/c000127_200.jpg"
@@ -3821,6 +3964,7 @@
    "capital": "Madison",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Tony Evers",
     "party": "Democratic",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony%20Evers%20-%202022%20%28crop%29.jpg?width=320"
@@ -3878,11 +4022,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "Ron Johnson",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/d522c3b291177f5fea1f3259232301ee_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Tammy Baldwin",
      "party": "Democratic",
      "photo": "https://www.congress.gov/img/member/b001230_200.jpg"
@@ -3893,6 +4039,7 @@
    "capital": "Charleston",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Patrick Morrisey",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick%20Morrisey%20by%20Gage%20Skidmore.jpg?width=320"
@@ -3914,11 +4061,13 @@
    ],
    "senators": [
     {
+     "gender": "female",
      "name": "Shelley Moore Capito",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/c001047_200.jpg"
     },
     {
+     "gender": "male",
      "name": "James C. Justice",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/67c86b5e6159152e59828b1a_200.jpg"
@@ -3929,6 +4078,7 @@
    "capital": "Cheyenne",
    "delegate": null,
    "governor": {
+    "gender": "male",
     "name": "Mark Gordon",
     "party": "Republican",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Wyoming%20Governor%20Mark%20Gordon%20expands%20partnership%20with%20Tunisia%20to%20enhance%20agriculture%20and%20civil%20protection%20%284%29%20%28cropped%29.jpg?width=320"
@@ -3944,11 +4094,13 @@
    ],
    "senators": [
     {
+     "gender": "male",
      "name": "John Barrasso",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/b001261_200.jpg"
     },
     {
+     "gender": "female",
      "name": "Cynthia M. Lummis",
      "party": "Republican",
      "photo": "https://www.congress.gov/img/member/l000571_200.jpg"
