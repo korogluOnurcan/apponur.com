@@ -15,9 +15,8 @@
 <meta name="theme-color" content="#0E1729" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico?v=3" sizes="32x32">
 <link rel="icon" href="/assets/brand/favicon.svg?v=3" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&text=APONUR&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="/assets/site.css">
 <script>
   // The app passes ?theme=dark|light so the page matches the app's own theme setting.
@@ -36,7 +35,7 @@
   .kb .note p{margin:0}
   .kb .search{position:relative;margin:0 0 8px}
   .kb .search svg{position:absolute;left:16px;top:50%;width:20px;height:20px;transform:translateY(-50%);color:var(--muted);pointer-events:none}
-  .kb .search input{width:100%;font:500 17px "Libre Franklin",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px 14px 46px;-webkit-appearance:none;appearance:none}
+  .kb .search input{width:100%;font:500 17px "Archivo",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px 14px 46px;-webkit-appearance:none;appearance:none}
   .kb .search input:focus{outline:3px solid var(--accent);outline-offset:1px}
   .kb .search input::placeholder{color:var(--muted)}
   .kb h2{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;letter-spacing:-.02em;margin:36px 0 6px}

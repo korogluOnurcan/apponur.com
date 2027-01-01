@@ -1,17 +1,16 @@
 <!doctype html>
-<html lang="es" data-fixed-lang="es">
+<html data-theme="light" lang="es" data-fixed-lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Examen de Ciudadanía 2027 en español: app de práctica | Apponur</title>
-<meta name="description" content="Examen de Ciudadanía de EE. UU. de Apponur: las 128 preguntas del examen cívico de 2025 y las 100 del de 2008, gratis y en español. Simulador de entrevista hablada, 41 lecciones en video y 20 exámenes para iPhone, iPad y Android.">
+<meta name="description" content="Prepárate para el examen de ciudadanía: las 128 preguntas en español, un simulador de entrevista hablada y 41 lecciones en video. Para iPhone, iPad y Android.">
 <link rel="canonical" href="https://apponur.com/es/">
 <link rel="alternate" hreflang="en" href="https://apponur.com/">
 <link rel="alternate" hreflang="es" href="https://apponur.com/es/">
 <link rel="alternate" hreflang="x-default" href="https://apponur.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#F6F8FB" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E1729" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0F1C38">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Apponur">
 <meta property="og:locale" content="es_US">
@@ -19,20 +18,22 @@
 <meta property="og:url" content="https://apponur.com/es/">
 <meta property="og:title" content="Examen de Ciudadanía de EE. UU. de Apponur: practica en español">
 <meta property="og:description" content="Las 128 preguntas del examen cívico de 2025 y las del de 2008, con simulador de entrevista hablada, 41 lecciones en video y 20 exámenes de práctica.">
-<meta property="og:image" content="https://apponur.com/assets/og-image-es.png">
+<meta property="og:image" content="https://apponur.com/assets/og-2027-es.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logo de Apponur junto a una tarjeta: ¿Cuál es la ley suprema de la nación?">
+<meta property="og:image:alt" content="Una oficial de entrevistas en su escritorio, junto a las palabras: Oye la pregunta. Di la respuesta.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=1617090965">
 <link rel="icon" href="/favicon.ico?v=3" sizes="32x32">
 <link rel="icon" href="/assets/brand/favicon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest?v=3">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700&family=Montserrat:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&text=APONUR&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/home.min.css">
+<link rel="stylesheet" href="/assets/home.css">
 <script src="/assets/lang.js"></script>
 <script type="application/ld+json">
 {
@@ -73,10 +74,11 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="wrap">
-  <header class="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="st" viewBox="0 0 10 10" width="10" height="10" overflow="visible"><path d="M5 .7 6.06 3.55 9.09 3.67 6.71 5.56 7.53 8.48 5 6.8 2.47 8.48 3.29 5.56 .91 3.67 3.94 3.55Z"/></symbol></svg>
+<div class="bar">
+<header class="top">
     <a class="brand" href="/es/" aria-label="Apponur, inicio"><img class="brand-mark" src="/assets/brand/mark.svg" alt="" width="25" height="44"><span class="brand-text"><span class="brand-name">Apponur</span><span class="brand-orn" aria-hidden="true"><i></i><b></b><i></i></span><span class="brand-tag">Tu llave a la ciudadanía</span></span></a>
     <nav aria-label="Principal">
       <a class="navlink" href="/es/examen-civico/">Guía</a>
@@ -92,172 +94,162 @@
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero">
-      <div>
-        <p class="eyebrow">Exámenes cívicos 2025 y 2008</p>
-        <h1>Aprueba tu examen de ciudadanía <em>con confianza.</em></h1>
-        <p class="lede">Estudia todas las preguntas cívicas de USCIS, practica la entrevista en voz alta y llega sabiendo las respuestas. En iPhone, iPad y Android, con la app en español.</p>
-        <div class="stores">
-          <a class="store ios" href="https://apps.apple.com/us/app/id1617090965">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.46 1.97-1.07.02-1.42-.64-2.65-.64-1.23 0-1.62.62-2.64.66-1.06.04-1.87-1.06-2.54-2.03-1.38-2-2.43-5.64-1.02-8.1.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.65.7.64 0 1.82-.86 3.07-.74.52.02 1.99.21 2.93 1.59-.08.05-1.75 1.02-1.73 3.05zM14.36 4.98c.56-.68.94-1.63.84-2.57-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.57-.85 2.49.9.07 1.82-.46 2.38-1.14z"/></svg>
-            <span><small>Descárgalo en el</small><b>App Store</b></span>
-          </a>
-          <a class="store android" href="https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.3v17.4c0 .3.17.56.42.68L13.6 12 4.42 2.62A.75.75 0 0 0 4 3.3zm10.68 7.62 2.5-2.5L6.1 2.1l8.58 8.82zm0 2.16L6.1 21.9l11.08-6.32-2.5-2.5zm5.97-2.04-2.4-1.37-2.73 2.33 2.73 2.33 2.4-1.37c.7-.4.7-1.52 0-1.92z"/></svg>
-            <span><small>Disponible en</small><b>Google Play</b></span>
-          </a>
-        </div>
-        <ul class="ticks">
-          <li>Todas las preguntas y respuestas gratis</li>
-          <li>Funciona sin internet</li>
-          <li>Respuestas de tu estado</li>
-        </ul>
-      </div>
+</div>
 
+<main id="main">
+  <section class="door">
+    <div class="stage">
+      <div class="hero-copy">
+        <h1>Aprueba tu examen de ciudadanía</h1>
+        <p class="lede">Estudia todas las preguntas cívicas de USCIS, practica la entrevista en voz alta y llega sabiendo las respuestas.</p>
+        <div class="stores"><a class="store ios" href="https://apps.apple.com/us/app/id1617090965"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.46 1.97-1.07.02-1.42-.64-2.65-.64-1.23 0-1.62.62-2.64.66-1.06.04-1.87-1.06-2.54-2.03-1.38-2-2.43-5.64-1.02-8.1.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.65.7.64 0 1.82-.86 3.07-.74.52.02 1.99.21 2.93 1.59-.08.05-1.75 1.02-1.73 3.05zM14.36 4.98c.56-.68.94-1.63.84-2.57-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.57-.85 2.49.9.07 1.82-.46 2.38-1.14z"/></svg><span><small>Descárgalo en el</small><b>App Store</b></span></a><a class="store android" href="https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.3v17.4c0 .3.17.56.42.68L13.6 12 4.42 2.62A.75.75 0 0 0 4 3.3zm10.68 7.62 2.5-2.5L6.1 2.1l8.58 8.82zm0 2.16L6.1 21.9l11.08-6.32-2.5-2.5zm5.97-2.04-2.4-1.37-2.73 2.33 2.73 2.33 2.4-1.37c.7-.4.7-1.52 0-1.92z"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a></div>
+        <p class="free">Todas las preguntas y respuestas son gratis, y funciona sin internet. Para iPhone, iPad y Android, con la app en español.</p>
+      </div>
+      <div class="room">
+        <div class="scene" aria-hidden="true"><img src="/assets/home/room.webp" alt="" width="2340" height="960" fetchpriority="high"><video class="v-idle" muted loop playsinline preload="none" poster="/assets/home/officer.webp" data-src="/assets/home/officer-idle.mp4"></video><video class="v-ask" muted playsinline preload="none" data-src="/assets/home/officer-ask.mp4"></video></div>
+        <div class="ask">
+          <h2><span class="ask-q" lang="en">How many senators does each state have?</span><span class="tr">¿Cuántos senadores tiene cada estado?</span></h2>
+          <div class="ask-act"><button type="button" class="key-btn" data-do="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4.5v-15L8 9zM16 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>Escucha la pregunta</button></div>
+          <div class="picks" role="group" aria-label="¿Qué responderías?"><p>¿Qué responderías?</p><div><button type="button" class="pick" lang="en" data-say="Casi. Inténtalo otra vez: es el mismo número para todos los estados.">Four</button><button type="button" class="pick" lang="en" data-say="“That’s correct.” Dos senadores por estado, 100 en total." data-right>Two</button><button type="button" class="pick" lang="en" data-say="Ese es todo el Senado. ¿Cuántos tiene un solo estado?">One hundred</button></div></div>
+          <p class="verdict" aria-live="polite"></p>
+          <p class="ask-next"><a class="golink" href="#quiz-sec">Prueba otras 20 preguntas</a></p>
+          <p class="ask-note">La entrevista real es en inglés y respondes en voz alta. En el simulador de la app puedes practicar en inglés o en español.</p>
+        </div>
+      </div>
+      <svg class="rim" aria-hidden="true"><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7D58B"/><stop offset=".5" stop-color="#D9A84A"/><stop offset="1" stop-color="#A9781F"/></linearGradient></defs><path/></svg>
+    </div>
+    <script>(function(){var d=document.documentElement;d.classList.add("motion");window.__door=function(p){var s=document.querySelector(".stage"),r=s.querySelector(".room"),g=s.querySelector(".rim path"),c=s.querySelector(".scene"),a=s.querySelector(".hero-copy"),W=s.clientWidth,H=s.clientHeight,m=W<861&&W<H*1.2,u=m?Math.max(W/700,H/1270):Math.max(H*1.2/1280,W*.72/1870),cx=m?W/2:W*.72,fx=1880,fy=345,cut=m?(H<720?56:10):34,ey=(fy-cut)*u,top=m?a.offsetTop+a.offsetHeight+18:H*.13,k0=m?Math.max(3,Math.min(W/78,(H-top)/78)):H*.8/111,y0=top+25*k0,e=p*p*(3-2*p),far=Math.hypot(Math.max(cx,W-cx),Math.max(ey,H-ey)),k1=far/22,k=k0*Math.pow(k1/k0,e),cy=y0+(ey-y0)*Math.min(1,e*1.6),z=Math.min(1,50*k0/(395*u)),sc=z+(1-z)*Math.min(1,e*1.25),X=function(x){return(cx+(x-100)*k).toFixed(1)},Y=function(y){return(cy+(y-66)*k).toFixed(1)},A=(25*k).toFixed(1),q="M"+X(100)+" "+Y(41)+"A"+A+" "+A+" 0 0 1 "+X(114.5)+" "+Y(86.4)+"L"+X(129)+" "+Y(152)+"H"+X(108.5)+"L"+X(100)+" "+Y(132.5)+"L"+X(91.5)+" "+Y(152)+"H"+X(71)+"L"+X(85.5)+" "+Y(86.4)+"A"+A+" "+A+" 0 0 1 "+X(100)+" "+Y(41)+"Z";r.style.clipPath=p>=1?"none":'path("'+q+'")';g.setAttribute("d",q);g.style.strokeWidth=(3*k0*Math.pow(k/k0,.6)).toFixed(1);g.style.opacity=p>=1?0:1;c.style.width=3120*u+"px";c.style.transform="translate("+(cx-fx*u*sc).toFixed(1)+"px,"+(cy-fy*u*sc).toFixed(1)+"px) scale("+sc.toFixed(4)+")";s.style.setProperty("--p",p)};window.__door(0)})()</script>
+  </section>
+
+  <section class="try" id="quiz-sec" aria-labelledby="th">
+    <div>
+      <h2 id="th">Haz aquí el primer examen</h2>
+      <p class="intro">Esta es la misma pantalla de la app con su Prueba 1 gratuita: 20 preguntas, con una explicación después de cada respuesta. Al final ves tu puntaje, igual que en la app.</p>
+    </div>
       <div class="demo">
         <div class="phone">
           <div class="screen">
             <div class="status" aria-hidden="true"><span>9:41</span><span class="bat"></span></div>
-            <div class="app-ui" id="quiz" lang="es"><div class="app-page"><div class="a-bar"><span class="a-circle"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><div class="a-titles"><div class="a-title">Pruebas cívicas</div><div class="a-sub">Prueba 1</div></div></div><div class="a-head"><span class="c">0</span><span class="pos">Pregunta 1/20</span><span class="w">0</span></div><div class="a-view"><div class="a-scroll"><p class="a-q">¿Cuál es la forma de gobierno de los Estados Unidos?</p><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">República (república federal basada en la Constitución)</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Democracia Directa</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Monarquía Constitucional</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Dictadura Totalitaria</span></button></div></div></div><div class="a-prog"><i></i></div><div class="a-nav"><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><span class="fav"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m480-219.09-151.61 64.66q-53 22.08-100.3-9.09-47.31-31.18-47.31-88.22v-501.48q0-44.3 30.85-75.15 30.85-30.85 75.15-30.85h386.44q44.3 0 75.15 30.85 30.85 30.85 30.85 75.15v501.48q0 57.04-47.31 88.22-47.3 31.17-100.3 9.09L480-219.09Zm0-115.69 193.22 82.61v-501.05H286.78v501.05L480-334.78Zm0-418.44H286.78h386.44H480Z"/></svg></span><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M485.91-480 338.96-626.96Q324-641.91 324-664t14.96-37.04Q353.91-716 376-716t37.04 14.96l183.44 183.43q7.69 7.7 11.61 17.52Q612-490.26 612-480t-3.91 20.09q-3.92 9.82-11.61 17.52L413.04-258.96Q398.09-244 376-244t-37.04-14.96Q324-273.91 324-296t14.96-37.04L485.91-480Z"/></svg></span></div></div></div>
+            <div class="app-ui" id="quiz" data-lenis-prevent lang="es"><div class="app-page"><div class="a-bar"><span class="a-circle"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><div class="a-titles"><div class="a-title">Pruebas cívicas</div><div class="a-sub">Prueba 1</div></div></div><div class="a-head"><span class="c">0</span><span class="pos">Pregunta 1/20</span><span class="w">0</span></div><div class="a-view"><div class="a-scroll"><p class="a-q">¿Cuál es la forma de gobierno de los Estados Unidos?</p><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">República (república federal basada en la Constitución)</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Democracia Directa</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Monarquía Constitucional</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Dictadura Totalitaria</span></button></div></div></div><div class="a-prog"><i></i></div><div class="a-nav"><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><span class="fav"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m480-219.09-151.61 64.66q-53 22.08-100.3-9.09-47.31-31.18-47.31-88.22v-501.48q0-44.3 30.85-75.15 30.85-30.85 75.15-30.85h386.44q44.3 0 75.15 30.85 30.85 30.85 30.85 75.15v501.48q0 57.04-47.31 88.22-47.3 31.17-100.3 9.09L480-219.09Zm0-115.69 193.22 82.61v-501.05H286.78v501.05L480-334.78Zm0-418.44H286.78h386.44H480Z"/></svg></span><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M485.91-480 338.96-626.96Q324-641.91 324-664t14.96-37.04Q353.91-716 376-716t37.04 14.96l183.44 183.43q7.69 7.7 11.61 17.52Q612-490.26 612-480t-3.91 20.09q-3.92 9.82-11.61 17.52L413.04-258.96Q398.09-244 376-244t-37.04-14.96Q324-273.91 324-296t14.96-37.04L485.91-480Z"/></svg></span></div></div></div>
           </div>
         </div>
-        <p class="demo-cap"><b>Pruébalo:</b> la Prueba 1 gratuita de la app, en su misma pantalla.</p>
       </div>
-    </section>
+  </section>
 
-    <div class="stats" role="list">
-      <div role="listitem"><b>128</b><span>preguntas en el examen cívico de 2025</span></div>
-      <div role="listitem"><b>100</b><span>preguntas en el examen cívico de 2008</span></div>
-      <div role="listitem"><b>20</b><span>exámenes de práctica con explicaciones</span></div>
-      <div role="listitem"><b>41</b><span>lecciones cortas en video</span></div>
-    </div>
-
-    <section class="block first" aria-labelledby="vh">
+  <section class="canton" aria-labelledby="vh">
+    <div class="in">
       <h2 id="vh">¿Qué examen cívico vas a tomar?</h2>
-      <p class="intro">Depende de la fecha en que presentaste el Formulario N-400, la solicitud de naturalización. La app incluye las dos versiones y eliges la tuya al empezar.</p>
-      <div class="versions">
-        <div class="version">
-          <p class="when">Presentado el 20 de octubre de 2025 o después</p>
+      <div class="which"><p class="intro">Depende de la fecha en que presentaste el Formulario N-400, la solicitud de naturalización. La app incluye las dos versiones y eliges la tuya al empezar.</p>
+      <form class="checker" hidden data-r25="Tomas el &lt;b&gt;examen de 2025&lt;/b&gt;. Estudia 128 preguntas, responde hasta 20 y aprueba con 12." data-r08="Tomas el &lt;b&gt;examen de 2008&lt;/b&gt;. Estudia 100 preguntas, responde hasta 10 y aprueba con 6." data-s25="Tomas el &lt;b&gt;examen de 2025&lt;/b&gt;, pero solo estudias las &lt;a href=&quot;/es/preguntas-ciudadania-65-20/&quot;&gt;20 preguntas con estrella&lt;/a&gt;. Respondes 10 y apruebas con 6." data-s08="Tomas el &lt;b&gt;examen de 2008&lt;/b&gt;, pero solo estudias las &lt;a href=&quot;/es/preguntas-ciudadania-65-20/&quot;&gt;20 preguntas con estrella&lt;/a&gt;. Respondes 10 y apruebas con 6.">
+        <label for="filed">¿Cuándo presentaste tu N-400?</label><input id="filed" type="date" name="filed">
+        <label class="tick"><input type="checkbox" name="old">Tengo 65 años o más y 20 años con tarjeta verde</label>
+        <p aria-live="polite"></p>
+      </form></div>
+      <div class="tests">
+        <div class="test" data-v="2025">
           <h3>Examen cívico de 2025</h3>
-          <div class="count">128 <small>preguntas</small></div>
-          <ul>
-            <li><span>Preguntas en la entrevista</span><b>hasta 20</b></li>
-            <li><span>Para aprobar</span><b>12 correctas</b></li>
-            <li><span>Lista 65/20</span><b>20 preguntas</b></li>
+          <p class="when">Presentado el 20 de octubre de 2025 o después</p>
+          <svg class="stars" viewBox="0 0 160 80" aria-hidden="true"><use href="#st" x="0" y="0" class="s1"/><use href="#st" x="10" y="0" class="s1"/><use href="#st" x="20" y="0" class="s1"/><use href="#st" x="30" y="0" class="s1"/><use href="#st" x="40" y="0" class="s1"/><use href="#st" x="50" y="0" class="s1"/><use href="#st" x="60" y="0" class="s1"/><use href="#st" x="70" y="0" class="s1"/><use href="#st" x="80" y="0" class="s1"/><use href="#st" x="90" y="0" class="s3"/><use href="#st" x="100" y="0" class="s1"/><use href="#st" x="110" y="0" class="s1"/><use href="#st" x="120" y="0" class="s3"/><use href="#st" x="130" y="0" class="s1"/><use href="#st" x="140" y="0" class="s3"/><use href="#st" x="150" y="0" class="s2"/><use href="#st" x="0" y="10" class="s1"/><use href="#st" x="10" y="10" class="s2"/><use href="#st" x="20" y="10" class="s3"/><use href="#st" x="30" y="10" class="s1"/><use href="#st" x="40" y="10" class="s1"/><use href="#st" x="50" y="10" class="s1"/><use href="#st" x="60" y="10" class="s3"/><use href="#st" x="70" y="10" class="s2"/><use href="#st" x="80" y="10" class="s3"/><use href="#st" x="90" y="10" class="s1"/><use href="#st" x="100" y="10" class="s1"/><use href="#st" x="110" y="10" class="s1"/><use href="#st" x="120" y="10" class="s1"/><use href="#st" x="130" y="10" class="s1"/><use href="#st" x="140" y="10" class="s1"/><use href="#st" x="150" y="10" class="s2"/><use href="#st" x="0" y="20" class="s1"/><use href="#st" x="10" y="20" class="s1"/><use href="#st" x="20" y="20" class="s1"/><use href="#st" x="30" y="20" class="s1"/><use href="#st" x="40" y="20" class="s1"/><use href="#st" x="50" y="20" class="s1"/><use href="#st" x="60" y="20" class="s3"/><use href="#st" x="70" y="20" class="s1"/><use href="#st" x="80" y="20" class="s1"/><use href="#st" x="90" y="20" class="s1"/><use href="#st" x="100" y="20" class="s1"/><use href="#st" x="110" y="20" class="s1"/><use href="#st" x="120" y="20" class="s1"/><use href="#st" x="130" y="20" class="s1"/><use href="#st" x="140" y="20" class="s1"/><use href="#st" x="150" y="20" class="s1"/><use href="#st" x="0" y="30" class="s1"/><use href="#st" x="10" y="30" class="s1"/><use href="#st" x="20" y="30" class="s1"/><use href="#st" x="30" y="30" class="s1"/><use href="#st" x="40" y="30" class="s1"/><use href="#st" x="50" y="30" class="s1"/><use href="#st" x="60" y="30" class="s3"/><use href="#st" x="70" y="30" class="s1"/><use href="#st" x="80" y="30" class="s1"/><use href="#st" x="90" y="30" class="s2"/><use href="#st" x="100" y="30" class="s1"/><use href="#st" x="110" y="30" class="s1"/><use href="#st" x="120" y="30" class="s1"/><use href="#st" x="130" y="30" class="s2"/><use href="#st" x="140" y="30" class="s1"/><use href="#st" x="150" y="30" class="s1"/><use href="#st" x="0" y="40" class="s1"/><use href="#st" x="10" y="40" class="s1"/><use href="#st" x="20" y="40" class="s1"/><use href="#st" x="30" y="40" class="s1"/><use href="#st" x="40" y="40" class="s1"/><use href="#st" x="50" y="40" class="s1"/><use href="#st" x="60" y="40" class="s1"/><use href="#st" x="70" y="40" class="s1"/><use href="#st" x="80" y="40" class="s1"/><use href="#st" x="90" y="40" class="s1"/><use href="#st" x="100" y="40" class="s1"/><use href="#st" x="110" y="40" class="s1"/><use href="#st" x="120" y="40" class="s1"/><use href="#st" x="130" y="40" class="s1"/><use href="#st" x="140" y="40" class="s1"/><use href="#st" x="150" y="40" class="s1"/><use href="#st" x="0" y="50" class="s1"/><use href="#st" x="10" y="50" class="s1"/><use href="#st" x="20" y="50" class="s3"/><use href="#st" x="30" y="50" class="s1"/><use href="#st" x="40" y="50" class="s1"/><use href="#st" x="50" y="50" class="s1"/><use href="#st" x="60" y="50" class="s1"/><use href="#st" x="70" y="50" class="s1"/><use href="#st" x="80" y="50" class="s1"/><use href="#st" x="90" y="50" class="s1"/><use href="#st" x="100" y="50" class="s1"/><use href="#st" x="110" y="50" class="s1"/><use href="#st" x="120" y="50" class="s1"/><use href="#st" x="130" y="50" class="s3"/><use href="#st" x="140" y="50" class="s1"/><use href="#st" x="150" y="50" class="s1"/><use href="#st" x="0" y="60" class="s1"/><use href="#st" x="10" y="60" class="s1"/><use href="#st" x="20" y="60" class="s1"/><use href="#st" x="30" y="60" class="s1"/><use href="#st" x="40" y="60" class="s1"/><use href="#st" x="50" y="60" class="s3"/><use href="#st" x="60" y="60" class="s1"/><use href="#st" x="70" y="60" class="s1"/><use href="#st" x="80" y="60" class="s1"/><use href="#st" x="90" y="60" class="s1"/><use href="#st" x="100" y="60" class="s1"/><use href="#st" x="110" y="60" class="s2"/><use href="#st" x="120" y="60" class="s2"/><use href="#st" x="130" y="60" class="s1"/><use href="#st" x="140" y="60" class="s1"/><use href="#st" x="150" y="60" class="s3"/><use href="#st" x="0" y="70" class="s1"/><use href="#st" x="10" y="70" class="s1"/><use href="#st" x="20" y="70" class="s1"/><use href="#st" x="30" y="70" class="s1"/><use href="#st" x="40" y="70" class="s1"/><use href="#st" x="50" y="70" class="s1"/><use href="#st" x="60" y="70" class="s1"/><use href="#st" x="70" y="70" class="s1"/><use href="#st" x="80" y="70" class="s1"/><use href="#st" x="90" y="70" class="s1"/><use href="#st" x="100" y="70" class="s1"/><use href="#st" x="110" y="70" class="s1"/><use href="#st" x="120" y="70" class="s1"/><use href="#st" x="130" y="70" class="s1"/><use href="#st" x="140" y="70" class="s1"/><use href="#st" x="150" y="70" class="s1"/></svg>
+          <ul class="key">
+            <li class="k1"><b>128</b><span>preguntas para estudiar</span></li>
+            <li class="k2"><b>20</b><span>te hacen en la entrevista, como máximo</span></li>
+            <li class="k3"><b>12</b><span>respuestas correctas para aprobar</span></li>
           </ul>
-          <a class="more" href="/es/128-preguntas-ciudadania/">Ver las 128 preguntas</a>
+          <a class="golink" href="/es/128-preguntas-ciudadania/">Ver las 128 preguntas</a>
         </div>
-        <div class="version">
-          <p class="when">Presentado antes del 20 de octubre de 2025</p>
+        <div class="test" data-v="2008">
           <h3>Examen cívico de 2008</h3>
-          <div class="count">100 <small>preguntas</small></div>
-          <ul>
-            <li><span>Preguntas en la entrevista</span><b>hasta 10</b></li>
-            <li><span>Para aprobar</span><b>6 correctas</b></li>
-            <li><span>Lista 65/20</span><b>20 preguntas</b></li>
+          <p class="when">Presentado antes del 20 de octubre de 2025</p>
+          <svg class="stars" viewBox="0 0 100 100" aria-hidden="true"><use href="#st" x="0" y="0" class="s1"/><use href="#st" x="10" y="0" class="s1"/><use href="#st" x="20" y="0" class="s1"/><use href="#st" x="30" y="0" class="s1"/><use href="#st" x="40" y="0" class="s1"/><use href="#st" x="50" y="0" class="s1"/><use href="#st" x="60" y="0" class="s1"/><use href="#st" x="70" y="0" class="s1"/><use href="#st" x="80" y="0" class="s2"/><use href="#st" x="90" y="0" class="s1"/><use href="#st" x="0" y="10" class="s1"/><use href="#st" x="10" y="10" class="s1"/><use href="#st" x="20" y="10" class="s1"/><use href="#st" x="30" y="10" class="s1"/><use href="#st" x="40" y="10" class="s1"/><use href="#st" x="50" y="10" class="s1"/><use href="#st" x="60" y="10" class="s3"/><use href="#st" x="70" y="10" class="s1"/><use href="#st" x="80" y="10" class="s1"/><use href="#st" x="90" y="10" class="s1"/><use href="#st" x="0" y="20" class="s1"/><use href="#st" x="10" y="20" class="s1"/><use href="#st" x="20" y="20" class="s1"/><use href="#st" x="30" y="20" class="s1"/><use href="#st" x="40" y="20" class="s1"/><use href="#st" x="50" y="20" class="s1"/><use href="#st" x="60" y="20" class="s1"/><use href="#st" x="70" y="20" class="s1"/><use href="#st" x="80" y="20" class="s1"/><use href="#st" x="90" y="20" class="s1"/><use href="#st" x="0" y="30" class="s3"/><use href="#st" x="10" y="30" class="s1"/><use href="#st" x="20" y="30" class="s1"/><use href="#st" x="30" y="30" class="s1"/><use href="#st" x="40" y="30" class="s1"/><use href="#st" x="50" y="30" class="s1"/><use href="#st" x="60" y="30" class="s1"/><use href="#st" x="70" y="30" class="s1"/><use href="#st" x="80" y="30" class="s1"/><use href="#st" x="90" y="30" class="s1"/><use href="#st" x="0" y="40" class="s1"/><use href="#st" x="10" y="40" class="s1"/><use href="#st" x="20" y="40" class="s1"/><use href="#st" x="30" y="40" class="s1"/><use href="#st" x="40" y="40" class="s1"/><use href="#st" x="50" y="40" class="s1"/><use href="#st" x="60" y="40" class="s1"/><use href="#st" x="70" y="40" class="s3"/><use href="#st" x="80" y="40" class="s1"/><use href="#st" x="90" y="40" class="s1"/><use href="#st" x="0" y="50" class="s1"/><use href="#st" x="10" y="50" class="s1"/><use href="#st" x="20" y="50" class="s1"/><use href="#st" x="30" y="50" class="s1"/><use href="#st" x="40" y="50" class="s1"/><use href="#st" x="50" y="50" class="s1"/><use href="#st" x="60" y="50" class="s1"/><use href="#st" x="70" y="50" class="s1"/><use href="#st" x="80" y="50" class="s1"/><use href="#st" x="90" y="50" class="s1"/><use href="#st" x="0" y="60" class="s2"/><use href="#st" x="10" y="60" class="s1"/><use href="#st" x="20" y="60" class="s1"/><use href="#st" x="30" y="60" class="s1"/><use href="#st" x="40" y="60" class="s1"/><use href="#st" x="50" y="60" class="s1"/><use href="#st" x="60" y="60" class="s1"/><use href="#st" x="70" y="60" class="s1"/><use href="#st" x="80" y="60" class="s1"/><use href="#st" x="90" y="60" class="s3"/><use href="#st" x="0" y="70" class="s1"/><use href="#st" x="10" y="70" class="s1"/><use href="#st" x="20" y="70" class="s1"/><use href="#st" x="30" y="70" class="s1"/><use href="#st" x="40" y="70" class="s2"/><use href="#st" x="50" y="70" class="s3"/><use href="#st" x="60" y="70" class="s1"/><use href="#st" x="70" y="70" class="s3"/><use href="#st" x="80" y="70" class="s1"/><use href="#st" x="90" y="70" class="s1"/><use href="#st" x="0" y="80" class="s2"/><use href="#st" x="10" y="80" class="s1"/><use href="#st" x="20" y="80" class="s1"/><use href="#st" x="30" y="80" class="s1"/><use href="#st" x="40" y="80" class="s1"/><use href="#st" x="50" y="80" class="s1"/><use href="#st" x="60" y="80" class="s1"/><use href="#st" x="70" y="80" class="s1"/><use href="#st" x="80" y="80" class="s1"/><use href="#st" x="90" y="80" class="s1"/><use href="#st" x="0" y="90" class="s1"/><use href="#st" x="10" y="90" class="s1"/><use href="#st" x="20" y="90" class="s1"/><use href="#st" x="30" y="90" class="s1"/><use href="#st" x="40" y="90" class="s1"/><use href="#st" x="50" y="90" class="s1"/><use href="#st" x="60" y="90" class="s1"/><use href="#st" x="70" y="90" class="s1"/><use href="#st" x="80" y="90" class="s1"/><use href="#st" x="90" y="90" class="s1"/></svg>
+          <ul class="key">
+            <li class="k1"><b>100</b><span>preguntas para estudiar</span></li>
+            <li class="k2"><b>10</b><span>te hacen en la entrevista, como máximo</span></li>
+            <li class="k3"><b>6</b><span>respuestas correctas para aprobar</span></li>
           </ul>
-          <a class="more" href="/es/100-preguntas-ciudadania/">Ver las 100 preguntas</a>
+          <a class="golink" href="/es/100-preguntas-ciudadania/">Ver las 100 preguntas</a>
         </div>
       </div>
-      <p class="versions-note">¿No sabes qué fecha aplica? Revisa tu aviso de recibo del N-400 o la <a href="https://www.uscis.gov/es/ciudadania" rel="noopener">página de ciudadanía de USCIS</a>.</p>
-    </section>
+      <p class="small">¿No sabes qué fecha aplica? Revisa tu aviso de recibo del N-400 o la <a href="https://www.uscis.gov/es/ciudadania" rel="noopener">página de ciudadanía de USCIS</a>. Si tienes 65 años o más y 20 años con tarjeta verde, estudias una lista más corta: mira las <a href="/es/preguntas-ciudadania-65-20/">preguntas 65/20</a>.</p>
+    </div>
+  </section>
 
-    <section class="block" id="study" aria-labelledby="sth">
-      <h2 id="sth">Estudia gratis en este sitio web</h2>
-      <p class="intro">Todas las preguntas y respuestas oficiales en español e inglés, y las partes de la entrevista que muchos olvidan preparar. No necesitas una cuenta.</p>
-      <ul class="features study">
-        <li><h3><a href="/es/128-preguntas-ciudadania/">Las 128 preguntas cívicas</a></h3><p>El examen de 2025, en español e inglés.</p></li>
-        <li><h3><a href="/es/100-preguntas-ciudadania/">Las 100 preguntas cívicas</a></h3><p>El examen de 2008, para los N-400 presentados antes del 20 de octubre de 2025.</p></li>
-        <li><h3><a href="/es/examen-de-practica/">Examen de práctica</a></h3><p>Preguntas nuevas cada vez, con las reglas de la entrevista.</p></li>
-        <li><h3><a href="/es/examen-lectura-escritura/">Examen de lectura y escritura</a></h3><p>Las listas oficiales de palabras, oraciones y dictado.</p></li>
-        <li><h3><a href="/es/preguntas-n-400/">Preguntas del N-400</a></h3><p>Lo que el oficial pregunta sobre tu formulario, en inglés y español.</p></li>
-        <li><h3><a href="/es/entrevista-de-ciudadania/">La entrevista de ciudadanía</a></h3><p>Qué llevar, qué pasa ese día y qué sigue después.</p></li>
-      </ul>
-      <p class="versions-note">¿Tienes 65 años o más, o muchos años como residente permanente? Mira las <a href="/es/preguntas-ciudadania-65-20/">preguntas 65/20</a> y quién puede hacer la <a href="/es/ciudadania-en-espanol/">ciudadanía en español</a>. Para tu gobernador y tus senadores, mira las <a href="/es/respuestas-por-estado/">respuestas de tu estado</a>.</p>
-    </section>
-
-    <section class="block" aria-labelledby="ih">
-      <h2 id="ih">Cómo es el examen de naturalización</h2>
-      <p class="intro">El examen se hace durante tu entrevista de ciudadanía en una oficina de USCIS. Tiene dos partes, inglés y educación cívica, y puedes prepararte para las dos en la app.</p>
-      <ol class="steps">
-        <li><h3>Hablar</h3><p>El oficial evalúa tu inglés hablado mientras repasa contigo tu solicitud N-400.</p></li>
-        <li><h3>Leer</h3><p>Lees en voz alta una de hasta tres oraciones. Con una correcta apruebas.</p></li>
-        <li><h3>Escribir</h3><p>Escribes una de hasta tres oraciones que el oficial te dicta.</p></li>
-        <li><h3>Cívica</h3><p>El oficial te hace preguntas sobre historia y gobierno de EE. UU. Respondes en voz alta.</p></li>
+  <section class="stripes" aria-labelledby="ih">
+      <div class="in"><h2 id="ih">Cómo es el examen de naturalización</h2>
+      <p class="intro">El examen se hace durante tu entrevista de ciudadanía en una oficina de USCIS. Tiene dos partes, inglés y educación cívica, y puedes prepararte para las dos en la app. <a href="/es/examen-civico/">Lee la guía completa del examen</a></p></div>
+      <ol>
+        <li class="stripe"><h3>Hablar</h3><div><p>El oficial evalúa tu inglés hablado mientras repasa contigo tu solicitud N-400.</p><p class="say" lang="en">“Where were you born?”</p></div></li>
+        <li class="stripe"><h3>Leer</h3><div><p>Lees en voz alta una de hasta tres oraciones. Con una correcta apruebas.</p><div class="say" lang="en" data-reveal>What are the colors of the American flag?</div></div></li>
+        <li class="stripe"><h3>Escribir</h3><div><p>Escribes una de hasta tres oraciones que el oficial te dicta.</p><p class="say line" lang="en" data-write>The flag is red, white, and blue.</p></div></li>
+        <li class="stripe"><h3>Cívica</h3><div><p>El oficial te hace preguntas sobre historia y gobierno de EE. UU. Respondes en voz alta.</p><p class="say">“¿De cuántos años es el término de un senador de los EE. UU.?” <b>Seis años.</b></p></div></li>
       </ol>
-      <a class="more" href="/es/examen-civico/">Lee la guía completa del examen <span aria-hidden="true">→</span></a>
-    </section>
+  </section>
 
-    <section class="block" aria-labelledby="xh">
-      <h2 id="xh">Practica la entrevista, no solo las preguntas</h2>
-      <p class="intro">En la entrevista real respondes hablando. La app te acostumbra a eso y te explica la historia detrás de cada respuesta.</p>
-      <div class="spot">
-        <div class="spotcard">
-          <img src="/assets/app-interview-es.webp" alt="El simulador de entrevista de la app: la oficial Johnson hace una pregunta cívica en español" width="880" height="1007" loading="lazy">
-          <div>
-            <h3>Simulador de entrevista</h3>
-            <p>El oficial pregunta y tú respondes en voz alta, en español o en inglés. Practica el N-400, cívica, lectura y escritura, y mira tu resultado.</p>
+  <section class="inside" aria-labelledby="fh">
+      <div class="in"><h2 id="fh">Todo lo que necesitas para estudiar</h2>
+      <p class="intro">Lee, escucha, practica y repasa en una sola app. Tu progreso se queda en tu teléfono.</p></div>
+      
+      <div class="in showcase">
+        <article class="piece">
+          <div class="frame talk-frame" aria-hidden="true">
+            <video muted playsinline preload="none" poster="/assets/home/officer.webp" data-src="/assets/home/officer-ask.mp4"></video>
+            <div class="bub bub-q"><b lang="en">How many senators does each state have?</b><span>¿Cuántos senadores tiene cada estado?</span></div>
+            <div class="bub bub-a"><span>Tú</span><b lang="en">Two.</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Correcto</i></div>
           </div>
-        </div>
-        <div class="spotcard">
-          <img src="/assets/app-lesson-es.webp" alt="Una lección en video de la app sobre la Estatua de la Libertad, con la pregunta del examen y su respuesta" width="880" height="1007" loading="lazy">
-          <div>
-            <h3>41 lecciones en video</h3>
-            <p>Historias animadas cortas, en español, que explican el porqué de cada respuesta. La primera lección es gratis.</p>
+          <h3>Simulador de entrevista</h3><p>El oficial pregunta y tú respondes en voz alta, en español o en inglés. Practica el <span class="nb">N-400</span>, cívica, lectura y escritura, y mira tu resultado.</p>
+        </article>
+        <article class="piece">
+          <div class="frame liberty" role="img" aria-label="La Estatua de la Libertad en el puerto de Nueva York y la maestra de la lección señalando la antorcha">
+            <div class="sky"><i class="rays"></i><i class="glow"></i><img class="clouds" src="/assets/home/lesson-clouds.webp" alt="" width="900" height="356" loading="lazy"><img class="city1" src="/assets/home/lesson-city1.webp" alt="" width="1084" height="404" loading="lazy"><img class="city2" src="/assets/home/lesson-city2.webp" alt="" width="1084" height="166" loading="lazy"><div class="sea"><img src="/assets/home/lesson-waves.webp" alt="" width="560" height="416" loading="lazy"></div></div>
+            <div class="lady"><i class="flare"></i><img src="/assets/home/lesson-statue.webp" alt="" width="1000" height="1084" loading="lazy"></div>
+            <img class="teacher" src="/assets/home/lesson-teacher.webp" alt="" width="560" height="651" loading="lazy">
+            <div class="onthetest"><span>Pregunta 120</span><b>¿Dónde está la Estatua de la Libertad?</b><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>En el puerto de Nueva York</i></div>
           </div>
-        </div>
+          <h3>41 lecciones en video</h3><p>Historias animadas cortas, en español, que explican el porqué de cada respuesta. La primera lección es gratis.</p>
+        </article>
       </div>
-      <a class="more" href="/es/mejores-apps-examen-ciudadania/">Compara las apps para el examen de ciudadanía <span aria-hidden="true">→</span></a>
-    </section>
-
-    <section class="block" aria-labelledby="fh">
-      <h2 id="fh">Todo lo que necesitas para estudiar</h2>
-      <p class="intro">Lee, escucha, practica y repasa en una sola app. Tu progreso se queda en tu teléfono.</p>
-      <ul class="features">
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM8.5 13.5l2.5 2.5 4.5-5"/></svg></span><h3>Exámenes de práctica</h3><p>20 exámenes como el real, con una explicación para cada respuesta.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19 8h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-3-3h-4"/></svg></span><h3>Preguntas del N-400</h3><p>Prepárate para lo que el oficial puede preguntarte sobre tu propia solicitud.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/><path d="m16.5 17.5 1.7 1.7 3-3.4"/></svg></span><h3>Exámenes por tema</h3><p>Practica un tema a la vez, como los derechos, los años 1800 o los días feriados.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v10"/></svg></span><h3>Tarjetas de estudio</h3><p>Repasa todas las preguntas y guarda las difíciles para después.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg></span><h3>Audiolibro</h3><p>Escucha preguntas y respuestas en el autobús, en el trabajo o antes de dormir.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5"/></svg></span><h3>Tus errores</h3><p>Repite las preguntas que fallaste hasta acertarlas.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><h3>Preguntas 65/20</h3><p>La lista corta para solicitantes de 65 años o más.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><h3>Respuestas de tu estado</h3><p>Tu gobernador, tus senadores, tu representante y la capital, siempre al día. <a href="/es/respuestas-por-estado/">Busca tu estado</a>.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span><h3>Lectura y escritura</h3><p>Estudia el vocabulario del examen de lectura y escritura en inglés.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><h3>Plan de estudio</h3><p>Fija la fecha de tu entrevista y mantén tu racha diaria.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5C7 18 10 18.5 12 20c2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5V20"/></svg></span><h3>Guía y noticias de USCIS</h3><p>Sigue los pasos desde los requisitos hasta el juramento y lee las últimas noticias.</p></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span><h3>Seguimiento del caso</h3><p>Consulta el estado de tu caso de USCIS junto a tu progreso.</p></li>
+      <ul class="rail" tabindex="0" aria-label="Pantallas de la app">
+          <li><div class="shot"><img src="/assets/home/flashcard-review-es.webp" alt="Una tarjeta con la pregunta 4 y sus respuestas aceptadas" width="880" height="1007" loading="lazy" draggable="false"></div><h3>Tarjetas de estudio</h3><p>Repasa todas las preguntas y guarda las difíciles para después.</p></li>
+          <li><div class="shot"><img src="/assets/home/audiobook-es.webp" alt="El audiolibro con la lista de preguntas" width="880" height="1007" loading="lazy" draggable="false"></div><h3>Audiolibro</h3><p>Escucha preguntas y respuestas en el autobús, en el trabajo o antes de dormir.</p></li>
+          <li><div class="shot"><img src="/assets/home/topics-es.webp" alt="La lista de pruebas por tema" width="880" height="1007" loading="lazy" draggable="false"></div><h3>Exámenes por tema</h3><p>Practica un tema a la vez, como los derechos, los años 1800 o los días feriados.</p></li>
+          <li><div class="shot"><img src="/assets/home/review-es.webp" alt="La pantalla de repaso con una respuesta incorrecta y la correcta" width="880" height="1007" loading="lazy" draggable="false"></div><h3>Tus errores</h3><p>Repite las preguntas que fallaste hasta acertarlas.</p></li>
       </ul>
-    </section>
+      <dl class="in more-list"><div><dt>Exámenes de práctica</dt><dd>20 exámenes como el real, con una explicación para cada respuesta.</dd></div><div><dt>Preguntas del N-400</dt><dd>Prepárate para lo que el oficial puede preguntarte sobre tu propia solicitud.</dd></div><div><dt>Preguntas 65/20</dt><dd>La lista corta para solicitantes de 65 años o más.</dd></div><div><dt>Respuestas de tu estado</dt><dd>Tu gobernador, tus senadores, tu representante y la capital, siempre al día. <a href="/es/respuestas-por-estado/">Busca tu estado</a>.</dd></div><div><dt>Lectura y escritura</dt><dd>Estudia el vocabulario del examen de lectura y escritura en inglés.</dd></div><div><dt>Plan de estudio</dt><dd>Fija la fecha de tu entrevista y mantén tu racha diaria.</dd></div><div><dt>Guía y noticias de USCIS</dt><dd>Sigue los pasos desde los requisitos hasta el juramento y lee las últimas noticias.</dd></div><div><dt>Seguimiento del caso</dt><dd>Consulta el estado de tu caso de USCIS junto a tu progreso.</dd></div></dl>
+      <p class="in"><a class="golink" href="/es/mejores-apps-examen-ciudadania/">Compara las apps para el examen de ciudadanía</a></p>
+  </section>
 
-    <section class="block" id="apps" aria-labelledby="ah">
-      <h2 id="ah">Elige tu app</h2>
-      <p class="intro">La misma app en dos idiomas. Descarga la del idioma en que quieres estudiar. La entrevista es en inglés, salvo que califiques para una excepción.</p>
-      <div class="apps">
-        <div class="appcard">
-          <div class="app"><img src="/assets/icon-es.png" alt="Ícono de la app Examen de Ciudadanía de EE. UU. de Apponur" width="72" height="72" loading="lazy"><div><b>Examen de Ciudadanía de EE. UU. de Apponur</b><span>En español</span></div></div>
-          <p>Las preguntas, respuestas, lecciones y el audiolibro en español. El oficial puede entrevistarte en español o en inglés.</p>
-          <div class="links">
-            <a class="dl" href="https://apps.apple.com/us/app/id1617090965"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.46 1.97-1.07.02-1.42-.64-2.65-.64-1.23 0-1.62.62-2.64.66-1.06.04-1.87-1.06-2.54-2.03-1.38-2-2.43-5.64-1.02-8.1.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.65.7.64 0 1.82-.86 3.07-.74.52.02 1.99.21 2.93 1.59-.08.05-1.75 1.02-1.73 3.05zM14.36 4.98c.56-.68.94-1.63.84-2.57-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.57-.85 2.49.9.07 1.82-.46 2.38-1.14z"/></svg>App Store</a>
-            <a class="dl" href="https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.3v17.4c0 .3.17.56.42.68L13.6 12 4.42 2.62A.75.75 0 0 0 4 3.3zm10.68 7.62 2.5-2.5L6.1 2.1l8.58 8.82zm0 2.16L6.1 21.9l11.08-6.32-2.5-2.5zm5.97-2.04-2.4-1.37-2.73 2.33 2.73 2.33 2.4-1.37c.7-.4.7-1.52 0-1.92z"/></svg>Google Play</a>
-          </div>
-        </div>
-        <div class="appcard">
-          <div class="app"><img src="/assets/icon-en.png" alt="Ícono de la app US Citizenship Test de Apponur" width="72" height="72" loading="lazy"><div><b><span lang="en" class="n">US Citizenship Test</span> de Apponur</b><span>En inglés</span></div></div>
-          <p>Todas las preguntas, respuestas y explicaciones en inglés, el idioma de tu entrevista.</p>
-          <div class="links">
-            <a class="dl" href="https://apps.apple.com/us/app/id1615982636"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.46 1.97-1.07.02-1.42-.64-2.65-.64-1.23 0-1.62.62-2.64.66-1.06.04-1.87-1.06-2.54-2.03-1.38-2-2.43-5.64-1.02-8.1.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.65.7.64 0 1.82-.86 3.07-.74.52.02 1.99.21 2.93 1.59-.08.05-1.75 1.02-1.73 3.05zM14.36 4.98c.56-.68.94-1.63.84-2.57-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.57-.85 2.49.9.07 1.82-.46 2.38-1.14z"/></svg>App Store</a>
-            <a class="dl" href="https://play.google.com/store/apps/details?id=com.apponur.uscitizenshiptest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.3v17.4c0 .3.17.56.42.68L13.6 12 4.42 2.62A.75.75 0 0 0 4 3.3zm10.68 7.62 2.5-2.5L6.1 2.1l8.58 8.82zm0 2.16L6.1 21.9l11.08-6.32-2.5-2.5zm5.97-2.04-2.4-1.37-2.73 2.33 2.73 2.33 2.4-1.37c.7-.4.7-1.52 0-1.92z"/></svg>Google Play</a>
-          </div>
-        </div>
+  <section class="free-study" id="study" aria-labelledby="sth">
+      <div class="in study-head"><div><h2 id="sth">Estudia gratis en este sitio web</h2>
+      <p class="intro">Todas las preguntas y respuestas oficiales en español e inglés, y las partes de la entrevista que muchos olvidan preparar. No necesitas una cuenta.</p></div>
+      <div class="today"><h3>La pregunta de hoy</h3><p class="today-q">¿Qué protege la Carta de Derechos?</p><p class="today-a" hidden>Los derechos (básicos) de los estadounidenses</p>
+        <div class="today-act"><button type="button">Ver la respuesta</button><a href="/es/tarjetas-de-estudio/">Más tarjetas</a></div><p class="today-n">Cada día hay una nueva.</p></div></div>
+      <div id="study-menu"><ul class="study-list">
+          <li><a href="/es/128-preguntas-ciudadania/"><b>Las 128 preguntas cívicas</b><span>El examen de 2025, en español e inglés</span></a></li>
+          <li><a href="/es/100-preguntas-ciudadania/"><b>Las 100 preguntas cívicas</b><span>El examen de 2008, para N-400 anteriores</span></a></li>
+          <li><a href="/es/examen-de-practica/"><b>Examen de práctica</b><span>Preguntas nuevas cada vez</span></a></li>
+          <li><a href="/es/tarjetas-de-estudio/"><b>Tarjetas de estudio</b><span>En línea con audio, o en PDF para imprimir</span></a></li>
+          <li><a href="/es/plan-de-estudio/"><b>Plan de estudio</b><span>Semana a semana hasta tu entrevista</span></a></li>
+          <li><a href="/es/examen-lectura-escritura/"><b>Lectura y escritura</b><span>Listas oficiales de palabras y dictado</span></a></li>
+          <li><a href="/es/preguntas-n-400/"><b>Preguntas del N-400</b><span>Lo que el oficial pregunta sobre tu formulario</span></a></li>
+          <li><a href="/es/entrevista-de-ciudadania/"><b>La entrevista</b><span>Qué llevar y qué pasa ese día</span></a></li>
+          <li><a href="/es/ciudadania-en-espanol/"><b>Ciudadanía en español</b><span>50/20, 55/15 y 65/20</span></a></li>
+          <li><a href="/es/respuestas-por-estado/"><b>Respuestas de tu estado</b><span>Gobernador, senadores y capital</span></a></li>
+      </ul></div>
+  </section>
+
+  <section class="choose" id="apps" aria-labelledby="ah">
+      <div class="in"><h2 id="ah">Elige tu app</h2>
+      <p class="intro">La misma app en dos idiomas. Descarga la del idioma en que quieres estudiar. La entrevista es en inglés, salvo que califiques para una excepción.</p></div>
+      <div class="halves">
+        <div class="half half-es"><img src="/assets/icon-es.png" alt="Ícono de la app Examen de Ciudadanía de EE. UU. de Apponur" width="96" height="96" loading="lazy"><h3>Examen de Ciudadanía de EE. UU. de Apponur</h3><p class="lng">En español</p><p>Las preguntas, respuestas, lecciones y el audiolibro en español. El oficial puede entrevistarte en español o en inglés.</p><div class="stores"><a class="store ios" href="https://apps.apple.com/us/app/id1617090965"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.46 1.97-1.07.02-1.42-.64-2.65-.64-1.23 0-1.62.62-2.64.66-1.06.04-1.87-1.06-2.54-2.03-1.38-2-2.43-5.64-1.02-8.1.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.65.7.64 0 1.82-.86 3.07-.74.52.02 1.99.21 2.93 1.59-.08.05-1.75 1.02-1.73 3.05zM14.36 4.98c.56-.68.94-1.63.84-2.57-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.57-.85 2.49.9.07 1.82-.46 2.38-1.14z"/></svg><span><small>Descárgalo en el</small><b>App Store</b></span></a><a class="store android" href="https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.3v17.4c0 .3.17.56.42.68L13.6 12 4.42 2.62A.75.75 0 0 0 4 3.3zm10.68 7.62 2.5-2.5L6.1 2.1l8.58 8.82zm0 2.16L6.1 21.9l11.08-6.32-2.5-2.5zm5.97-2.04-2.4-1.37-2.73 2.33 2.73 2.33 2.4-1.37c.7-.4.7-1.52 0-1.92z"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a></div></div>
+        <div class="half half-en"><img src="/assets/icon-en.png" alt="Ícono de la app US Citizenship Test de Apponur" width="96" height="96" loading="lazy"><h3><span lang="en">US Citizenship Test</span> de Apponur</h3><p class="lng">En inglés</p><p>Todas las preguntas, respuestas y explicaciones en inglés, el idioma de tu entrevista.</p><div class="stores"><a class="store ios" href="https://apps.apple.com/us/app/id1615982636"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.46 1.97-1.07.02-1.42-.64-2.65-.64-1.23 0-1.62.62-2.64.66-1.06.04-1.87-1.06-2.54-2.03-1.38-2-2.43-5.64-1.02-8.1.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.65.7.64 0 1.82-.86 3.07-.74.52.02 1.99.21 2.93 1.59-.08.05-1.75 1.02-1.73 3.05zM14.36 4.98c.56-.68.94-1.63.84-2.57-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.57-.85 2.49.9.07 1.82-.46 2.38-1.14z"/></svg><span><small>Descárgalo en el</small><b>App Store</b></span></a><a class="store android" href="https://play.google.com/store/apps/details?id=com.apponur.uscitizenshiptest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.3v17.4c0 .3.17.56.42.68L13.6 12 4.42 2.62A.75.75 0 0 0 4 3.3zm10.68 7.62 2.5-2.5L6.1 2.1l8.58 8.82zm0 2.16L6.1 21.9l11.08-6.32-2.5-2.5zm5.97-2.04-2.4-1.37-2.73 2.33 2.73 2.33 2.4-1.37c.7-.4.7-1.52 0-1.92z"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a></div></div>
       </div>
-    </section>
+  </section>
 
-    <section class="block" aria-labelledby="qh">
-      <h2 id="qh">Preguntas frecuentes</h2>
-      <p class="intro">Respuestas cortas sobre el examen y la app. Para pagos y tu cuenta, visita la <a href="/support/?lang=es">página de ayuda</a>.</p>
+  <section class="ask-us" aria-labelledby="qh">
+      <div class="ask-head"><h2 id="qh">Preguntas frecuentes</h2>
+      <p class="intro">Respuestas cortas sobre el examen y la app. Para pagos y tu cuenta, visita la <a href="/support/?lang=es">página de ayuda</a>.</p></div>
       <div class="faq">
-        <details><summary>¿Qué es la app Examen de Ciudadanía de Apponur?</summary><p>Examen de Ciudadanía de EE. UU. de Apponur es una app en español para preparar la entrevista de naturalización, para iPhone, iPad y Android. Incluye las 128 preguntas del examen cívico de 2025 y las 100 del de 2008, con un simulador de entrevista hablada, 41 lecciones cortas en video, 20 exámenes de práctica, tarjetas y audiolibro. También hay una versión en inglés, US Citizenship Test.</p></details>
+        <details><summary>¿Qué es la app Examen de Ciudadanía de Apponur?</summary><p>Examen de Ciudadanía de EE. UU. de Apponur es una app en español para preparar la entrevista de naturalización, para iPhone, iPad y Android. Incluye las 128 preguntas del examen cívico de 2025 y las 100 del de 2008, con un simulador de entrevista hablada, 41 lecciones cortas en video, 20 exámenes de práctica, tarjetas y audiolibro. También hay una versión en inglés, US Citizenship Test.</p></details>
         <details><summary>¿Cuántas preguntas tiene el examen cívico de 2025?</summary><p>Hay 128 preguntas para estudiar. En la entrevista el oficial te hace hasta 20 y apruebas si respondes 12 correctamente. El oficial se detiene en cuanto tienes 12 respuestas correctas o 9 incorrectas.</p></details>
         <details><summary>¿Cómo funciona el examen cívico de 2008?</summary><p>Estudias 100 preguntas. El oficial te hace hasta 10 y apruebas si respondes 6 correctamente.</p></details>
         <details><summary>¿Qué versión del examen cívico voy a tomar?</summary><p>Depende de cuándo presentaste el Formulario N-400. Si lo presentaste el 20 de octubre de 2025 o después, tomas el examen de 2025. Si lo presentaste antes, tomas el de 2008. Puedes cambiar de versión cuando quieras en la app.</p></details>
@@ -270,22 +262,17 @@
       </div>
     </section>
 
-    <section class="block" id="support" aria-labelledby="sh">
-      <div class="support">
-        <div>
-          <h2 id="sh">¿Preguntas o comentarios?</h2>
-          <p class="intro">Escríbenos sobre un error, tu suscripción o una pregunta que creas incorrecta. Leemos todos los mensajes.</p>
-        </div>
-        <a class="mail" href="mailto:support@apponur.com">support@apponur.com</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
+  <section class="write" id="support" aria-labelledby="sh">
+      <h2 id="sh">¿Preguntas o comentarios?</h2>
+      <p>Escríbenos sobre un error, tu suscripción o una pregunta que creas incorrecta. Leemos todos los mensajes.</p>
+      <a class="mail" href="mailto:support@apponur.com">support@apponur.com</a>
+  </section>
+</main>
+<footer>
     <div class="cols">
       <div>
         <a class="brand" href="/es/"><img class="brand-mark" src="/assets/brand/mark.svg" alt="" width="25" height="44"><span class="brand-text"><span class="brand-name">Apponur</span><span class="brand-orn" aria-hidden="true"><i></i><b></b><i></i></span><span class="brand-tag">Tu llave a la ciudadanía</span></span></a>
-        <p class="about">Apps de estudio para el examen de ciudadanía de EE. UU., hechas por un desarrollador independiente.</p>
+        <p class="about">Apps de estudio para el examen de ciudadanía de EE. UU., hechas por un desarrollador independiente.</p>
       </div>
       <div>
         <h4>Apps</h4>
@@ -304,6 +291,8 @@
           <li><a href="/es/100-preguntas-ciudadania/">100 preguntas (examen de 2008)</a></li>
           <li><a href="/es/preguntas-ciudadania-65-20/">Preguntas 65/20</a></li>
           <li><a href="/es/examen-de-practica/">Examen de práctica</a></li>
+          <li><a href="/es/tarjetas-de-estudio/">Tarjetas y PDF</a></li>
+          <li><a href="/es/plan-de-estudio/">Plan de estudio</a></li>
           <li><a href="/es/examen-lectura-escritura/">Examen de lectura y escritura</a></li>
           <li><a href="/es/preguntas-n-400/">Preguntas del N-400</a></li>
           <li><a href="/es/entrevista-de-ciudadania/">Entrevista de ciudadanía</a></li>
@@ -323,14 +312,14 @@
       </div>
     </div>
     <div class="legal">
-      <span>© 2021–2026 Apponur</span>
+      <span>© 2021–2027 Apponur</span>
       <p>Apponur es un desarrollador independiente. Nuestras apps no están afiliadas ni respaldadas por USCIS ni por ninguna agencia del gobierno. Las preguntas provienen de materiales de estudio públicos de USCIS.</p>
     </div>
   </footer>
-</div>
 
 <script type="application/json" id="quiz-data">{"labels":{"title":"Pruebas cívicas","subtitle":"Prueba 1","question":"Pregunta","correct":"Correcto","wrong":"Incorrecto","perfect":"¡Puntuación perfecta!","passed":"¡Aprobada!","close":"¡Casi lo logras!","keep":"¡Sigue practicando!","perfectMsg":"Todas tus respuestas fueron correctas. ¡Dominas este test!","passedMsg":"¡Buen trabajo! Sigue así.","oneMistake":"¡Solo 1 error! Revísalo para no olvidarlo.","mistakes":"¡Buen trabajo! Revisa tus {n} errores para no olvidarlos.","oneMissing":"¡Solo te faltó 1 respuesta correcta para aprobar!","fewMissing":"¡Solo te faltaron {n} respuestas correctas para aprobar!","needCorrect":"Necesitas {n} respuestas correctas para aprobar.","answerEvery":"Responde todas las preguntas e inténtalo de nuevo.","reviewOne":"Revisa tu error e inténtalo de nuevo.","reviewMistakes":"Revisa tus {n} errores e inténtalo de nuevo.","review":"Revisar respuestas","tryAgain":"Reintentar","nextTest":"Próxima prueba","back":"Atrás","previous":"Anterior","next":"Siguiente","speak":"Leer en voz alta","favAdd":"Añadir a favoritos","favRemove":"Quitar de favoritos","ctaTitle":"Consigue las 128 preguntas","ctaSub":"20 pruebas, tarjetas, audio y más en la app","ios":["Descárgalo en el","App Store"],"android":["Disponible en","Google Play"],"voice":"es-US","resultsTopic":"Resultados por tema","topicsCount":"{n} temas","allCorrect":"{n} sin errores","stop":"Detener lectura"},"links":{"ios":"https://apps.apple.com/us/app/id1617090965","android":"https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest"},"total":20,"passMark":12,"questions":[{"n":1,"q":"¿Cuál es la forma de gobierno de los Estados Unidos?","o":["República (república federal basada en la Constitución)","Democracia Directa","Monarquía Constitucional","Dictadura Totalitaria"],"a":0,"e":"Estados Unidos es una república, específicamente una república federal basada en la Constitución. En este sistema, el poder reside en los ciudadanos que votan para elegir representantes que tomen decisiones y leyes en su nombre, en lugar de una democracia directa donde los ciudadanos votan cada ley directamente."},{"n":7,"q":"¿Cuántas enmiendas tiene la Constitución de los EE. UU.?","o":["Diez (10)","Veintiuna (21)","Veintisiete (27)","Cincuenta (50)"],"a":2,"e":"Desde su ratificación en 1788, la Constitución de los EE. UU. ha sido enmendada 27 veces. Las primeras diez enmiendas se conocen colectivamente como la Declaración de Derechos (Bill of Rights), que protegen las libertades individuales, mientras que la enmienda más reciente fue ratificada en 1992."},{"n":13,"q":"¿Qué es el estado de derecho (la ley y el orden)?","o":["La policía decide qué leyes aplicar","Todos deben obedecer la ley","El Presidente está por encima de la ley","Las leyes solo se aplican a los ciudadanos comunes"],"a":1,"e":"El 'estado de derecho' es un principio fundamental de la Constitución de los EE. UU. que asegura que ninguna persona o entidad está por encima de la ley. Significa que todos, incluidos el Presidente, el Congreso y los tribunales, deben obedecer la ley."},{"n":19,"q":"¿Cuáles son las dos partes del Congreso de los EE. UU.?","o":["El Senado y la Cámara de Representantes","El Presidente y el Gabinete","La Corte Suprema y el Tribunal Superior","Las Legislaturas Estatales y el Gobernador"],"a":0,"e":"La rama legislativa, conocida como el Congreso, es bicameral, lo que significa que está dividida en dos cámaras distintas: el Senado (con 100 miembros) y la Cámara de Representantes (con 435 miembros votantes)."},{"n":25,"q":"¿De cuántos años es el término de elección de un representante de los EE. UU.?","o":["Cuatro (4) años","Seis (6) años","Ocho (8) años","Dos (2) años"],"a":3,"e":"Los miembros de la Cámara de Representantes sirven mandatos cortos de dos años. Este ciclo electoral frecuente está diseñado para asegurar que los representantes sigan de cerca las opiniones y necesidades cambiantes de la gente en sus distritos locales."},{"n":30,"q":"¿Cómo se llama el Presidente de la Cámara de Representantes ahora?","o":["Nancy Pelosi","Kevin McCarthy","Mike Johnson","Chuck Schumer"],"a":2,"e":"El Presidente (Speaker) de la Cámara de Representantes es Mike Johnson. El Presidente es el líder de la Cámara y es el segundo en la línea de sucesión presidencial, justo después del Vicepresidente."},{"n":38,"q":"¿Cómo se llama el actual Presidente de los Estados Unidos?","o":["Joe Biden","Donald J. Trump","Barack Obama","George W. Bush"],"a":1,"e":"Donald J. Trump es el Presidente de los Estados Unidos. Como jefe de la rama ejecutiva, es responsable de hacer cumplir las leyes, actuar como Comandante en Jefe de las fuerzas armadas y representar a la nación en asuntos exteriores."},{"n":39,"q":"¿Cómo se llama el actual Vicepresidente de los Estados Unidos?","o":["Kamala Harris","JD Vance","Mike Pence","Tim Walz"],"a":1,"e":"JD Vance es el Vicepresidente de los Estados Unidos. Además de ser el primero en la línea de sucesión para la presidencia, el Vicepresidente también sirve como Presidente del Senado."},{"n":49,"q":"¿Por qué es importante el Colegio Electoral?","o":["Escribe leyes federales","Nombra a los jueces de la Corte Suprema","Comanda el ejército","Decide quién es elegido presidente"],"a":3,"e":"El Colegio Electoral es el cuerpo formal establecido por la Constitución para elegir al Presidente y al Vicepresidente. En lugar de un voto popular directo, un candidato debe ganar una mayoría de 270 votos electorales para ganar la presidencia."},{"n":57,"q":"¿Quién es el Presidente del Tribunal Supremo de los Estados Unidos (Juez Presidente) ahora?","o":["John G. Roberts, Jr.","Clarence Thomas","Brett Kavanaugh","Sonia Sotomayor"],"a":0,"e":"John G. Roberts, Jr. es el Presidente de la Corte Suprema de los Estados Unidos. Es el juez de más alto rango en el poder judicial federal."},{"n":58,"q":"Nombre un poder que es solo para el gobierno federal.","o":["Emitir licencias de conducir","Manejar escuelas públicas","Proveer protección policial","Imprimir papel moneda"],"a":3,"e":"Imprimir dinero, declarar la guerra, crear un ejército y firmar tratados son poderes reservados exclusivamente para el gobierno federal."},{"n":67,"q":"Nombre dos promesas que hacen los nuevos ciudadanos en el Juramento de Lealtad.","o":["Defender la Constitución y obedecer las leyes de los EE. UU.","Votar en cada elección y postularse para un cargo","Unirse a un partido político y donar a la caridad","Viajar a los 50 estados y aprender inglés"],"a":0,"e":"Durante la ceremonia de naturalización, los nuevos ciudadanos prometen solemnemente renunciar a la lealtad a otros países, defender la Constitución y las leyes de los Estados Unidos, y servir a la nación cuando sea requerido."},{"n":73,"q":"Los colonos llegaron a América por muchas razones. Nombre una.","o":["Para establecer una monarquía","Libertad (Religiosa o Política)","Para unirse al ejército británico","Para pagar más impuestos al Rey"],"a":1,"e":"Los colonos llegaron a América buscando nuevas oportunidades y libertades. Las razones comunes incluían el deseo de libertad religiosa, libertad política, oportunidad económica y escapar de la persecución."},{"n":79,"q":"¿Cuándo fue adoptada la Declaración de Independencia?","o":["17 de septiembre de 1787","4 de julio de 1776","1 de enero de 1863","15 de abril de 1783"],"a":1,"e":"El Congreso Continental adoptó oficialmente la Declaración de Independencia el 4 de julio de 1776. Este documento cortó los lazos con Gran Bretaña."},{"n":85,"q":"Benjamin Franklin es famoso por muchas cosas. Nombre una.","o":["Fue el primer Presidente","Diplomático estadounidense","Descubrió América","Lideró la Guerra Civil"],"a":1,"e":"Benjamin Franklin fue uno de los Padres Fundadores más influyentes. Es famoso por ser un diplomático estadounidense que aseguró el apoyo francés para la Revolución, el primer Director General de Correos y un gran científico."},{"n":91,"q":"Nombre una guerra peleada por los Estados Unidos en los años 1800.","o":["Primera Guerra Mundial","La Guerra Civil","La Guerra Revolucionaria","Guerra de Vietnam"],"a":1,"e":"La Guerra Civil (1861-1865) fue un conflicto importante librado en el siglo XIX entre la Unión (Norte) y la Confederación (Sur)."},{"n":97,"q":"¿Qué enmienda dice que todas las personas nacidas o naturalizadas en los Estados Unidos son ciudadanos?","o":["1ª Enmienda","10ª Enmienda","14ª Enmienda","19ª Enmienda"],"a":2,"e":"La 14ª Enmienda, ratificada en 1868 después de la Guerra Civil, otorga la ciudadanía a 'todas las personas nacidas o naturalizadas en los Estados Unidos'."},{"n":103,"q":"¿Qué fue la Gran Depresión?","o":["Una época de gran crecimiento económico","La guerra más larga en la historia de EE. UU.","Un movimiento político","La recesión económica más larga de la historia moderna"],"a":3,"e":"La Gran Depresión fue una grave recesión económica mundial que comenzó en 1929 y duró a lo largo de los años 30. Fue la depresión económica más severa de la historia moderna."},{"n":109,"q":"Durante la Guerra Fría, ¿cuál era la principal preocupación de los Estados Unidos?","o":["El cambio climático","El Comunismo","La Monarquía Británica","El desempleo"],"a":1,"e":"Durante la Guerra Fría, la principal preocupación de los EE. UU. fue la propagación del comunismo, particularmente de la Unión Soviética."},{"n":115,"q":"¿Qué suceso de gran magnitud ocurrió el 11 de septiembre de 2001 en los Estados Unidos?","o":["El mercado de valores colapsó","El huracán Katrina golpeó Nueva Orleans","Terroristas atacaron los Estados Unidos","El transbordador espacial explotó"],"a":2,"e":"El 11 de septiembre de 2001, terroristas del grupo al-Qaeda secuestraron cuatro aviones comerciales y los estrellaron contra las torres del World Trade Center, el Pentágono y un campo en Pensilvania."}],"icon":"/assets/icon-es.png","topics":[{"name":"Principios del Gobierno Estadounidense","first":1,"last":15},{"name":"Sistema de Gobierno","first":16,"last":62},{"name":"Derechos y Responsabilidades","first":63,"last":72},{"name":"Período Colonial e Independencia","first":73,"last":89},{"name":"Los Años 1800","first":90,"last":99},{"name":"Historia Estadounidense Reciente y Otra Información Histórica Importante","first":100,"last":118},{"name":"Símbolos","first":119,"last":124},{"name":"Días Feriados","first":125,"last":128}]}</script>
 <script src="/assets/quiz.js" defer></script>
 <script src="/assets/home.js" defer></script>
+<script src="/assets/home.min.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
 </body>
 </html>

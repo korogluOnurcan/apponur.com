@@ -56,7 +56,8 @@ LISTS = {
            "es/preguntas-ciudadania-65-20/index.html"),
 }
 # These have the current year in the title too.
-YEARS = ("practice-test/index.html", "es/examen-de-practica/index.html")
+YEARS = ("practice-test/index.html", "es/examen-de-practica/index.html", "flashcards/index.html",
+         "es/tarjetas-de-estudio/index.html", "study-plan/index.html", "es/plan-de-estudio/index.html")
 
 
 def slug(name):

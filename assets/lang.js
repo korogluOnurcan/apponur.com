@@ -51,3 +51,21 @@
     apply(initial);
   });
 })();
+
+// On a phone the links sit behind a menu button; without this script they stay a row that scrolls sideways.
+document.addEventListener("DOMContentLoaded", function () {
+  var top = document.querySelector(".top"), nav = top && top.querySelector("nav");
+  if (!nav) return;
+  var b = document.createElement("button");
+  b.type = "button";
+  b.className = "menu-btn";
+  b.setAttribute("aria-label", document.documentElement.lang === "es" ? "Menú" : "Menu");
+  b.setAttribute("aria-expanded", "false");
+  b.innerHTML = "<i></i>";
+  function set(open) { top.classList.toggle("open", open); b.setAttribute("aria-expanded", open); }
+  b.addEventListener("click", function () { set(!top.classList.contains("open")); });
+  nav.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+  top.insertBefore(b, nav);
+  top.classList.add("has-menu");
+});
