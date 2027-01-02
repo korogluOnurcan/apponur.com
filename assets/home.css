@@ -1,7 +1,7 @@
 /* apponur.com home pages (/ and /es/). Loaded after site.css.
    The brand mark is a keyhole: the page opens through it into the app's interview room, and the sections after it
    follow the flag, stars first and then stripes. One easing (--ease) is shared by buttons, reveals and scrolling. */
-:root{--ease:cubic-bezier(.16,1,.3,1);--deep:#0F1C38;--canton:#1B3260;--flag:#C92A36;--wall:#DCE6F5;--gut:max(clamp(20px,5vw,80px),calc((100vw - 1640px)/2))}
+:root{--ease:cubic-bezier(.16,1,.3,1);--deep:#0F1C38;--canton:#1B3260;--flag:#C92A36;--wall:#DCE6F5;--gut:max(clamp(20px,5vw,80px),calc((100vw - clamp(1640px,1640px + (100vw - 1640px)*.35,2200px))/2))}
 .home{background:var(--paper);overflow-x:clip}
 .home main{display:block}
 .in{padding:0 var(--gut)}
@@ -47,8 +47,9 @@
 .asking .v-ask{opacity:1}
 html:not(.motion) .scene{width:2000px;left:auto;right:-360px}
 html:not(.motion) .ask-act{display:none}
-.motion .door{height:250svh}
-.motion .stage{position:sticky;top:0;height:100svh}
+.motion .door{height:250vh;height:250lvh}
+/* the tallest the window gets: on a phone the browser's own bar folds away while scrolling */
+.motion .stage{position:sticky;top:0;height:100vh;height:100lvh}
 .motion .room{position:absolute;inset:0;min-height:0}
 .motion .rim{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .rim path{fill:none;stroke:url(#gold);stroke-linejoin:round}
@@ -79,24 +80,19 @@ html:not(.motion) .ask-act{display:none}
 .home .room :focus-visible{outline-color:#16284A}
 
 /* ---------- the app's test ---------- */
-.try{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;padding:clamp(80px,11vw,170px) var(--gut)}
+.try{background:var(--wall);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;padding:clamp(80px,11vw,170px) var(--gut)}
 .try .demo{justify-self:center}
 .try h2{max-width:11ch}
 
-/* ---------- stars: which test ---------- */
-.canton{background:var(--canton);color:#fff;padding:clamp(80px,10vw,150px) 0;--muted:#C6D2EA}
-.tests{display:grid;grid-template-columns:16fr 10fr;gap:clamp(40px,7vw,120px);margin:clamp(48px,6vw,96px) 0 0;align-items:start}
-.test h3{font-weight:650;font-stretch:108%;font-size:clamp(22px,2vw,30px);letter-spacing:-.02em;margin:0;line-height:1.2}
-.test .when{margin:4px 0 24px;color:#C6D2EA;font-size:17px}
-.stars{display:block;width:100%;height:auto;overflow:visible}
-.stars use{fill:#35528C}
-.stars .s2{fill:#fff}.stars .s3{fill:#FF6B70}
-.key{list-style:none;margin:28px 0 24px;padding:0}
-.key li{display:grid;grid-template-columns:clamp(72px,6.4vw,96px) 1fr;gap:12px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(255,255,255,.22);font-size:17px;line-height:1.35}
-.key b{font-weight:700;font-stretch:80%;font-size:clamp(34px,3.2vw,48px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.key li{--c:#9DB4E0}.key .k2{--c:#fff}.key .k3{--c:#FF8A8E}
-.key b{color:var(--c)}
-.canton .small{max-width:70ch;margin:48px 0 0;font-size:16px;color:#C6D2EA}
+/* ---------- which test ---------- */
+.canton{background:var(--deep);color:#fff;padding:clamp(80px,10vw,160px) 0;--muted:#C3CEE4}
+.tests{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,120px);margin:clamp(56px,7vw,110px) 0 0}
+.test h3{font-weight:650;font-size:clamp(21px,1.7vw,26px);letter-spacing:-.02em;margin:0;line-height:1.2}
+.test .when{margin:4px 0 26px;color:#C3CEE4;font-size:17px}
+.key{list-style:none;margin:0 0 26px;padding:22px 0 0;border-top:1px solid rgba(255,255,255,.25);display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.key b{display:block;font-weight:600;font-size:clamp(36px,3.6vw,60px);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.key span{display:block;margin:10px 0 0;font-size:16px;line-height:1.35;color:#C3CEE4}
+.canton .small{max-width:70ch;margin:clamp(44px,5vw,72px) 0 0;font-size:16px;color:#C3CEE4}
 .small a{text-underline-offset:4px}
 
 /* the filing date decides the test */
@@ -111,26 +107,6 @@ html:not(.motion) .ask-act{display:none}
 .checker a{color:#16284A;font-weight:650}
 .home .checker :focus-visible{outline-color:#C92A36}
 .test{transition:opacity .6s}.test.other{opacity:.28}
-
-/* ---------- stripes: the four parts, stacking as they arrive ---------- */
-.stripes{padding:clamp(80px,10vw,150px) 0 0;--bar:clamp(58px,6.4vw,92px)}
-.stripes .intro a{font-weight:650;color:var(--ink);text-underline-offset:4px}
-.stripes ol{list-style:none;margin:clamp(48px,6vw,90px) 0 0;padding:0}
-.stripe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px 40px;padding:0 var(--gut) clamp(56px,7vw,110px);background:#fff;color:#16284A}
-.stripe:nth-child(odd){background:var(--flag);color:#fff}
-.stripe h3{margin:0;font-weight:700;font-stretch:118%;font-size:calc(var(--bar)*.62);line-height:var(--bar);letter-spacing:-.035em}
-.stripe>div>p:first-child{font-size:clamp(17px,1.35vw,20px);line-height:1.5;max-width:44ch;margin:calc(var(--bar)*.27) 0 0}
-.say,.stripe .scroll-reveal-text{font-weight:600;font-size:clamp(28px,3.9vw,58px);line-height:1.12;letter-spacing:-.025em}
-.stripe .say,.stripe .scroll-reveal-text{text-wrap:balance}
-.stripe .say{margin:clamp(28px,4vw,60px) 0 0;max-width:20ch}
-.say .scroll-reveal{margin:0}
-.say.line{display:inline-block;border-bottom:3px solid currentColor;padding-bottom:.18em;max-width:none}
-.say b{font-weight:600;display:block;opacity:.99;margin-top:.25em;color:#FFD9DB}
-.stripe:nth-child(even) .say b{color:#A81E2A}
-@media (min-height:620px){
-  .stripe{position:sticky;top:calc(var(--i,0)*var(--bar))}
-  .stripe:nth-child(2){--i:1}.stripe:nth-child(3){--i:2}.stripe:nth-child(4){--i:3}
-}
 
 /* ---------- inside the app ---------- */
 .inside{overflow-x:clip;padding:clamp(80px,10vw,150px) 0;background:var(--paper)}
@@ -183,43 +159,36 @@ html:not(.motion) .ask-act{display:none}
 .rail{list-style:none;margin:clamp(72px,8vw,130px) 0 0;padding:0 var(--gut);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,1.9vw,32px)}
 .rail li{min-width:0}
 .shot{overflow:hidden;border-radius:16px;padding:13% 11% 0;aspect-ratio:1/.94;background:var(--c)}
-.rail li{--c:#1B3260}.rail li:nth-child(2){--c:#C92A36}.rail li:nth-child(3){--c:#BFD2EE}.rail li:nth-child(4){--c:#E4B65A}
-.rail img{display:block;width:100%;height:auto;border-radius:22px 22px 0 0;background:#fff;box-shadow:0 0 0 6px #0B1220,0 0 0 7px rgba(255,255,255,.25);translate:0 0;transition:translate .9s var(--ease)}
+.rail li{--c:#DCE6F5}
+.rail img{display:block;width:100%;height:auto;border-radius:22px 22px 0 0;background:#fff;box-shadow:0 0 0 6px #0F1C38;translate:0 0;transition:translate .9s var(--ease)}
 .rail li:hover img{translate:0 -4%}
 .rail h3{font-weight:650;font-size:22px;letter-spacing:-.02em;margin:20px 0 6px;line-height:1.2}
 .rail p{margin:0;color:var(--muted);max-width:36ch;font-size:16px;line-height:1.5}
-.more-list{display:grid;grid-template-columns:repeat(4,1fr);gap:36px clamp(20px,3vw,48px);margin-top:clamp(56px,7vw,110px);margin-bottom:48px}
-.more-list dt{font-weight:650;font-size:19px;letter-spacing:-.01em}
-.more-list dd{margin:4px 0 0;color:var(--muted);font-size:16px;line-height:1.5}
-.more-list a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.also{color:var(--muted);font-size:clamp(17px,1.35vw,20px);line-height:1.6;margin:clamp(48px,5vw,80px) 0 0;text-wrap:pretty}
+.also{padding-right:max(var(--gut),calc(100vw - var(--gut) - 76ch))!important}
+.also a{color:var(--ink);font-weight:600;text-underline-offset:4px;white-space:nowrap}
 
-/* ---------- free study pages (React Bits FlowingMenu) ---------- */
-.free-study{background:var(--wall);color:#16284A;padding:clamp(80px,10vw,150px) 0 0;--muted:#3F4E6B}
+/* ---------- free study pages ---------- */
+.free-study{background:#fff;color:#16284A;padding:clamp(80px,10vw,160px) 0;--muted:#4F5D78}
 /* today's question */
 .study-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(40px,7vw,120px);align-items:end}
-.today{background:#1B3260;color:#fff;border-radius:12px;padding:clamp(22px,2.4vw,36px)}
-.today h3{margin:0;font-weight:600;font-size:17px;color:#F2CE84}
+.today{background:#EEF3FB;color:#16284A;border-radius:12px;padding:clamp(22px,2.4vw,36px)}
+.today h3{margin:0;font-weight:600;font-size:17px;color:#4F5D78}
 .today-q{font-weight:650;font-size:clamp(24px,2.3vw,36px);line-height:1.14;letter-spacing:-.025em;margin:12px 0 0;text-wrap:balance}
 .today-a{font-weight:500;font-size:clamp(18px,1.5vw,22px);line-height:1.4;margin:16px 0 0}
 .today-act{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:24px 0 0}
-.today button{font:650 17px/1.2 "Archivo",sans-serif;border:0;border-radius:8px;min-height:50px;padding:14px 20px;background:#fff;color:#16284A;cursor:pointer;transition:background-color .35s,transform .6s var(--ease)}
-.today button:hover{background:#F2CE84}.today button:active{transform:scale(.97)}
-.today a{color:#fff;font-weight:600;text-underline-offset:5px}
-.today-n{margin:18px 0 0;font-size:15px;color:#C6D2EA}
+.today button{font:650 17px/1.2 "Archivo",sans-serif;border:0;border-radius:8px;min-height:50px;padding:14px 20px;background:#16284A;color:#fff;cursor:pointer;transition:background-color .35s,transform .6s var(--ease)}
+.today button:hover{background:#A81E2A}.today button:active{transform:scale(.97)}
+.today a{color:#16284A;font-weight:600;text-underline-offset:5px}
+.today-n{margin:18px 0 0;font-size:16px;color:#4F5D78}
 html:not(.motion) .today-a{display:block}html:not(.motion) .today button{display:none}
-#study-menu{margin:clamp(40px,5vw,76px) 0 0}
-.flowing-menu .flowing-menu__item{min-height:clamp(70px,6vw,92px)}
-.flowing-menu .flowing-menu__link{padding:0 var(--gut) 0 0}
-.flowing-menu .flowing-menu__label{font-weight:600;font-stretch:106%;font-size:clamp(24px,2.7vw,42px);letter-spacing:-.03em}
-.flowing-menu .flowing-menu__part-text{font-weight:600;font-stretch:106%;font-size:clamp(24px,2.7vw,42px);letter-spacing:-.03em}
-.flowing-menu .flowing-menu__meta{font-size:16px;opacity:1;color:#3F4E6B}
-.flowing-menu .flowing-menu__index{display:none}
-.flowing-menu[data-align=left] .flowing-menu__link{grid-template-columns:1fr auto}
+.groups{margin:clamp(56px,6vw,96px) 0 0}
 
 /* ---------- choose ---------- */
 .choose{padding:clamp(80px,10vw,150px) 0 0}
 .halves{display:grid;grid-template-columns:1fr 1fr;margin:clamp(44px,5vw,80px) 0 0;color:#fff}
-.half{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(40px,5.4vw,90px) var(--gut) clamp(48px,6vw,100px)}
+.half{--mid:clamp(28px,5vw,110px);display:flex;flex-direction:column;align-items:flex-start;padding:clamp(40px,5.4vw,90px) var(--mid) clamp(48px,6vw,100px) var(--gut)}
+.half-es{padding-left:var(--mid);padding-right:var(--gut)}
 .half-en{background:var(--canton)}.half-es{background:#B5222E}
 .half img{display:block;width:96px;height:96px;border-radius:22px}
 .half h3{font-weight:650;font-stretch:106%;font-size:clamp(26px,2.9vw,44px);line-height:1.08;letter-spacing:-.03em;margin:30px 0 0;max-width:18ch}
@@ -236,20 +205,16 @@ html:not(.motion) .today-a{display:block}html:not(.motion) .today button{display
 .home .faq summary{font-weight:600;font-size:clamp(18px,1.5vw,22px);letter-spacing:-.01em;padding:22px 0;line-height:1.3}
 .home .faq summary:hover{color:var(--flag)}
 .home .faq details p{font-size:17px;margin:0 0 26px}
-.write{background:var(--deep);color:#fff;padding:clamp(72px,9vw,140px) var(--gut) clamp(56px,7vw,100px)}
-.write p{color:#C3CEE4;max-width:50ch;font-size:18px;margin:18px 0 0}
-.home .write .mail{display:inline-block;margin:clamp(28px,4vw,56px) 0 0;font-weight:700;font-stretch:104%;font-size:clamp(25px,6.6vw,112px);letter-spacing:-.045em;line-height:1.1;text-decoration:none;color:#fff;border:0;transition:color .35s}
-.home .write .mail:hover{color:#F2CE84}
+
 .home footer{background:var(--deep);padding-left:var(--gut);padding-right:var(--gut);border-top:1px solid rgba(255,255,255,.18)}
 
-@media (max-width:1100px){.more-list{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){
   .hero-copy{max-width:none;padding:92px var(--gut) 0}
   .home h1{font-size:clamp(38px,11.6vw,64px)}
   .hero-copy .lede{font-size:17px;margin:14px 0 18px;max-width:38ch}
   .hero-copy .free{display:none}
   .home .store{min-width:0;flex:1 1 140px;max-width:220px;padding:10px 10px}.home .store b{white-space:nowrap;font-size:17px}
-  .ask{top:auto;bottom:0;left:0;right:0;width:auto;padding:72px var(--gut) max(20px,env(safe-area-inset-bottom));color:#fff;background:linear-gradient(rgba(11,20,40,0),rgba(11,20,40,.86) 26%,#0B1428 70%)}
+  .ask{top:auto;bottom:0;left:0;right:0;width:auto;padding:72px var(--gut) calc(max(20px,env(safe-area-inset-bottom)) + var(--low,0px));color:#fff;background:linear-gradient(rgba(15,28,56,0),rgba(15,28,56,.88) 26%,#0F1C38 70%)}
   .ask h2{font-size:clamp(29px,8.4vw,46px);max-width:none}
   .ask .ask-q{min-height:2em}
   .ask .tr{font-size:17px;margin-top:8px;color:#D5DDEE}
@@ -265,21 +230,15 @@ html:not(.motion) .today-a{display:block}html:not(.motion) .today button{display
   .try{grid-template-columns:1fr;gap:44px}
   .which,.study-head{grid-template-columns:1fr;gap:28px}
   .tests{grid-template-columns:1fr;gap:64px}
-  .test:nth-child(2) .stars{width:62.5%}
-  .stripe{grid-template-columns:1fr;gap:0;padding-bottom:64px}
-  .stripe>div>p:first-child{margin-top:4px}
   .showcase{grid-template-columns:1fr;gap:calc(64px + 20vw);margin-top:72px}
   .lady img{top:-13%}
   .piece h3{margin-top:max(56px,11vw)}
   .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--gut);scrollbar-width:none}
   .rail::-webkit-scrollbar{display:none}
   .rail li{flex:none;width:min(74vw,340px);scroll-snap-align:start}
-  .halves{grid-template-columns:1fr}.half{grid-row:auto;grid-template-rows:none}
+  .halves{grid-template-columns:1fr}.half{padding-left:var(--gut);padding-right:var(--gut);grid-row:auto;grid-template-rows:none}
   .ask-us{grid-template-columns:1fr}.ask-head{position:static}
-  .flowing-menu .flowing-menu__end{display:none}
-  .write .mail{white-space:nowrap}
 }
-@media (max-width:560px){.more-list{grid-template-columns:1fr;gap:24px}}
 @media (prefers-reduced-motion:reduce){.home *{transition-duration:.01ms!important}}
 @media (max-width:860px){
   .bar:has(.top.open){background:#0F1C38;color:#fff;--ink:#fff;--paper:#0F1C38;--muted:#C3CEE4;--line:rgba(255,255,255,.28);--gold:#D9A84A}
@@ -301,3 +260,27 @@ html:not(.motion) .today-a{display:block}html:not(.motion) .today button{display
   .verdict{font-size:14px;margin-top:8px}.ask-next a{color:#16284A}
 }
 .nb{white-space:nowrap}
+/* a low, wide window: everything in the opening still fits */
+@media (min-width:861px) and (max-height:600px){
+  .hero-copy{padding-top:96px;padding-bottom:16px}
+  .home h1{font-size:clamp(36px,min(5.4vw,11svh),64px)}
+  .hero-copy .lede{font-size:18px;margin:14px 0 18px}
+  .hero-copy .free{margin-top:14px}
+}
+@media (min-width:861px) and (max-height:500px){
+  .hero-copy .free,.hero-copy .lede{display:none}
+  .hero-copy .stores{margin-top:22px}
+  .ask{top:74px}.ask h2{font-size:28px}.ask .ask-q{min-height:0}.ask .tr{font-size:15px;margin-top:6px}
+  .ask-act,.picks{margin-top:10px}.key-btn{min-height:42px;padding:9px 14px}.picks p{display:none}.pick{min-height:44px;padding:9px 18px;font-size:17px}.verdict{margin-top:10px;font-size:16px}
+}
+@media (max-height:760px) and (min-width:861px){.bar::before{display:none}}
+@media (max-width:350px){.home .store{flex-basis:100%;max-width:none;padding-left:16px}}
+/* a phone's browser bars float over the page: the scene runs on underneath them */
+@media (max-width:860px){.motion .stage{height:calc(100vh + 120px);height:calc(100lvh + 120px)}
+  .motion .door{margin-bottom:-120px}.motion .door+section{position:relative;z-index:1}
+  /* and its foot melts into the colour of those bars instead of being cut off */
+  .motion .stage::after{content:"";position:absolute;inset:auto 0 0;height:calc(var(--low,0px) + 170px);background:linear-gradient(rgba(15,28,56,0),#0F1C38 150px);pointer-events:none;opacity:clamp(0,calc(1 - (var(--p) - .35)*5),1)}
+}
+/* Safari colours its bars from the page behind everything */
+html:has(.home),.home{background:#0F1C38}
+.home main{background:var(--paper)}

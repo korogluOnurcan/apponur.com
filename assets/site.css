@@ -531,16 +531,14 @@ footer .cols{grid-template-columns:1.25fr repeat(5,1fr);gap:36px 28px}
 @media (max-width:620px){footer .cols{grid-template-columns:1fr 1fr}}
 @media print{.menu{display:none}}
 
-/* ---------- pages by category: the name on the left, its pages in large rows on the right ---------- */
-.group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:0 clamp(28px,4vw,72px);padding-left:var(--gut);border-top:1px solid rgba(22,40,74,.25)}
-.group h3{font-weight:650;font-stretch:106%;font-size:clamp(24px,2.1vw,32px);letter-spacing:-.03em;line-height:1.1;margin:0;padding:clamp(20px,2vw,30px) 0;scroll-margin-top:90px;position:sticky;top:0;align-self:start}
-.study-list{list-style:none;margin:0;padding:0}
+/* ---------- pages by category: one column each ---------- */
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:48px clamp(32px,5vw,96px);padding:0 var(--gut)}
+.group h3{font-weight:600;font-size:17px;line-height:1.3;color:#4F5D78;margin:0;padding:0 0 14px;border-bottom:1px solid rgba(22,40,74,.25);scroll-margin-top:110px}
+.study-list{list-style:none;margin:10px 0 0;padding:0}
 .study-list li{margin:0}
-.study-list li+li{border-top:1px solid rgba(22,40,74,.25)}
-.study-list a{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;min-height:clamp(70px,6vw,92px);padding:12px var(--gut) 12px 0;text-decoration:none;transition:color .35s,padding .7s cubic-bezier(.16,1,.3,1)}
-.study-list a::before{content:"";position:absolute;inset:0;background:#C92A36;transform:scaleY(0);transform-origin:50% 100%;transition:transform .6s cubic-bezier(.16,1,.3,1)}
-.study-list :is(b,span){position:relative}
-.study-list b{font-weight:600;font-stretch:106%;font-size:clamp(24px,2.7vw,42px);letter-spacing:-.03em;line-height:1.1}
-.study-list span{font-size:16px;color:#3F4E6B;transition:color .35s}
-@media (hover:hover){.study-list a:hover{color:#fff;padding-left:24px}.study-list a:hover::before{transform:none}.study-list a:hover span{color:#fff}}
-@media (max-width:860px){.group{grid-template-columns:minmax(0,1fr);padding:0 var(--gut);border-top:0;margin-top:44px}.group:first-of-type{margin-top:0}.group h3{position:static;padding:0 0 12px}.study-list li,.study-list li+li{border-top:1px solid rgba(22,40,74,.25)}.study-list a{padding-right:0;align-content:center}}
+.study-list a{display:block;padding:11px 0;text-decoration:none}
+.study-list b{font-weight:600;font-size:clamp(20px,1.6vw,25px);letter-spacing:-.02em;line-height:1.25;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:6px;transition:text-decoration-color .35s}
+.study-list span{display:block;font-size:16px;line-height:1.4;color:#4F5D78;margin-top:2px}
+.study-list a:hover b{text-decoration-color:#C92A36}
+@media (max-width:400px){.nm{white-space:normal}}
+@media (max-width:350px){header.top .brand.brand{font-size:16px}header.top .brand.brand .brand-mark{width:21px;height:auto}}

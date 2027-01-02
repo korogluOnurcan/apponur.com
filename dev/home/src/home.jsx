@@ -1,13 +1,10 @@
 import { render } from 'preact/compat';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { SplitText as Split } from 'gsap/SplitText';
 import Lenis from 'lenis';
-import FlowingMenu from './reactbits/FlowingMenu';
-import ScrollReveal from './reactbits/ScrollReveal';
 import SplitText from './reactbits/SplitText';
 
-gsap.registerPlugin(ScrollTrigger, Split);
+gsap.registerPlugin(ScrollTrigger);
 gsap.defaults({ ease: 'expo.out', duration: 0.9 });
 ScrollTrigger.config({ ignoreMobileResize: true });
 
@@ -33,7 +30,7 @@ let wanted = 0;
 const draw = () => {
   window.__door(pos.p);
   const open = pos.p > 0.5;
-  bar.classList.toggle('room-open', pos.p > 0.62 && !bar.classList.contains('solid'));
+  bar.classList.toggle('room-open', pos.p > (innerWidth <= 860 && innerWidth < innerHeight * 1.2 ? 0.36 : 0.62) && !bar.classList.contains('solid'));
   // While the gold rim passes behind the links they step aside.
   bar.classList.toggle('nav-off', pos.p > 0.1 && pos.p < 0.62 && innerWidth > 860);
   // The keyhole grows over the words, so they leave before its rim reaches them.
@@ -185,25 +182,6 @@ if (liberty && !reduced) {
   liberty.addEventListener('pointerleave', () => layers.forEach(l => { l.x(0); l.ry(0); }));
 }
 
-/* ---------- the stars: all of them, then the ones asked, then the ones you need ---------- */
-if (!reduced) {
-  $$('.test').forEach(test => {
-    const all = $$('.stars use', test);
-    const asked = $$('.s2, .s3', test), need = $$('.s3', test), rest = $$('.s1', test);
-    const rows = $$('.key li', test);
-    const spread = { amount: 0.7, from: 'random' };
-    gsap.set(rows.slice(1), { opacity: 0.25 });
-    gsap.timeline({ scrollTrigger: { trigger: $('.stars', test), start: 'top 82%', end: 'top 18%', scrub: 0.6 }, defaults: { ease: 'none', duration: 0.25 } })
-      .fromTo(all, { fill: '#274276' }, { fill: '#9DB4E0', stagger: { amount: 0.7, grid: 'auto', from: 'start' } })
-      .to(rest, { fill: '#35528C', stagger: spread }, '+=0.15')
-      .to(asked, { fill: '#FFFFFF', stagger: spread }, '<')
-      .to(rows[1], { opacity: 1 }, '<0.3')
-      .to(need, { fill: '#FF6B70', stagger: spread }, '+=0.15')
-      .to(rows[2], { opacity: 1 }, '<0.3')
-      .to({}, { duration: 0.3 });
-  });
-}
-
 /* ---------- which test: the filing date decides ---------- */
 const checker = $('.checker');
 if (checker) {
@@ -238,33 +216,9 @@ if (today) {
   $('button', today).addEventListener('click', e => { ad.hidden = false; e.currentTarget.remove(); if (!reduced) gsap.from(ad, { y: 16, opacity: 0 }); });
 }
 
-/* ---------- the stripes: a sentence you read, a sentence that gets written ---------- */
-const reading = $('[data-reveal]');
-if (reading && !reduced) {
-  const text = reading.textContent;
-  reading.textContent = '';
-  render(<ScrollReveal baseOpacity={0.25} enableBlur={false} baseRotation={0} stagger={0.9} wordAnimationEnd="top 22%">{text}</ScrollReveal>, reading);
-}
-const line = $('[data-write]');
-if (line && !reduced) {
-  const split = Split.create(line, { type: 'words,chars' });
-  gsap.from(split.chars, {
-    opacity: 0, x: -6, duration: 0.18, stagger: 0.045, ease: 'power1.out',
-    scrollTrigger: { trigger: line, start: 'top 72%', toggleActions: 'play none none reset' }
-  });
-}
-
 /* ---------- app screens ---------- */
 if (!reduced) {
   $$('.shot img').forEach((img, i) => gsap.from(img, { yPercent: 34 + i * 9, duration: 1.3, scrollTrigger: { trigger: '.rail', start: 'top 85%' } }));
 }
-
-/* ---------- the study pages: React Bits FlowingMenu over the same links ---------- */
-if (!reduced && matchMedia('(hover: hover) and (min-width: 861px)').matches) $$('.group').forEach(group => {
-  const list = $('.study-list', group), box = document.createElement('div');
-  const items = $$('a', list).map(a => ({ link: a.getAttribute('href'), text: $('b', a).textContent, meta: $('span', a).textContent, marquee: $('b', a).textContent }));
-  list.replaceWith(box);
-  render(<FlowingMenu items={items} align="left" intro={false} speed={70} magnet={0} textColor="#16284A" bgColor="transparent" marqueeBgColor="#C92A36" marqueeTextColor="#FFFFFF" borderColor="rgba(22,40,74,.25)" ariaLabel={$('h3', group).textContent} />, box);
-});
 
 addEventListener('load', () => ScrollTrigger.refresh());

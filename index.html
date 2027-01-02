@@ -32,80 +32,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&text=APONUR&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/home.min.css">
 <link rel="stylesheet" href="/assets/home.css">
 <script src="/assets/lang.js"></script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://apponur.com/#org",
-      "name": "Apponur",
-      "url": "https://apponur.com/",
-      "logo": "https://apponur.com/assets/brand/icon-512.png",
-      "description": "Independent developer of study apps for the U.S. citizenship test, in English and Spanish.",
-      "sameAs": ["https://apps.apple.com/us/developer/id1608239118"],
-      "email": "support@apponur.com",
-      "contactPoint": {"@type": "ContactPoint", "email": "support@apponur.com", "contactType": "customer support", "availableLanguage": ["English", "Spanish"]}
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://apponur.com/#website",
-      "url": "https://apponur.com/",
-      "name": "Apponur",
-      "inLanguage": ["en-US", "es-US"],
-      "publisher": {"@id": "https://apponur.com/#org"}
-    },
-    {
-      "@type": "MobileApplication",
-      "@id": "https://apponur.com/#app-en",
-      "name": "US Citizenship Test by Apponur",
-      "alternateName": ["US Citizenship Test 2026", "US Citizenship Test 2027"],
-      "operatingSystem": "iOS 15 or later, iPadOS 15 or later, Android",
-      "applicationCategory": "EducationalApplication",
-      "inLanguage": "en",
-      "image": "https://apponur.com/assets/icon-en.png",
-      "description": "Study app for the U.S. naturalization interview: the 2025 civics test (128 questions) and the 2008 test (100 questions), with a spoken interview simulator, video lessons, practice tests, flashcards and an audiobook.",
-      "featureList": ["All 128 questions of the 2025 civics test, free with answers and explanations", "All 100 questions of the 2008 civics test, free with answers and explanations", "Interview simulator with spoken answers: N-400, civics, reading and writing", "41 animated video lessons", "20 practice tests", "Topic tests", "Flashcards", "Audiobook", "Answers for the user's state", "65/20 question list", "Study plan", "USCIS case tracker"],
-      "installUrl": "https://apps.apple.com/us/app/id1615982636",
-      "sameAs": ["https://apps.apple.com/us/app/id1615982636", "https://play.google.com/store/apps/details?id=com.apponur.uscitizenshiptest"],
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-      "publisher": {"@id": "https://apponur.com/#org"}
-    },
-    {
-      "@type": "MobileApplication",
-      "@id": "https://apponur.com/#app-es",
-      "name": "Examen de Ciudadanía de EE. UU. by Apponur",
-      "alternateName": ["Examen de Ciudadanía de EE. UU.", "Examen de Ciudadanía Americana"],
-      "operatingSystem": "iOS 15 or later, iPadOS 15 or later, Android",
-      "applicationCategory": "EducationalApplication",
-      "inLanguage": "es",
-      "image": "https://apponur.com/assets/icon-es.png",
-      "description": "Prepárate para el examen de ciudadanía de EE. UU. en español: el examen cívico de 2025 (128 preguntas) y el de 2008 (100 preguntas).",
-      "installUrl": "https://apps.apple.com/us/app/id1617090965",
-      "sameAs": ["https://apps.apple.com/us/app/id1617090965", "https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest"],
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-      "publisher": {"@id": "https://apponur.com/#org"}
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "What is the US Citizenship Test app by Apponur?", "acceptedAnswer": {"@type": "Answer", "text": "US Citizenship Test by Apponur is a study app for the U.S. naturalization interview, for iPhone, iPad and Android. It covers all 128 questions of the 2025 civics test and all 100 of the 2008 test, with a spoken interview simulator, 41 short video lessons, 20 practice tests, flashcards and an audiobook. There is a separate version in Spanish, Examen de Ciudadanía."}},
-        {"@type": "Question", "name": "How many questions are on the 2025 civics test?", "acceptedAnswer": {"@type": "Answer", "text": "There are 128 questions to study. In the interview the officer asks you up to 20 of them, and you pass by answering 12 correctly. The officer stops as soon as you have 12 correct answers, or 9 wrong ones."}},
-        {"@type": "Question", "name": "How does the 2008 civics test work?", "acceptedAnswer": {"@type": "Answer", "text": "You study 100 questions. The officer asks up to 10 of them, and you pass by answering 6 correctly."}},
-        {"@type": "Question", "name": "Which version of the civics test will I take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on when you filed Form N-400. If you filed on or after October 20, 2025, you take the 2025 test. If you filed before that date, you take the 2008 test."}},
-        {"@type": "Question", "name": "Is the app free?", "acceptedAnswer": {"@type": "Answer", "text": "Every civics question, answer and explanation is free, for both the 2025 and the 2008 test. So are practice Test 1 and the first video lesson. Premium adds the interview simulator, the other practice tests and lessons, the audiobook and more. You can pay by the week, by the month or once, and you manage it in your App Store or Google Play account."}},
-        {"@type": "Question", "name": "Can I practice the interview by speaking?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In the interview simulator an officer asks you the N-400, civics, reading and writing parts out loud. You answer by speaking, and at the end you see your result."}},
-        {"@type": "Question", "name": "Does the app work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The questions, answers and practice tests are on your phone, so you can study offline."}},
-        {"@type": "Question", "name": "I am 65 or older. Do I need to study all the questions?", "acceptedAnswer": {"@type": "Answer", "text": "If you are 65 or older and have been a green card holder for at least 20 years, you only study a shorter list of 20 questions marked for 65/20 applicants, and you can take the civics test in the language of your choice. The app has this list."}},
-        {"@type": "Question", "name": "Some answers depend on where I live. Does the app know?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose your state in the app's settings and the answers about your governor, senators and representative update."}},
-        {"@type": "Question", "name": "Is Apponur part of USCIS?", "acceptedAnswer": {"@type": "Answer", "text": "No. Apponur is an independent developer and is not affiliated with or endorsed by USCIS or any government agency. The questions come from public USCIS study materials."}}
-      ]
-    }
-  ]
-}
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://apponur.com/#org", "name": "Apponur", "url": "https://apponur.com/", "logo": "https://apponur.com/assets/brand/icon-512.png", "description": "Independent developer of study apps for the U.S. citizenship test, in English and Spanish.", "sameAs": ["https://apps.apple.com/us/developer/id1608239118"], "email": "support@apponur.com", "contactPoint": {"@type": "ContactPoint", "email": "support@apponur.com", "contactType": "customer support", "availableLanguage": ["English", "Spanish"]}}, {"@type": "WebSite", "@id": "https://apponur.com/#website", "url": "https://apponur.com/", "name": "Apponur", "inLanguage": ["en-US", "es-US"], "publisher": {"@id": "https://apponur.com/#org"}}, {"@type": "MobileApplication", "@id": "https://apponur.com/#app-en", "name": "US Citizenship Test by Apponur", "alternateName": ["US Citizenship Test 2026", "US Citizenship Test 2027"], "operatingSystem": "iOS 15 or later, iPadOS 15 or later, Android", "applicationCategory": "EducationalApplication", "inLanguage": "en", "image": "https://apponur.com/assets/icon-en.png", "description": "Study app for the U.S. naturalization interview: the 2025 civics test (128 questions) and the 2008 test (100 questions), with a spoken interview simulator, video lessons, practice tests, flashcards and an audiobook.", "featureList": ["All 128 questions of the 2025 civics test, free with answers and explanations", "All 100 questions of the 2008 civics test, free with answers and explanations", "Interview simulator with spoken answers: N-400, civics, reading and writing", "41 animated video lessons", "20 practice tests", "Topic tests", "Flashcards", "Audiobook", "Answers for the user's state", "65/20 question list", "Study plan", "USCIS case tracker"], "installUrl": "https://apps.apple.com/us/app/id1615982636", "sameAs": ["https://apps.apple.com/us/app/id1615982636", "https://play.google.com/store/apps/details?id=com.apponur.uscitizenshiptest"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://apponur.com/#org"}}, {"@type": "MobileApplication", "@id": "https://apponur.com/#app-es", "name": "Examen de Ciudadanía de EE. UU. by Apponur", "alternateName": ["Examen de Ciudadanía de EE. UU.", "Examen de Ciudadanía Americana"], "operatingSystem": "iOS 15 or later, iPadOS 15 or later, Android", "applicationCategory": "EducationalApplication", "inLanguage": "es", "image": "https://apponur.com/assets/icon-es.png", "description": "Prepárate para el examen de ciudadanía de EE. UU. en español: el examen cívico de 2025 (128 preguntas) y el de 2008 (100 preguntas).", "installUrl": "https://apps.apple.com/us/app/id1617090965", "sameAs": ["https://apps.apple.com/us/app/id1617090965", "https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://apponur.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the naturalization test work?", "acceptedAnswer": {"@type": "Answer", "text": "The test happens during your citizenship interview at a USCIS office. It has two parts, English and civics, and you can prepare for both in the app. Speaking: the officer checks your spoken English while going over your N-400 application with you. Reading: you read one of up to three sentences out loud. One correct sentence passes. Writing: you write one of up to three sentences the officer reads to you. Civics: the officer asks questions about U.S. history and government. You answer out loud."}}, {"@type": "Question", "name": "What is the US Citizenship Test app by Apponur?", "acceptedAnswer": {"@type": "Answer", "text": "US Citizenship Test by Apponur is a study app for the U.S. naturalization interview, for iPhone, iPad and Android. It covers all 128 questions of the 2025 civics test and all 100 of the 2008 test, with a spoken interview simulator, 41 short video lessons, 20 practice tests, flashcards and an audiobook. There is a separate version in Spanish, Examen de Ciudadanía."}}, {"@type": "Question", "name": "How many questions are on the 2025 civics test?", "acceptedAnswer": {"@type": "Answer", "text": "There are 128 questions to study. In the interview the officer asks you up to 20 of them, and you pass by answering 12 correctly. The officer stops as soon as you have 12 correct answers, or 9 wrong ones."}}, {"@type": "Question", "name": "How does the 2008 civics test work?", "acceptedAnswer": {"@type": "Answer", "text": "You study 100 questions. The officer asks up to 10 of them, and you pass by answering 6 correctly."}}, {"@type": "Question", "name": "Which version of the civics test will I take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on when you filed Form N-400. If you filed on or after October 20, 2025, you take the 2025 test. If you filed before that date, you take the 2008 test."}}, {"@type": "Question", "name": "Is the app free?", "acceptedAnswer": {"@type": "Answer", "text": "Every civics question, answer and explanation is free, for both the 2025 and the 2008 test. So are practice Test 1 and the first video lesson. Premium adds the interview simulator, the other practice tests and lessons, the audiobook and more. You can pay by the week, by the month or once, and you manage it in your App Store or Google Play account."}}, {"@type": "Question", "name": "Can I practice the interview by speaking?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In the interview simulator an officer asks you the N-400, civics, reading and writing parts out loud. You answer by speaking, and at the end you see your result."}}, {"@type": "Question", "name": "Does the app work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The questions, answers and practice tests are on your phone, so you can study offline."}}, {"@type": "Question", "name": "I am 65 or older. Do I need to study all the questions?", "acceptedAnswer": {"@type": "Answer", "text": "If you are 65 or older and have been a green card holder for at least 20 years, you only study a shorter list of 20 questions marked for 65/20 applicants, and you can take the civics test in the language of your choice. The app has this list."}}, {"@type": "Question", "name": "Some answers depend on where I live. Does the app know?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose your state in the app's settings and the answers about your governor, senators and representative update."}}, {"@type": "Question", "name": "Is Apponur part of USCIS?", "acceptedAnswer": {"@type": "Answer", "text": "No. Apponur is an independent developer and is not affiliated with or endorsed by USCIS or any government agency. The questions come from public USCIS study materials."}}]}]}
 </script>
 </head>
 <body class="home">
@@ -151,70 +81,7 @@
       </div>
       <svg class="rim" aria-hidden="true"><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7D58B"/><stop offset=".5" stop-color="#D9A84A"/><stop offset="1" stop-color="#A9781F"/></linearGradient></defs><path/></svg>
     </div>
-    <script>(function(){var d=document.documentElement;d.classList.add("motion");window.__door=function(p){var s=document.querySelector(".stage"),r=s.querySelector(".room"),g=s.querySelector(".rim path"),c=s.querySelector(".scene"),a=s.querySelector(".hero-copy"),W=s.clientWidth,H=s.clientHeight,m=W<861&&W<H*1.2,u=m?Math.max(W/700,H/1270):Math.max(H*1.2/1280,W*.72/1870),cx=m?W/2:W*.72,fx=1880,fy=345,cut=m?(H<720?56:10):34,ey=(fy-cut)*u,top=m?a.offsetTop+a.offsetHeight+18:H*.13,k0=m?Math.max(3,Math.min(W/78,(H-top)/78)):H*.8/111,y0=top+25*k0,e=p*p*(3-2*p),far=Math.hypot(Math.max(cx,W-cx),Math.max(ey,H-ey)),k1=far/22,k=k0*Math.pow(k1/k0,e),cy=y0+(ey-y0)*Math.min(1,e*1.6),z=Math.min(1,50*k0/(395*u)),sc=z+(1-z)*Math.min(1,e*1.25),X=function(x){return(cx+(x-100)*k).toFixed(1)},Y=function(y){return(cy+(y-66)*k).toFixed(1)},A=(25*k).toFixed(1),q="M"+X(100)+" "+Y(41)+"A"+A+" "+A+" 0 0 1 "+X(114.5)+" "+Y(86.4)+"L"+X(129)+" "+Y(152)+"H"+X(108.5)+"L"+X(100)+" "+Y(132.5)+"L"+X(91.5)+" "+Y(152)+"H"+X(71)+"L"+X(85.5)+" "+Y(86.4)+"A"+A+" "+A+" 0 0 1 "+X(100)+" "+Y(41)+"Z";r.style.clipPath=p>=1?"none":'path("'+q+'")';g.setAttribute("d",q);g.style.strokeWidth=(3*k0*Math.pow(k/k0,.6)).toFixed(1);g.style.opacity=p>=1?0:1;c.style.width=3120*u+"px";c.style.transform="translate("+(cx-fx*u*sc).toFixed(1)+"px,"+(cy-fy*u*sc).toFixed(1)+"px) scale("+sc.toFixed(4)+")";s.style.setProperty("--p",p)};window.__door(0)})()</script>
-  </section>
-
-  <section class="try" id="quiz-sec" aria-labelledby="th">
-    <div>
-      <h2 id="th">Take the first test right here</h2>
-      <p class="intro">This is the app’s own test screen with its free Test 1: 20 questions, with an explanation after every answer. Your score comes at the end, like in the app.</p>
-    </div>
-      <div class="demo">
-        <div class="phone">
-          <div class="screen">
-            <div class="status" aria-hidden="true"><span>9:41</span><span class="bat"></span></div>
-            <div class="app-ui" id="quiz" data-lenis-prevent lang="en"><div class="app-page"><div class="a-bar"><span class="a-circle"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><div class="a-titles"><div class="a-title">Civics Tests</div><div class="a-sub">Test 1</div></div></div><div class="a-head"><span class="c">0</span><span class="pos">Question 1/20</span><span class="w">0</span></div><div class="a-view"><div class="a-scroll"><p class="a-q">What is the form of government of the United States?</p><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Republic (Constitution-based federal republic)</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Direct Democracy</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Constitutional Monarchy</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Totalitarian Dictatorship</span></button></div></div></div><div class="a-prog"><i></i></div><div class="a-nav"><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><span class="fav"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m480-219.09-151.61 64.66q-53 22.08-100.3-9.09-47.31-31.18-47.31-88.22v-501.48q0-44.3 30.85-75.15 30.85-30.85 75.15-30.85h386.44q44.3 0 75.15 30.85 30.85 30.85 30.85 75.15v501.48q0 57.04-47.31 88.22-47.3 31.17-100.3 9.09L480-219.09Zm0-115.69 193.22 82.61v-501.05H286.78v501.05L480-334.78Zm0-418.44H286.78h386.44H480Z"/></svg></span><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M485.91-480 338.96-626.96Q324-641.91 324-664t14.96-37.04Q353.91-716 376-716t37.04 14.96l183.44 183.43q7.69 7.7 11.61 17.52Q612-490.26 612-480t-3.91 20.09q-3.92 9.82-11.61 17.52L413.04-258.96Q398.09-244 376-244t-37.04-14.96Q324-273.91 324-296t14.96-37.04L485.91-480Z"/></svg></span></div></div></div>
-          </div>
-        </div>
-      </div>
-  </section>
-
-  <section class="canton" aria-labelledby="vh">
-    <div class="in">
-      <h2 id="vh">Which civics test will you take?</h2>
-      <div class="which"><p class="intro">It depends on the date you filed Form N-400, the application for naturalization. The app covers both versions, and you choose yours when you start.</p>
-      <form class="checker" hidden data-r25="You take the &lt;b&gt;2025 test&lt;/b&gt;. Study 128 questions, answer up to 20, and pass with 12." data-r08="You take the &lt;b&gt;2008 test&lt;/b&gt;. Study 100 questions, answer up to 10, and pass with 6." data-s25="You take the &lt;b&gt;2025 test&lt;/b&gt;, but study only the &lt;a href=&quot;/65-20-civics-questions/&quot;&gt;20 questions with a star&lt;/a&gt;. You answer 10 and pass with 6." data-s08="You take the &lt;b&gt;2008 test&lt;/b&gt;, but study only the &lt;a href=&quot;/65-20-civics-questions/&quot;&gt;20 questions with a star&lt;/a&gt;. You answer 10 and pass with 6.">
-        <label for="filed">When did you file your N-400?</label><input id="filed" type="date" name="filed">
-        <label class="tick"><input type="checkbox" name="old">I am 65 or older and have had a green card for 20 years</label>
-        <p aria-live="polite"></p>
-      </form></div>
-      <div class="tests">
-        <div class="test" data-v="2025">
-          <h3>2025 civics test</h3>
-          <p class="when">Filed on or after October 20, 2025</p>
-          <svg class="stars" viewBox="0 0 160 80" aria-hidden="true"><use href="#st" x="0" y="0" class="s1"/><use href="#st" x="10" y="0" class="s1"/><use href="#st" x="20" y="0" class="s1"/><use href="#st" x="30" y="0" class="s1"/><use href="#st" x="40" y="0" class="s1"/><use href="#st" x="50" y="0" class="s1"/><use href="#st" x="60" y="0" class="s1"/><use href="#st" x="70" y="0" class="s1"/><use href="#st" x="80" y="0" class="s1"/><use href="#st" x="90" y="0" class="s3"/><use href="#st" x="100" y="0" class="s1"/><use href="#st" x="110" y="0" class="s1"/><use href="#st" x="120" y="0" class="s3"/><use href="#st" x="130" y="0" class="s1"/><use href="#st" x="140" y="0" class="s3"/><use href="#st" x="150" y="0" class="s2"/><use href="#st" x="0" y="10" class="s1"/><use href="#st" x="10" y="10" class="s2"/><use href="#st" x="20" y="10" class="s3"/><use href="#st" x="30" y="10" class="s1"/><use href="#st" x="40" y="10" class="s1"/><use href="#st" x="50" y="10" class="s1"/><use href="#st" x="60" y="10" class="s3"/><use href="#st" x="70" y="10" class="s2"/><use href="#st" x="80" y="10" class="s3"/><use href="#st" x="90" y="10" class="s1"/><use href="#st" x="100" y="10" class="s1"/><use href="#st" x="110" y="10" class="s1"/><use href="#st" x="120" y="10" class="s1"/><use href="#st" x="130" y="10" class="s1"/><use href="#st" x="140" y="10" class="s1"/><use href="#st" x="150" y="10" class="s2"/><use href="#st" x="0" y="20" class="s1"/><use href="#st" x="10" y="20" class="s1"/><use href="#st" x="20" y="20" class="s1"/><use href="#st" x="30" y="20" class="s1"/><use href="#st" x="40" y="20" class="s1"/><use href="#st" x="50" y="20" class="s1"/><use href="#st" x="60" y="20" class="s3"/><use href="#st" x="70" y="20" class="s1"/><use href="#st" x="80" y="20" class="s1"/><use href="#st" x="90" y="20" class="s1"/><use href="#st" x="100" y="20" class="s1"/><use href="#st" x="110" y="20" class="s1"/><use href="#st" x="120" y="20" class="s1"/><use href="#st" x="130" y="20" class="s1"/><use href="#st" x="140" y="20" class="s1"/><use href="#st" x="150" y="20" class="s1"/><use href="#st" x="0" y="30" class="s1"/><use href="#st" x="10" y="30" class="s1"/><use href="#st" x="20" y="30" class="s1"/><use href="#st" x="30" y="30" class="s1"/><use href="#st" x="40" y="30" class="s1"/><use href="#st" x="50" y="30" class="s1"/><use href="#st" x="60" y="30" class="s3"/><use href="#st" x="70" y="30" class="s1"/><use href="#st" x="80" y="30" class="s1"/><use href="#st" x="90" y="30" class="s2"/><use href="#st" x="100" y="30" class="s1"/><use href="#st" x="110" y="30" class="s1"/><use href="#st" x="120" y="30" class="s1"/><use href="#st" x="130" y="30" class="s2"/><use href="#st" x="140" y="30" class="s1"/><use href="#st" x="150" y="30" class="s1"/><use href="#st" x="0" y="40" class="s1"/><use href="#st" x="10" y="40" class="s1"/><use href="#st" x="20" y="40" class="s1"/><use href="#st" x="30" y="40" class="s1"/><use href="#st" x="40" y="40" class="s1"/><use href="#st" x="50" y="40" class="s1"/><use href="#st" x="60" y="40" class="s1"/><use href="#st" x="70" y="40" class="s1"/><use href="#st" x="80" y="40" class="s1"/><use href="#st" x="90" y="40" class="s1"/><use href="#st" x="100" y="40" class="s1"/><use href="#st" x="110" y="40" class="s1"/><use href="#st" x="120" y="40" class="s1"/><use href="#st" x="130" y="40" class="s1"/><use href="#st" x="140" y="40" class="s1"/><use href="#st" x="150" y="40" class="s1"/><use href="#st" x="0" y="50" class="s1"/><use href="#st" x="10" y="50" class="s1"/><use href="#st" x="20" y="50" class="s3"/><use href="#st" x="30" y="50" class="s1"/><use href="#st" x="40" y="50" class="s1"/><use href="#st" x="50" y="50" class="s1"/><use href="#st" x="60" y="50" class="s1"/><use href="#st" x="70" y="50" class="s1"/><use href="#st" x="80" y="50" class="s1"/><use href="#st" x="90" y="50" class="s1"/><use href="#st" x="100" y="50" class="s1"/><use href="#st" x="110" y="50" class="s1"/><use href="#st" x="120" y="50" class="s1"/><use href="#st" x="130" y="50" class="s3"/><use href="#st" x="140" y="50" class="s1"/><use href="#st" x="150" y="50" class="s1"/><use href="#st" x="0" y="60" class="s1"/><use href="#st" x="10" y="60" class="s1"/><use href="#st" x="20" y="60" class="s1"/><use href="#st" x="30" y="60" class="s1"/><use href="#st" x="40" y="60" class="s1"/><use href="#st" x="50" y="60" class="s3"/><use href="#st" x="60" y="60" class="s1"/><use href="#st" x="70" y="60" class="s1"/><use href="#st" x="80" y="60" class="s1"/><use href="#st" x="90" y="60" class="s1"/><use href="#st" x="100" y="60" class="s1"/><use href="#st" x="110" y="60" class="s2"/><use href="#st" x="120" y="60" class="s2"/><use href="#st" x="130" y="60" class="s1"/><use href="#st" x="140" y="60" class="s1"/><use href="#st" x="150" y="60" class="s3"/><use href="#st" x="0" y="70" class="s1"/><use href="#st" x="10" y="70" class="s1"/><use href="#st" x="20" y="70" class="s1"/><use href="#st" x="30" y="70" class="s1"/><use href="#st" x="40" y="70" class="s1"/><use href="#st" x="50" y="70" class="s1"/><use href="#st" x="60" y="70" class="s1"/><use href="#st" x="70" y="70" class="s1"/><use href="#st" x="80" y="70" class="s1"/><use href="#st" x="90" y="70" class="s1"/><use href="#st" x="100" y="70" class="s1"/><use href="#st" x="110" y="70" class="s1"/><use href="#st" x="120" y="70" class="s1"/><use href="#st" x="130" y="70" class="s1"/><use href="#st" x="140" y="70" class="s1"/><use href="#st" x="150" y="70" class="s1"/></svg>
-          <ul class="key">
-            <li class="k1"><b>128</b><span>questions to study</span></li>
-            <li class="k2"><b>20</b><span>asked in the interview, at most</span></li>
-            <li class="k3"><b>12</b><span>correct answers to pass</span></li>
-          </ul>
-          <a class="golink" href="/128-civics-questions/">See all 128 questions</a>
-        </div>
-        <div class="test" data-v="2008">
-          <h3>2008 civics test</h3>
-          <p class="when">Filed before October 20, 2025</p>
-          <svg class="stars" viewBox="0 0 100 100" aria-hidden="true"><use href="#st" x="0" y="0" class="s1"/><use href="#st" x="10" y="0" class="s1"/><use href="#st" x="20" y="0" class="s1"/><use href="#st" x="30" y="0" class="s1"/><use href="#st" x="40" y="0" class="s1"/><use href="#st" x="50" y="0" class="s1"/><use href="#st" x="60" y="0" class="s1"/><use href="#st" x="70" y="0" class="s1"/><use href="#st" x="80" y="0" class="s2"/><use href="#st" x="90" y="0" class="s1"/><use href="#st" x="0" y="10" class="s1"/><use href="#st" x="10" y="10" class="s1"/><use href="#st" x="20" y="10" class="s1"/><use href="#st" x="30" y="10" class="s1"/><use href="#st" x="40" y="10" class="s1"/><use href="#st" x="50" y="10" class="s1"/><use href="#st" x="60" y="10" class="s3"/><use href="#st" x="70" y="10" class="s1"/><use href="#st" x="80" y="10" class="s1"/><use href="#st" x="90" y="10" class="s1"/><use href="#st" x="0" y="20" class="s1"/><use href="#st" x="10" y="20" class="s1"/><use href="#st" x="20" y="20" class="s1"/><use href="#st" x="30" y="20" class="s1"/><use href="#st" x="40" y="20" class="s1"/><use href="#st" x="50" y="20" class="s1"/><use href="#st" x="60" y="20" class="s1"/><use href="#st" x="70" y="20" class="s1"/><use href="#st" x="80" y="20" class="s1"/><use href="#st" x="90" y="20" class="s1"/><use href="#st" x="0" y="30" class="s3"/><use href="#st" x="10" y="30" class="s1"/><use href="#st" x="20" y="30" class="s1"/><use href="#st" x="30" y="30" class="s1"/><use href="#st" x="40" y="30" class="s1"/><use href="#st" x="50" y="30" class="s1"/><use href="#st" x="60" y="30" class="s1"/><use href="#st" x="70" y="30" class="s1"/><use href="#st" x="80" y="30" class="s1"/><use href="#st" x="90" y="30" class="s1"/><use href="#st" x="0" y="40" class="s1"/><use href="#st" x="10" y="40" class="s1"/><use href="#st" x="20" y="40" class="s1"/><use href="#st" x="30" y="40" class="s1"/><use href="#st" x="40" y="40" class="s1"/><use href="#st" x="50" y="40" class="s1"/><use href="#st" x="60" y="40" class="s1"/><use href="#st" x="70" y="40" class="s3"/><use href="#st" x="80" y="40" class="s1"/><use href="#st" x="90" y="40" class="s1"/><use href="#st" x="0" y="50" class="s1"/><use href="#st" x="10" y="50" class="s1"/><use href="#st" x="20" y="50" class="s1"/><use href="#st" x="30" y="50" class="s1"/><use href="#st" x="40" y="50" class="s1"/><use href="#st" x="50" y="50" class="s1"/><use href="#st" x="60" y="50" class="s1"/><use href="#st" x="70" y="50" class="s1"/><use href="#st" x="80" y="50" class="s1"/><use href="#st" x="90" y="50" class="s1"/><use href="#st" x="0" y="60" class="s2"/><use href="#st" x="10" y="60" class="s1"/><use href="#st" x="20" y="60" class="s1"/><use href="#st" x="30" y="60" class="s1"/><use href="#st" x="40" y="60" class="s1"/><use href="#st" x="50" y="60" class="s1"/><use href="#st" x="60" y="60" class="s1"/><use href="#st" x="70" y="60" class="s1"/><use href="#st" x="80" y="60" class="s1"/><use href="#st" x="90" y="60" class="s3"/><use href="#st" x="0" y="70" class="s1"/><use href="#st" x="10" y="70" class="s1"/><use href="#st" x="20" y="70" class="s1"/><use href="#st" x="30" y="70" class="s1"/><use href="#st" x="40" y="70" class="s2"/><use href="#st" x="50" y="70" class="s3"/><use href="#st" x="60" y="70" class="s1"/><use href="#st" x="70" y="70" class="s3"/><use href="#st" x="80" y="70" class="s1"/><use href="#st" x="90" y="70" class="s1"/><use href="#st" x="0" y="80" class="s2"/><use href="#st" x="10" y="80" class="s1"/><use href="#st" x="20" y="80" class="s1"/><use href="#st" x="30" y="80" class="s1"/><use href="#st" x="40" y="80" class="s1"/><use href="#st" x="50" y="80" class="s1"/><use href="#st" x="60" y="80" class="s1"/><use href="#st" x="70" y="80" class="s1"/><use href="#st" x="80" y="80" class="s1"/><use href="#st" x="90" y="80" class="s1"/><use href="#st" x="0" y="90" class="s1"/><use href="#st" x="10" y="90" class="s1"/><use href="#st" x="20" y="90" class="s1"/><use href="#st" x="30" y="90" class="s1"/><use href="#st" x="40" y="90" class="s1"/><use href="#st" x="50" y="90" class="s1"/><use href="#st" x="60" y="90" class="s1"/><use href="#st" x="70" y="90" class="s1"/><use href="#st" x="80" y="90" class="s1"/><use href="#st" x="90" y="90" class="s1"/></svg>
-          <ul class="key">
-            <li class="k1"><b>100</b><span>questions to study</span></li>
-            <li class="k2"><b>10</b><span>asked in the interview, at most</span></li>
-            <li class="k3"><b>6</b><span>correct answers to pass</span></li>
-          </ul>
-          <a class="golink" href="/100-civics-questions/">See all 100 questions</a>
-        </div>
-      </div>
-      <p class="small">Not sure which date applies? Check your N-400 receipt notice or the <a href="https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test" rel="noopener">USCIS 2025 civics test page</a>. If you are 65 or older and have had a green card for 20 years, you study a shorter list: see the <a href="/65-20-civics-questions/">65/20 questions</a>.</p>
-    </div>
-  </section>
-
-  <section class="stripes" aria-labelledby="ih">
-      <div class="in"><h2 id="ih">How the naturalization test works</h2>
-      <p class="intro">The test happens during your citizenship interview at a USCIS office. It has two parts, English and civics, and you can prepare for both in the app. <a href="/civics-test/">Read the full test guide</a></p></div>
-      <ol>
-        <li class="stripe"><h3>Speaking</h3><div><p>The officer checks your spoken English while going over your N-400 application with you.</p><p class="say" lang="en">“Where were you born?”</p></div></li>
-        <li class="stripe"><h3>Reading</h3><div><p>You read one of up to three sentences out loud. One correct sentence passes.</p><div class="say" lang="en" data-reveal>What are the colors of the American flag?</div></div></li>
-        <li class="stripe"><h3>Writing</h3><div><p>You write one of up to three sentences the officer reads to you.</p><p class="say line" lang="en" data-write>The flag is red, white, and blue.</p></div></li>
-        <li class="stripe"><h3>Civics</h3><div><p>The officer asks questions about U.S. history and government. You answer out loud.</p><p class="say">“How long is a term for a U.S. senator?” <b>Six years.</b></p></div></li>
-      </ol>
+    <script>(function(){var d=document.documentElement;d.classList.add("motion");window.__door=function(p){var s=document.querySelector(".stage"),r=s.querySelector(".room"),g=s.querySelector(".rim path"),c=s.querySelector(".scene"),a=s.querySelector(".hero-copy"),W=s.clientWidth,H=s.clientHeight,m=W<861&&W<H*1.2,u=m?Math.max(W/700,H/1270):Math.max(H*1.2/1280,W*.72/1870),cx=m?W/2:W*.72,fx=1880,fy=345,cut=m?(H<720?56:10):34,ey=(fy-cut)*u,top=m?a.offsetTop+a.offsetHeight+18:Math.max(H*.13,90),k0=m?Math.max(3,Math.min(W/78,(H-top)/78)):Math.min(H*.8,H-top-14)/111,y0=top+25*k0,e=p*p*(3-2*p),far=Math.hypot(Math.max(cx,W-cx),Math.max(ey,H-ey)),k1=far/22,k=k0*Math.pow(k1/k0,e),t=m?Math.max(0,Math.min(1,(p-.07)/.28)):0,cy=y0+(ey-y0)*Math.max(Math.min(1,e*1.6),t*t*(3-2*t)),z=Math.min(1,50*k0/(395*u)),sc=z+(1-z)*Math.min(1,e*1.25),X=function(x){return(cx+(x-100)*k).toFixed(1)},Y=function(y){return(cy+(y-66)*k).toFixed(1)},A=(25*k).toFixed(1),q="M"+X(100)+" "+Y(41)+"A"+A+" "+A+" 0 0 1 "+X(114.5)+" "+Y(86.4)+"L"+X(129)+" "+Y(152)+"H"+X(108.5)+"L"+X(100)+" "+Y(132.5)+"L"+X(91.5)+" "+Y(152)+"H"+X(71)+"L"+X(85.5)+" "+Y(86.4)+"A"+A+" "+A+" 0 0 1 "+X(100)+" "+Y(41)+"Z";r.style.clipPath=p>=1?"none":'path("'+q+'")';g.setAttribute("d",q);g.style.strokeWidth=(3*k0*Math.pow(k/k0,.6)).toFixed(1);g.style.opacity=p>=1?0:1;c.style.width=3120*u+"px";c.style.transform="translate("+(cx-fx*u*sc).toFixed(1)+"px,"+(cy-fy*u*sc).toFixed(1)+"px) scale("+sc.toFixed(4)+")";s.style.setProperty("--p",p);s.style.setProperty("--low",Math.max(0,H-innerHeight)+"px")};window.__door(0)})()</script>
   </section>
 
   <section class="inside" aria-labelledby="fh">
@@ -246,8 +113,57 @@
           <li><div class="shot"><img src="/assets/home/topics-en.webp" alt="The list of topic tests with the last score for each" width="880" height="1007" loading="lazy" draggable="false"></div><h3>Topic tests</h3><p>Practice one subject at a time, such as rights, the 1800s or holidays.</p></li>
           <li><div class="shot"><img src="/assets/home/review-en.webp" alt="The review screen with correct and wrong answers from a test" width="880" height="1007" loading="lazy" draggable="false"></div><h3>Your mistakes</h3><p>Redo the questions you got wrong until you get them right.</p></li>
       </ul>
-      <dl class="in more-list"><div><dt>Practice tests</dt><dd>20 tests that work like the real one, with an explanation for every answer.</dd></div><div><dt>N-400 questions</dt><dd>Get ready for what the officer may ask about your own application.</dd></div><div><dt>65/20 questions</dt><dd>The shorter question list for applicants 65 and older.</dd></div><div><dt>Answers for your state</dt><dd>Your governor, senators, representative and capital, kept current. <a href="/state-answers/">See your state</a>.</dd></div><div><dt>Reading and writing</dt><dd>Study the vocabulary used in the English reading and writing test.</dd></div><div><dt>Study plan</dt><dd>Set your interview date and keep a daily streak going.</dd></div><div><dt>Guide and USCIS news</dt><dd>Follow the steps from eligibility to the oath, and read the latest news.</dd></div><div><dt>Case tracker</dt><dd>Follow your USCIS case status next to your study progress.</dd></div></dl>
-      <p class="in"><a class="golink" href="/best-citizenship-test-apps/">See how citizenship test apps compare</a></p>
+      <p class="in also">Also in the app: practice tests, N-400 questions, 65/20 questions, answers for your state, reading and writing, study plan, guide and USCIS news and case tracker. <a class="golink" href="/best-citizenship-test-apps/">See how citizenship test apps compare</a></p>
+  </section>
+
+  <section class="try" id="quiz-sec" aria-labelledby="th">
+    <div>
+      <h2 id="th">Take the first test right here</h2>
+      <p class="intro">This is the app’s own test screen with its free Test 1: 20 questions, with an explanation after every answer. Your score comes at the end, like in the app.</p>
+    </div>
+      <div class="demo">
+        <div class="phone">
+          <div class="screen">
+            <div class="status" aria-hidden="true"><span>9:41</span><span class="bat"></span></div>
+            <div class="app-ui" id="quiz" data-lenis-prevent lang="en"><div class="app-page"><div class="a-bar"><span class="a-circle"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><div class="a-titles"><div class="a-title">Civics Tests</div><div class="a-sub">Test 1</div></div></div><div class="a-head"><span class="c">0</span><span class="pos">Question 1/20</span><span class="w">0</span></div><div class="a-view"><div class="a-scroll"><p class="a-q">What is the form of government of the United States?</p><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Republic (Constitution-based federal republic)</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Direct Democracy</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Constitutional Monarchy</span></button></div><div class="a-opt"><button class="a-btn" type="button" aria-disabled="true"><span class="ic"></span><span class="tx">Totalitarian Dictatorship</span></button></div></div></div><div class="a-prog"><i></i></div><div class="a-nav"><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m450.09-480 146.95 146.96Q612-318.09 612-296t-14.96 37.04Q582.09-244 560-244t-37.04-14.96L339.52-442.39q-7.69-7.7-11.61-17.52Q324-469.74 324-480t3.91-20.09q3.92-9.82 11.61-17.52l183.44-183.43Q537.91-716 560-716t37.04 14.96Q612-686.09 612-664t-14.96 37.04L450.09-480Z"/></svg></span><span class="fav"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m480-219.09-151.61 64.66q-53 22.08-100.3-9.09-47.31-31.18-47.31-88.22v-501.48q0-44.3 30.85-75.15 30.85-30.85 75.15-30.85h386.44q44.3 0 75.15 30.85 30.85 30.85 30.85 75.15v501.48q0 57.04-47.31 88.22-47.3 31.17-100.3 9.09L480-219.09Zm0-115.69 193.22 82.61v-501.05H286.78v501.05L480-334.78Zm0-418.44H286.78h386.44H480Z"/></svg></span><span class="nb"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M485.91-480 338.96-626.96Q324-641.91 324-664t14.96-37.04Q353.91-716 376-716t37.04 14.96l183.44 183.43q7.69 7.7 11.61 17.52Q612-490.26 612-480t-3.91 20.09q-3.92 9.82-11.61 17.52L413.04-258.96Q398.09-244 376-244t-37.04-14.96Q324-273.91 324-296t14.96-37.04L485.91-480Z"/></svg></span></div></div></div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <section class="canton" aria-labelledby="vh">
+    <div class="in">
+      <h2 id="vh">Which civics test will you take?</h2>
+      <div class="which"><p class="intro">It depends on the date you filed Form N-400, the application for naturalization. The app covers both versions, and you choose yours when you start.</p>
+      <form class="checker" hidden data-r25="You take the &lt;b&gt;2025 test&lt;/b&gt;. Study 128 questions, answer up to 20, and pass with 12." data-r08="You take the &lt;b&gt;2008 test&lt;/b&gt;. Study 100 questions, answer up to 10, and pass with 6." data-s25="You take the &lt;b&gt;2025 test&lt;/b&gt;, but study only the &lt;a href=&quot;/65-20-civics-questions/&quot;&gt;20 questions with a star&lt;/a&gt;. You answer 10 and pass with 6." data-s08="You take the &lt;b&gt;2008 test&lt;/b&gt;, but study only the &lt;a href=&quot;/65-20-civics-questions/&quot;&gt;20 questions with a star&lt;/a&gt;. You answer 10 and pass with 6.">
+        <label for="filed">When did you file your N-400?</label><input id="filed" type="date" name="filed">
+        <label class="tick"><input type="checkbox" name="old">I am 65 or older and have had a green card for 20 years</label>
+        <p aria-live="polite"></p>
+      </form></div>
+      <div class="tests">
+        <div class="test" data-v="2025">
+          <h3>2025 civics test</h3>
+          <p class="when">Filed on or after October 20, 2025</p>
+          <ul class="key">
+            <li class="k1"><b>128</b><span>questions to study</span></li>
+            <li class="k2"><b>20</b><span>asked in the interview, at most</span></li>
+            <li class="k3"><b>12</b><span>correct answers to pass</span></li>
+          </ul>
+          <a class="golink" href="/128-civics-questions/">See all 128 questions</a>
+        </div>
+        <div class="test" data-v="2008">
+          <h3>2008 civics test</h3>
+          <p class="when">Filed before October 20, 2025</p>
+          <ul class="key">
+            <li class="k1"><b>100</b><span>questions to study</span></li>
+            <li class="k2"><b>10</b><span>asked in the interview, at most</span></li>
+            <li class="k3"><b>6</b><span>correct answers to pass</span></li>
+          </ul>
+          <a class="golink" href="/100-civics-questions/">See all 100 questions</a>
+        </div>
+      </div>
+      <p class="small">Not sure which date applies? Check your N-400 receipt notice or the <a href="https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test" rel="noopener">USCIS 2025 civics test page</a>.</p>
+    </div>
   </section>
 
   <section class="free-study" id="study" aria-labelledby="sth">
@@ -256,9 +172,10 @@
       <div class="today"><h3>Today’s question</h3><p class="today-q">What does the Bill of Rights protect?</p><p class="today-a" hidden>(The basic) rights of Americans</p>
         <div class="today-act"><button type="button">Show the answer</button><a href="/flashcards/">More flashcards</a></div><p class="today-n">A new one every day.</p></div></div>
       <div id="study-menu"><!-- study -->
+        <div class="groups">
         <div class="group"><h3 id="test">The test</h3><ul class="study-list"><li><a href="/civics-test/"><b>Citizenship test guide</b><span>How it works and how to pass</span></a></li><li><a href="/128-civics-questions/"><b>128 civics questions</b><span>The 2025 test, with every answer</span></a></li><li><a href="/100-civics-questions/"><b>100 civics questions</b><span>The 2008 test, for earlier N-400s</span></a></li><li><a href="/65-20-civics-questions/"><b>65/20 questions</b><span>The 20 questions for 65 and older</span></a></li><li><a href="/state-answers/"><b>Answers for your state</b><span>Governor, senators and capital</span></a></li><li><a href="/age-exemptions/"><b>Age exemptions</b><span>The 50/20, 55/15 and 65/20 rules</span></a></li></ul></div>
         <div class="group"><h3 id="practice">Practice</h3><ul class="study-list"><li><a href="/practice-test/"><b>Practice test</b><span>New questions every time</span></a></li><li><a href="/flashcards/"><b>Flashcards</b><span>Online with audio, or a PDF to print</span></a></li><li><a href="/study-plan/"><b>Study plan</b><span>Week by week until your interview</span></a></li><li><a href="/reading-writing-test/"><b>Reading and writing</b><span>Official word lists and dictation</span></a></li></ul></div>
-        <div class="group"><h3 id="interview">Interview</h3><ul class="study-list"><li><a href="/citizenship-interview/"><b>The citizenship interview</b><span>What to bring and what happens</span></a></li><li><a href="/n-400-interview-questions/"><b>N-400 questions</b><span>What the officer asks about your form</span></a></li></ul></div>
+        <div class="group"><h3 id="interview">Interview</h3><ul class="study-list"><li><a href="/citizenship-interview/"><b>The citizenship interview</b><span>What to bring and what happens</span></a></li><li><a href="/n-400-interview-questions/"><b>N-400 questions</b><span>What the officer asks about your form</span></a></li></ul></div></div>
       <!-- /study --></div>
   </section>
 
@@ -271,10 +188,11 @@
       </div>
   </section>
 
-  <section class="ask-us" aria-labelledby="qh">
+  <section class="ask-us" id="support" aria-labelledby="qh">
       <div class="ask-head"><h2 id="qh">Frequently asked questions</h2>
       <p class="intro">Short answers about the test and the app. For billing and account help, see the <a href="/support/">support page</a>.</p></div>
       <div class="faq">
+        <details><summary>How does the naturalization test work?</summary><p>The test happens during your citizenship interview at a USCIS office. It has two parts, English and civics, and you can prepare for both in the app. Speaking: the officer checks your spoken English while going over your N-400 application with you. Reading: you read one of up to three sentences out loud. One correct sentence passes. Writing: you write one of up to three sentences the officer reads to you. Civics: the officer asks questions about U.S. history and government. You answer out loud. <a href="/civics-test/">Read the full test guide</a>.</p></details>
         <details><summary>What is the US Citizenship Test app by Apponur?</summary><p>US Citizenship Test by Apponur is a study app for the U.S. naturalization interview, for iPhone, iPad and Android. It covers all 128 questions of the 2025 civics test and all 100 of the 2008 test, with a spoken interview simulator, 41 short video lessons, 20 practice tests, flashcards and an audiobook. There is a separate version in Spanish, Examen de Ciudadanía.</p></details>
         <details><summary>How many questions are on the 2025 civics test?</summary><p>There are 128 questions to study. In the interview the officer asks you up to 20 of them, and you pass by answering 12 correctly. The officer stops as soon as you have 12 correct answers, or 9 wrong ones.</p></details>
         <details><summary>How does the 2008 civics test work?</summary><p>You study 100 questions. The officer asks up to 10 of them, and you pass by answering 6 correctly.</p></details>
@@ -287,12 +205,6 @@
         <details><summary>Is Apponur part of USCIS?</summary><p>No. Apponur is an independent developer and is not affiliated with or endorsed by USCIS or any government agency. The questions come from public USCIS study materials.</p></details>
       </div>
     </section>
-
-  <section class="write" id="support" aria-labelledby="sh">
-      <h2 id="sh">Questions or feedback?</h2>
-      <p>Write to us about a bug, your subscription or a question you think is wrong. We read every message.</p>
-      <a class="mail" href="mailto:support@apponur.com">support@apponur.com</a>
-  </section>
 </main>
 <footer>
     <div class="cols">

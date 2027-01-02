@@ -1,6 +1,6 @@
 # Home page motion
 
-`src/home.jsx` becomes `assets/home.min.js` and `assets/home.min.css`, used by `/` and `/es/`:
+`src/home.jsx` becomes `assets/home.min.js`, used by `/` and `/es/`:
 
 - GSAP: the keyhole, the stars and the writing line
 - Lenis: smooth scrolling

@@ -66,7 +66,7 @@ def group(lang, cat, here):
     return f'\n        <div class="group"><h3 id="{key}"{text(lang, en, es)[0]}>{text(lang, en, es)[1]}</h3><ul class="study-list">' + "".join(link(lang, p, here) for p in pages) + "</ul></div>"
 def related(lang, here):
     mine = next(c for c in CATS if any(here in p[:2] for p in c[3])); by = {c[0]: c for c in CATS}
-    return group(lang, mine, here).replace(' id="', ' id="more-') + group(lang, by[NEAR[mine[0]]], here).replace(' id="', ' id="more-') + "\n      "
+    return '\n        <div class="groups">' + group(lang, mine, here).replace(' id="', ' id="more-') + group(lang, by[NEAR[mine[0]]], here).replace(' id="', ' id="more-') + "</div>\n      "
 def put(s, name, value): return re.sub(rf"(<!-- {name} -->).*?(<!-- /{name} -->)", lambda m: m[1] + value + m[2], s, flags=re.S)
 
 if __name__ == "__main__":
@@ -78,7 +78,7 @@ if __name__ == "__main__":
         if "<!-- menu -->" in s: s = put(s, "menu", menu(lang, here))
         if "<!-- footer -->" in s: s = put(s, "footer", footer(lang, here))
         if "<!-- related -->" in s: s = put(s, "related", related(lang, here))
-        if "<!-- study -->" in s: s = put(s, "study", "".join(group(lang, c, here) for c in CATS[:3]) + "\n      ")
+        if "<!-- study -->" in s: s = put(s, "study", '\n        <div class="groups">' + "".join(group(lang, c, here) for c in CATS[:3]) + "</div>\n      ")
         if s != old:
             n += 1
             with open(f, "w", encoding="utf-8") as h: h.write(s)
