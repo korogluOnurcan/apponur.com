@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-fixed-lang="es">
+<html data-theme="light" lang="es" data-fixed-lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,8 +10,7 @@
 <link rel="alternate" hreflang="es" href="https://apponur.com/es/128-preguntas-ciudadania/">
 <link rel="alternate" hreflang="x-default" href="https://apponur.com/128-civics-questions/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#F6F8FB" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E1729" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0F1C38">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Apponur">
 <meta property="og:locale" content="es_US">
@@ -28,6 +27,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&text=APONUR&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/study.css">
+<link rel="stylesheet" href="/assets/inner.css">
+<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("motion")</script>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 <script src="/assets/lang.js"></script>
 <script type="application/ld+json">
 {
@@ -1179,26 +1181,43 @@
 }
 </script>
 </head>
-<body>
+<body class="inner">
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="wrap">
-  <header class="top">
+<div class="bar"><header class="top">
     <a class="brand" href="/es/" aria-label="Apponur, inicio"><img class="brand-mark" src="/assets/brand/mark.svg" alt="" width="25" height="44"><span class="brand-text"><span class="brand-name">Apponur</span><span class="brand-orn" aria-hidden="true"><i></i><b></b><i></i></span><span class="brand-tag">Tu llave a la ciudadanía</span></span></a>
-    <nav aria-label="Principal">
-      <a class="navlink" href="/es/examen-civico/">Guía</a>
-      <a class="navlink" href="/es/128-preguntas-ciudadania/" aria-current="page">Preguntas</a>
-      <a class="navlink" href="/es/examen-de-practica/">Práctica</a>
-      <a class="navlink" href="/es/respuestas-por-estado/">Tu estado</a>
-      <a class="navlink" href="/es/#apps">Apps</a>
-      <a class="navlink" href="/support/?lang=es">Ayuda</a>
-      <div class="lang" role="group" aria-label="Idioma">
+    <nav aria-label="Principal"><!-- menu -->
+      <details class="menu here" name="menu"><summary>El examen</summary><ul><li><a href="/es/examen-civico/"><b>Guía del examen</b><span>Cómo funciona y cómo aprobar</span></a></li><li><a href="/es/128-preguntas-ciudadania/" aria-current="page"><b>128 preguntas cívicas</b><span>El examen de 2025, en español e inglés</span></a></li><li><a href="/es/100-preguntas-ciudadania/"><b>100 preguntas cívicas</b><span>El examen de 2008, para N-400 anteriores</span></a></li><li><a href="/es/preguntas-ciudadania-65-20/"><b>Preguntas 65/20</b><span>Las 20 preguntas para mayores de 65</span></a></li><li><a href="/es/respuestas-por-estado/"><b>Respuestas de tu estado</b><span>Gobernador, senadores y capital</span></a></li><li><a href="/es/ciudadania-en-espanol/"><b>Ciudadanía en español</b><span>Las reglas 50/20, 55/15 y 65/20</span></a></li></ul></details>
+      <details class="menu" name="menu"><summary>Práctica</summary><ul><li><a href="/es/examen-de-practica/"><b>Examen de práctica</b><span>Preguntas nuevas cada vez</span></a></li><li><a href="/es/tarjetas-de-estudio/"><b>Tarjetas de estudio</b><span>En línea con audio, o en PDF</span></a></li><li><a href="/es/plan-de-estudio/"><b>Plan de estudio</b><span>Semana a semana hasta tu entrevista</span></a></li><li><a href="/es/examen-lectura-escritura/"><b>Lectura y escritura</b><span>Listas oficiales de palabras y dictado</span></a></li></ul></details>
+      <details class="menu" name="menu"><summary>Entrevista</summary><ul><li><a href="/es/entrevista-de-ciudadania/"><b>La entrevista de ciudadanía</b><span>Qué llevar y qué pasa ese día</span></a></li><li><a href="/es/preguntas-n-400/"><b>Preguntas del N-400</b><span>Lo que pregunta el oficial sobre tu formulario</span></a></li></ul></details>
+      <details class="menu" name="menu"><summary>Apps</summary><ul><li><a href="/es/#apps"><b>Descarga la app</b><span>iPhone, iPad y Android, en español o inglés</span></a></li><li><a href="/es/mejores-apps-examen-ciudadania/"><b>Compara las apps</b><span>Seis apps lado a lado</span></a></li></ul></details>
+      <details class="menu" name="menu"><summary>Ayuda</summary><ul><li><a href="/support/"><b>Ayuda y contacto</b><span>Premium, tus datos y nuestro correo</span></a></li><li><a href="/privacy/"><b>Política de privacidad</b><span>Qué guardan las apps y dónde</span></a></li><li><a href="/terms/"><b>Términos de uso</b><span>Las reglas para usar las apps</span></a></li></ul></details>
+      <!-- /menu --><div class="lang" role="group" aria-label="Idioma">
         <a href="/128-civics-questions/" hreflang="en" lang="en">EN</a>
         <a href="/es/128-preguntas-ciudadania/" hreflang="es" lang="es" aria-current="true">ES</a>
       </div>
     </nav>
-  </header>
+  </header></div>
 
   <main class="doc guide" id="main">
+    <div class="masthead"><div class="mast-in">
+      <div class="mast-text">
+        <p class="crumbs"><a href="/es/">Inicio</a> › <a href="/es/#test">El examen</a> › 128 preguntas</p>
+        <h1>Las 128 preguntas de ciudadanía en español e inglés</h1>
+        <p class="lead">Esta es la lista completa de USCIS para el examen cívico de 2025: cada pregunta y cada respuesta aceptada, en los dos idiomas, con una explicación corta.</p>
+        <p class="act"><a href="/es/examen-de-practica/">Examen de práctica</a><a href="/es/tarjetas-de-estudio/">Tarjetas de estudio</a></p>
+      </div>
+      <div class="mast-art starry"><svg class="stars" viewBox="0 0 160 80" aria-hidden="true"><defs><symbol id="st" viewBox="0 0 10 10" width="10" height="10" overflow="visible"><path d="M5 .7 6.06 3.55 9.09 3.67 6.71 5.56 7.53 8.48 5 6.8 2.47 8.48 3.29 5.56 .91 3.67 3.94 3.55Z"/></symbol></defs><use href="#st" x="0" y="0" class="s1"/><use href="#st" x="10" y="0" class="s1"/><use href="#st" x="20" y="0" class="s1"/><use href="#st" x="30" y="0" class="s1"/><use href="#st" x="40" y="0" class="s1"/><use href="#st" x="50" y="0" class="s1"/><use href="#st" x="60" y="0" class="s1"/><use href="#st" x="70" y="0" class="s1"/><use href="#st" x="80" y="0" class="s1"/><use href="#st" x="90" y="0" class="s3" style="--d:9"/><use href="#st" x="100" y="0" class="s1"/><use href="#st" x="110" y="0" class="s1"/><use href="#st" x="120" y="0" class="s3" style="--d:3"/><use href="#st" x="130" y="0" class="s1"/><use href="#st" x="140" y="0" class="s3" style="--d:7"/><use href="#st" x="150" y="0" class="s2" style="--d:17"/><use href="#st" x="0" y="10" class="s1"/><use href="#st" x="10" y="10" class="s2" style="--d:13"/><use href="#st" x="20" y="10" class="s3" style="--d:4"/><use href="#st" x="30" y="10" class="s1"/><use href="#st" x="40" y="10" class="s1"/><use href="#st" x="50" y="10" class="s1"/><use href="#st" x="60" y="10" class="s3" style="--d:10"/><use href="#st" x="70" y="10" class="s2" style="--d:15"/><use href="#st" x="80" y="10" class="s3" style="--d:5"/><use href="#st" x="90" y="10" class="s1"/><use href="#st" x="100" y="10" class="s1"/><use href="#st" x="110" y="10" class="s1"/><use href="#st" x="120" y="10" class="s1"/><use href="#st" x="130" y="10" class="s1"/><use href="#st" x="140" y="10" class="s1"/><use href="#st" x="150" y="10" class="s2" style="--d:18"/><use href="#st" x="0" y="20" class="s1"/><use href="#st" x="10" y="20" class="s1"/><use href="#st" x="20" y="20" class="s1"/><use href="#st" x="30" y="20" class="s1"/><use href="#st" x="40" y="20" class="s1"/><use href="#st" x="50" y="20" class="s1"/><use href="#st" x="60" y="20" class="s3" style="--d:1"/><use href="#st" x="70" y="20" class="s1"/><use href="#st" x="80" y="20" class="s1"/><use href="#st" x="90" y="20" class="s1"/><use href="#st" x="100" y="20" class="s1"/><use href="#st" x="110" y="20" class="s1"/><use href="#st" x="120" y="20" class="s1"/><use href="#st" x="130" y="20" class="s1"/><use href="#st" x="140" y="20" class="s1"/><use href="#st" x="150" y="20" class="s1"/><use href="#st" x="0" y="30" class="s1"/><use href="#st" x="10" y="30" class="s1"/><use href="#st" x="20" y="30" class="s1"/><use href="#st" x="30" y="30" class="s1"/><use href="#st" x="40" y="30" class="s1"/><use href="#st" x="50" y="30" class="s1"/><use href="#st" x="60" y="30" class="s3" style="--d:8"/><use href="#st" x="70" y="30" class="s1"/><use href="#st" x="80" y="30" class="s1"/><use href="#st" x="90" y="30" class="s2" style="--d:19"/><use href="#st" x="100" y="30" class="s1"/><use href="#st" x="110" y="30" class="s1"/><use href="#st" x="120" y="30" class="s1"/><use href="#st" x="130" y="30" class="s2" style="--d:14"/><use href="#st" x="140" y="30" class="s1"/><use href="#st" x="150" y="30" class="s1"/><use href="#st" x="0" y="40" class="s1"/><use href="#st" x="10" y="40" class="s1"/><use href="#st" x="20" y="40" class="s1"/><use href="#st" x="30" y="40" class="s1"/><use href="#st" x="40" y="40" class="s1"/><use href="#st" x="50" y="40" class="s1"/><use href="#st" x="60" y="40" class="s1"/><use href="#st" x="70" y="40" class="s1"/><use href="#st" x="80" y="40" class="s1"/><use href="#st" x="90" y="40" class="s1"/><use href="#st" x="100" y="40" class="s1"/><use href="#st" x="110" y="40" class="s1"/><use href="#st" x="120" y="40" class="s1"/><use href="#st" x="130" y="40" class="s1"/><use href="#st" x="140" y="40" class="s1"/><use href="#st" x="150" y="40" class="s1"/><use href="#st" x="0" y="50" class="s1"/><use href="#st" x="10" y="50" class="s1"/><use href="#st" x="20" y="50" class="s3" style="--d:0"/><use href="#st" x="30" y="50" class="s1"/><use href="#st" x="40" y="50" class="s1"/><use href="#st" x="50" y="50" class="s1"/><use href="#st" x="60" y="50" class="s1"/><use href="#st" x="70" y="50" class="s1"/><use href="#st" x="80" y="50" class="s1"/><use href="#st" x="90" y="50" class="s1"/><use href="#st" x="100" y="50" class="s1"/><use href="#st" x="110" y="50" class="s1"/><use href="#st" x="120" y="50" class="s1"/><use href="#st" x="130" y="50" class="s3" style="--d:6"/><use href="#st" x="140" y="50" class="s1"/><use href="#st" x="150" y="50" class="s1"/><use href="#st" x="0" y="60" class="s1"/><use href="#st" x="10" y="60" class="s1"/><use href="#st" x="20" y="60" class="s1"/><use href="#st" x="30" y="60" class="s1"/><use href="#st" x="40" y="60" class="s1"/><use href="#st" x="50" y="60" class="s3" style="--d:2"/><use href="#st" x="60" y="60" class="s1"/><use href="#st" x="70" y="60" class="s1"/><use href="#st" x="80" y="60" class="s1"/><use href="#st" x="90" y="60" class="s1"/><use href="#st" x="100" y="60" class="s1"/><use href="#st" x="110" y="60" class="s2" style="--d:12"/><use href="#st" x="120" y="60" class="s2" style="--d:16"/><use href="#st" x="130" y="60" class="s1"/><use href="#st" x="140" y="60" class="s1"/><use href="#st" x="150" y="60" class="s3" style="--d:11"/><use href="#st" x="0" y="70" class="s1"/><use href="#st" x="10" y="70" class="s1"/><use href="#st" x="20" y="70" class="s1"/><use href="#st" x="30" y="70" class="s1"/><use href="#st" x="40" y="70" class="s1"/><use href="#st" x="50" y="70" class="s1"/><use href="#st" x="60" y="70" class="s1"/><use href="#st" x="70" y="70" class="s1"/><use href="#st" x="80" y="70" class="s1"/><use href="#st" x="90" y="70" class="s1"/><use href="#st" x="100" y="70" class="s1"/><use href="#st" x="110" y="70" class="s1"/><use href="#st" x="120" y="70" class="s1"/><use href="#st" x="130" y="70" class="s1"/><use href="#st" x="140" y="70" class="s1"/><use href="#st" x="150" y="70" class="s1"/></svg><ul class="key"><li><b>128</b><span>preguntas para estudiar</span></li><li class="k2"><b>20</b><span>preguntas en la entrevista, como máximo</span></li><li class="k3"><b>12</b><span>respuestas correctas para aprobar</span></li></ul></div>
+    </div></div>
+    <div class="summary">
+        <h2>En pocas palabras</h2>
+        <ul>
+          <li>El oficial hace hasta <b>20 de estas 128 preguntas</b>, en voz alta. Con <b>12 respuestas correctas apruebas</b>. El examen termina con 12 correctas o 9 incorrectas.</li>
+          <li>Tomas este examen si presentaste el Formulario N-400 el 20 de octubre de 2025 o después. Si lo presentaste antes, estudia las <a href="/es/100-preguntas-ciudadania/">100 preguntas del examen de 2008</a>.</li>
+          <li>La mayoría de las personas responde <b>en inglés</b>. Si tienes 50 años o más, mira si puedes <a href="/es/ciudadania-en-espanol/">tomar el examen en español</a>.</li>
+          <li>Algunas respuestas son nombres que cambian. Los revisamos el <!-- officials:checked --><time datetime="2027-01-02">2 de enero de 2027</time><!-- /officials:checked -->.</li>
+        </ul>
+      </div>
+    <div class="cols2">
     <aside>
       <p>En esta página</p>
       <ol>
@@ -1210,20 +1229,6 @@
     </aside>
 
     <article>
-      <p class="crumbs"><a href="/es/">Inicio</a> › 128 preguntas</p>
-      <h1>Las 128 preguntas de ciudadanía en español e inglés</h1>
-      <p class="lead">Esta es la lista completa de USCIS para el examen cívico de 2025: cada pregunta y cada respuesta aceptada, en los dos idiomas, con una explicación corta.</p>
-
-      <div class="summary">
-        <h2>En pocas palabras</h2>
-        <ul>
-          <li>El oficial hace hasta <b>20 de estas 128 preguntas</b>, en voz alta. Con <b>12 respuestas correctas apruebas</b>. El examen termina con 12 correctas o 9 incorrectas.</li>
-          <li>Tomas este examen si presentaste el Formulario N-400 el 20 de octubre de 2025 o después. Si lo presentaste antes, estudia las <a href="/es/100-preguntas-ciudadania/">100 preguntas del examen de 2008</a>.</li>
-          <li>La mayoría de las personas responde <b>en inglés</b>. Si tienes 50 años o más, mira si puedes <a href="/es/ciudadania-en-espanol/">tomar el examen en español</a>.</li>
-          <li>Algunas respuestas son nombres que cambian. Los revisamos el <!-- officials:checked --><time datetime="2027-01-02">2 de enero de 2027</time><!-- /officials:checked -->.</li>
-        </ul>
-      </div>
-
       <ul class="pdfs"><li><a href="/pdf/128-preguntas-ciudadania-2025.pdf" type="application/pdf"><b>128 preguntas y respuestas</b><span>El examen de 2025 en español e inglés, con las preguntas 65/20 marcadas.</span><i>Descargar PDF</i></a></li><li><a href="/pdf/tarjetas-ciudadania-128.pdf" type="application/pdf"><b>Tarjetas para recortar</b><span>128 tarjetas del examen de 2025, en inglés y español. Imprime por los dos lados.</span><i>Descargar PDF</i></a></li></ul>
 
       <p class="legend">Cada pregunta aparece primero en español y después <span class="en">en inglés, en azul</span>. El inglés es lo que vas a oír y decir en la entrevista.</p>
@@ -1419,32 +1424,19 @@
         <h3>¿Cómo imprimo la lista o la guardo en PDF?</h3>
         <p>Usa el botón “Imprimir o guardar PDF” que está antes de las preguntas. La versión impresa trae las preguntas y las respuestas en los dos idiomas, sin las explicaciones. Si antes ocultas las respuestas, obtienes una hoja solo con las preguntas.</p>
       </section>
+    </article>
+    </div>
 
-      <div class="cta">
-        <div>
-          <h2>Practica todas las preguntas en la app</h2>
-          <p>Simulador de entrevista hablada, 41 lecciones en video, 20 exámenes de práctica, tarjetas y audio.</p>
-        </div>
-        <div class="stores">
+    <div class="cta"><div class="cta-text"><h2>Practica todas las preguntas en la app</h2>
+          <p>Simulador de entrevista hablada, 41 lecciones en video, 20 exámenes de práctica, tarjetas y audio.</p><div class="stores">
           <a class="store ios" href="https://apps.apple.com/us/app/id1617090965"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c.02 2.43 2.13 3.24 2.15 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.46 1.97-1.07.02-1.42-.64-2.65-.64-1.23 0-1.62.62-2.64.66-1.06.04-1.87-1.06-2.54-2.03-1.38-2-2.43-5.64-1.02-8.1.7-1.22 1.96-2 3.32-2.02 1.04-.02 2.02.7 2.65.7.64 0 1.82-.86 3.07-.74.52.02 1.99.21 2.93 1.59-.08.05-1.75 1.02-1.73 3.05zM14.36 4.98c.56-.68.94-1.63.84-2.57-.81.03-1.79.54-2.37 1.22-.52.6-.98 1.57-.85 2.49.9.07 1.82-.46 2.38-1.14z"/></svg><span><small>Descárgalo en el</small><b>App Store</b></span></a>
           <a class="store android" href="https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.3v17.4c0 .3.17.56.42.68L13.6 12 4.42 2.62A.75.75 0 0 0 4 3.3zm10.68 7.62 2.5-2.5L6.1 2.1l8.58 8.82zm0 2.16L6.1 21.9l11.08-6.32-2.5-2.5zm5.97-2.04-2.4-1.37-2.73 2.33 2.73 2.33 2.4-1.37c.7-.4.7-1.52 0-1.92z"/></svg><span><small>Disponible en</small><b>Google Play</b></span></a>
-        </div>
-      </div>
-
-      <nav class="next" aria-labelledby="next">
-        <h2 id="next">Sigue estudiando</h2>
-        <ul>
-          <li><a href="/es/examen-de-practica/"><b>Examen de práctica</b><span>Preguntas nuevas cada vez, con las reglas de la entrevista.</span></a></li>
-          <li><a href="/es/preguntas-ciudadania-65-20/"><b>Las preguntas 65/20</b><span>Las 20 preguntas que estudias si tienes 65 años o más.</span></a></li>
-          <li><a href="/es/respuestas-por-estado/"><b>Respuestas de tu estado</b><span>Tu gobernador, tus senadores y tu capital.</span></a></li>
-          <li><a href="/es/examen-lectura-escritura/"><b>Examen de lectura y escritura</b><span>Las listas oficiales de palabras, oraciones y dictado.</span></a></li>
-          <li><a href="/es/tarjetas-de-estudio/"><b>Tarjetas de estudio</b><span>En línea con audio, o en PDF para imprimir.</span></a></li>
-          <li><a href="/es/plan-de-estudio/"><b>Plan de estudio</b><span>Tus semanas, hasta el día de la entrevista.</span></a></li>
-        </ul>
-      </nav>
-
-      <p class="updated end">Última revisión: 28 de diciembre de 2026. Esta página es información general, no asesoría legal. Las reglas de USCIS pueden cambiar; sigue siempre las instrucciones de tus avisos y de <a href="https://www.uscis.gov/es/ciudadania" rel="noopener">uscis.gov</a>. Apponur es un desarrollador independiente y no está afiliado a USCIS.</p>
-    </article>
+        </div></div><div class="cta-art device" aria-hidden="true"><img src="/assets/home/flashcard-review-es.webp" alt="" loading="lazy" width="880" height="1007"></div></div>
+    <nav class="next" aria-labelledby="next"><h2 id="next">Sigue estudiando</h2><!-- related -->
+        <div class="group"><h3 id="more-test">El examen</h3><ul class="study-list"><li><a href="/es/examen-civico/"><b>Guía del examen</b><span>Cómo funciona y cómo aprobar</span></a></li><li><a href="/es/100-preguntas-ciudadania/"><b>100 preguntas cívicas</b><span>El examen de 2008, para N-400 anteriores</span></a></li><li><a href="/es/preguntas-ciudadania-65-20/"><b>Preguntas 65/20</b><span>Las 20 preguntas para mayores de 65</span></a></li><li><a href="/es/respuestas-por-estado/"><b>Respuestas de tu estado</b><span>Gobernador, senadores y capital</span></a></li><li><a href="/es/ciudadania-en-espanol/"><b>Ciudadanía en español</b><span>Las reglas 50/20, 55/15 y 65/20</span></a></li></ul></div>
+        <div class="group"><h3 id="more-practice">Práctica</h3><ul class="study-list"><li><a href="/es/examen-de-practica/"><b>Examen de práctica</b><span>Preguntas nuevas cada vez</span></a></li><li><a href="/es/tarjetas-de-estudio/"><b>Tarjetas de estudio</b><span>En línea con audio, o en PDF</span></a></li><li><a href="/es/plan-de-estudio/"><b>Plan de estudio</b><span>Semana a semana hasta tu entrevista</span></a></li><li><a href="/es/examen-lectura-escritura/"><b>Lectura y escritura</b><span>Listas oficiales de palabras y dictado</span></a></li></ul></div>
+      <!-- /related --></nav>
+    <p class="updated end">Última revisión: 28 de diciembre de 2026. Esta página es información general, no asesoría legal. Las reglas de USCIS pueden cambiar; sigue siempre las instrucciones de tus avisos y de <a href="https://www.uscis.gov/es/ciudadania" rel="noopener">uscis.gov</a>. Apponur es un desarrollador independiente y no está afiliado a USCIS.</p>
   </main>
 
   <footer>
@@ -1452,55 +1444,24 @@
       <div>
         <a class="brand" href="/es/"><img class="brand-mark" src="/assets/brand/mark.svg" alt="" width="25" height="44"><span class="brand-text"><span class="brand-name">Apponur</span><span class="brand-orn" aria-hidden="true"><i></i><b></b><i></i></span><span class="brand-tag">Tu llave a la ciudadanía</span></span></a>
         <p class="about">Apps de estudio para el examen de ciudadanía de EE. UU., hechas por un desarrollador independiente.</p>
-      </div>
-      <div>
-        <h4>Apps</h4>
-        <ul>
-          <li><a href="https://apps.apple.com/us/app/id1617090965">iPhone (español)</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest">Android (español)</a></li>
-          <li><a href="https://apps.apple.com/us/app/id1615982636">iPhone (inglés)</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.apponur.uscitizenshiptest">Android (inglés)</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Aprende</h4>
-        <ul>
-          <li><a href="/es/examen-civico/">Guía del examen de ciudadanía</a></li>
-          <li><a href="/es/128-preguntas-ciudadania/">128 preguntas (examen de 2025)</a></li>
-          <li><a href="/es/100-preguntas-ciudadania/">100 preguntas (examen de 2008)</a></li>
-          <li><a href="/es/preguntas-ciudadania-65-20/">Preguntas 65/20</a></li>
-          <li><a href="/es/examen-de-practica/">Examen de práctica</a></li>
-          <li><a href="/es/tarjetas-de-estudio/">Tarjetas y PDF</a></li>
-          <li><a href="/es/plan-de-estudio/">Plan de estudio</a></li>
-          <li><a href="/es/examen-lectura-escritura/">Examen de lectura y escritura</a></li>
-          <li><a href="/es/preguntas-n-400/">Preguntas del N-400</a></li>
-          <li><a href="/es/entrevista-de-ciudadania/">Entrevista de ciudadanía</a></li>
-          <li><a href="/es/ciudadania-en-espanol/">Ciudadanía en español</a></li>
-          <li><a href="/es/respuestas-por-estado/">Respuestas de tu estado</a></li>
-          <li><a href="/es/mejores-apps-examen-ciudadania/">Comparación de apps</a></li>
-          <li><a href="/128-civics-questions/" hreflang="en" lang="en">In English</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Empresa</h4>
-        <ul>
-          <li><a href="/support/?lang=es">Ayuda</a></li>
-          <li><a href="/privacy/?lang=es">Política de privacidad</a></li>
-          <li><a href="/terms/?lang=es">Términos de uso</a></li>
-        </ul>
-      </div>
-    </div>
+      </div><!-- footer -->
+      <div><h4>El examen</h4><ul><li><a href="/es/examen-civico/">Guía del examen</a></li><li><a href="/es/128-preguntas-ciudadania/">128 preguntas cívicas</a></li><li><a href="/es/100-preguntas-ciudadania/">100 preguntas cívicas</a></li><li><a href="/es/preguntas-ciudadania-65-20/">Preguntas 65/20</a></li><li><a href="/es/respuestas-por-estado/">Respuestas de tu estado</a></li><li><a href="/es/ciudadania-en-espanol/">Ciudadanía en español</a></li></ul></div>
+      <div><h4>Práctica</h4><ul><li><a href="/es/examen-de-practica/">Examen de práctica</a></li><li><a href="/es/tarjetas-de-estudio/">Tarjetas de estudio</a></li><li><a href="/es/plan-de-estudio/">Plan de estudio</a></li><li><a href="/es/examen-lectura-escritura/">Lectura y escritura</a></li></ul></div>
+      <div><h4>Entrevista</h4><ul><li><a href="/es/entrevista-de-ciudadania/">La entrevista de ciudadanía</a></li><li><a href="/es/preguntas-n-400/">Preguntas del N-400</a></li></ul></div>
+      <div><h4>Apps</h4><ul><li><a href="https://apps.apple.com/us/app/id1615982636">iPhone (inglés)</a></li><li><a href="https://play.google.com/store/apps/details?id=com.apponur.uscitizenshiptest">Android (inglés)</a></li><li><a href="https://apps.apple.com/us/app/id1617090965">iPhone (español)</a></li><li><a href="https://play.google.com/store/apps/details?id=com.apponur.spanishuscitizenshiptest">Android (español)</a></li><li><a href="/es/mejores-apps-examen-ciudadania/">Compara las apps</a></li></ul></div>
+      <div><h4>Ayuda</h4><ul><li><a href="/support/">Ayuda y contacto</a></li><li><a href="/privacy/">Política de privacidad</a></li><li><a href="/terms/">Términos de uso</a></li></ul></div>
+      <!-- /footer --></div>
     <div class="legal">
       <span>© 2021–2027 Apponur</span>
       <p>Apponur es un desarrollador independiente. Nuestras apps no están afiliadas ni respaldadas por USCIS ni por ninguna agencia del gobierno. Las preguntas provienen de materiales de estudio públicos de USCIS.</p>
     </div>
   </footer>
-</div>
 <script>
 // Android visitors see Google Play first.
 if (/android/i.test(navigator.userAgent)) document.documentElement.classList.add("is-android");
 </script>
 <script src="/assets/speak.js" defer></script>
 <script src="/assets/questions.js" defer></script>
+<script src="/assets/inner.min.js" defer></script>
 </body>
 </html>

@@ -18,3 +18,9 @@ The Statue of Liberty is a stack of layers (`lesson-*.webp`) from the 3D lesson.
 
 `python3 dev/pdf/build.py` from the root of the repository makes `/pdf/` again. Run it when a question or the President,
 Vice President or Chief Justice changes.
+
+## Inner pages
+
+- `src/inner.js` builds to `assets/inner.min.js` (Lenis, the header, the list of sections, the officer clip). `npm run build` makes all three files.
+- The look of every page except the two home pages is in `assets/inner.css`, loaded after `site.css` and `study.css`.
+- The menu, the footer and the lists of related pages come from one list of categories in `dev/site/menu.py`. After adding or renaming a page, change the list and run `python3 dev/site/menu.py` from the root.

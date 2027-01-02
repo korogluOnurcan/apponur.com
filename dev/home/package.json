@@ -2,7 +2,7 @@
   "private": true,
   "name": "apponur-home",
   "scripts": {
-    "build": "esbuild src/home.jsx --bundle --minify --format=iife --target=es2020,safari15 --jsx=automatic --alias:react=preact/compat --alias:react-dom=preact/compat --alias:react/jsx-runtime=preact/jsx-runtime --alias:@hugeicons/react=./src/icons-stub.js --alias:@hugeicons/core-free-icons=./src/icons-stub.js --define:process.env.NODE_ENV='\"production\"' --outfile=../../assets/home.min.js"
+    "build": "esbuild src/home.jsx --bundle --minify --format=iife --target=es2020,safari15 --jsx=automatic --alias:react=preact/compat --alias:react-dom=preact/compat --alias:react/jsx-runtime=preact/jsx-runtime --alias:@hugeicons/react=./src/icons-stub.js --alias:@hugeicons/core-free-icons=./src/icons-stub.js --define:process.env.NODE_ENV='\"production\"' --outfile=../../assets/home.min.js && esbuild src/inner.js --bundle --minify --format=iife --target=es2020,safari15 --outfile=../../assets/inner.min.js"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

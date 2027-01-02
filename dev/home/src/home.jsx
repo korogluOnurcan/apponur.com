@@ -36,8 +36,8 @@ const draw = () => {
   bar.classList.toggle('room-open', pos.p > 0.62 && !bar.classList.contains('solid'));
   // While the gold rim passes behind the links they step aside.
   bar.classList.toggle('nav-off', pos.p > 0.1 && pos.p < 0.62 && innerWidth > 860);
-  // On a phone the keyhole grows over the words, so they leave first.
-  copy.style.opacity = innerWidth <= 860 && innerWidth < innerHeight ? Math.max(0, 1 - pos.p / 0.12) : '';
+  // The keyhole grows over the words, so they leave before its rim reaches them.
+  copy.style.opacity = Math.max(0, 1 - pos.p / 0.12);
   ask.inert = !open;
   copy.inert = open;
 };
@@ -260,13 +260,11 @@ if (!reduced) {
 }
 
 /* ---------- the study pages: React Bits FlowingMenu over the same links ---------- */
-const menu = $('#study-menu');
-if (!reduced && matchMedia('(hover: hover) and (min-width: 861px)').matches) {
-  const items = $$('a', menu).map(a => ({ link: a.getAttribute('href'), text: $('b', a).textContent, meta: $('span', a).textContent, marquee: $('b', a).textContent }));
-  menu.style.minHeight = menu.offsetHeight + 'px';
-  menu.textContent = '';
-  render(<FlowingMenu items={items} align="left" intro={false} speed={70} magnet={0} textColor="#16284A" bgColor="transparent" marqueeBgColor="#C92A36" marqueeTextColor="#FFFFFF" borderColor="rgba(22,40,74,.25)" ariaLabel={$('#sth').textContent} />, menu);
-  menu.style.minHeight = '';
-}
+if (!reduced && matchMedia('(hover: hover) and (min-width: 861px)').matches) $$('.group').forEach(group => {
+  const list = $('.study-list', group), box = document.createElement('div');
+  const items = $$('a', list).map(a => ({ link: a.getAttribute('href'), text: $('b', a).textContent, meta: $('span', a).textContent, marquee: $('b', a).textContent }));
+  list.replaceWith(box);
+  render(<FlowingMenu items={items} align="left" intro={false} speed={70} magnet={0} textColor="#16284A" bgColor="transparent" marqueeBgColor="#C92A36" marqueeTextColor="#FFFFFF" borderColor="rgba(22,40,74,.25)" ariaLabel={$('h3', group).textContent} />, box);
+});
 
 addEventListener('load', () => ScrollTrigger.refresh());

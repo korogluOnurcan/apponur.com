@@ -2,6 +2,7 @@
 // The home and guide pages have separate English (/) and Spanish (/es/) URLs.
 // Privacy, terms and support hold both languages on one URL and switch in place.
 // Order for those pages: ?lang=es|en in the URL, then the visitor's last choice, then the browser language.
+document.documentElement.classList.add("js");
 (function () {
   function stored() { try { return localStorage.getItem("lang"); } catch (e) { return null; } }
   function store(l) { try { localStorage.setItem("lang", l); } catch (e) {} }
@@ -55,7 +56,7 @@
 // On a phone the links sit behind a menu button; without this script they stay a row that scrolls sideways.
 document.addEventListener("DOMContentLoaded", function () {
   var top = document.querySelector(".top"), nav = top && top.querySelector("nav");
-  if (!nav) return;
+  if (!nav || !nav.querySelector(".menu")) return;
   var b = document.createElement("button");
   b.type = "button";
   b.className = "menu-btn";
@@ -68,4 +69,14 @@ document.addEventListener("DOMContentLoaded", function () {
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
   top.insertBefore(b, nav);
   top.classList.add("has-menu");
+  nav.setAttribute("data-lenis-prevent", "");
+  // One category open at a time; a click outside or Escape closes it.
+  var menus = nav.querySelectorAll(".menu");
+  function shut(but) { menus.forEach(function (m) { if (m !== but) m.open = false; }); }
+  menus.forEach(function (m) { m.addEventListener("toggle", function () { if (m.open) shut(m); }); });
+  document.addEventListener("click", function (e) { if (!e.target.closest(".menu") || e.target.closest(".menu a")) shut(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var open = nav.querySelector(".menu[open]"); shut(); if (open) open.firstElementChild.focus();
+  });
 });

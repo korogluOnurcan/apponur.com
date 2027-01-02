@@ -208,15 +208,10 @@ html:not(.motion) .ask-act{display:none}
 .today-n{margin:18px 0 0;font-size:15px;color:#C6D2EA}
 html:not(.motion) .today-a{display:block}html:not(.motion) .today button{display:none}
 #study-menu{margin:clamp(40px,5vw,76px) 0 0}
-.study-list{list-style:none;margin:0;padding:0}
-.study-list li{border-top:1px solid rgba(22,40,74,.25)}
-.study-list a{display:flex;justify-content:space-between;align-items:center;gap:6px 24px;flex-wrap:wrap;text-decoration:none;padding:0 var(--gut);min-height:clamp(74px,7.4vw,112px)}
-.study-list b{font-weight:600;font-stretch:106%;font-size:clamp(24px,3.3vw,50px);letter-spacing:-.03em;line-height:1.1}
-.study-list span{font-size:16px;color:#3F4E6B}
-.flowing-menu .flowing-menu__item{min-height:clamp(74px,7.4vw,112px)}
-.flowing-menu .flowing-menu__link{padding:0 var(--gut)}
-.flowing-menu .flowing-menu__label{font-weight:600;font-stretch:106%;font-size:clamp(24px,3.3vw,50px);letter-spacing:-.03em}
-.flowing-menu .flowing-menu__part-text{font-weight:600;font-stretch:106%;font-size:clamp(24px,3.3vw,50px);letter-spacing:-.03em}
+.flowing-menu .flowing-menu__item{min-height:clamp(70px,6vw,92px)}
+.flowing-menu .flowing-menu__link{padding:0 var(--gut) 0 0}
+.flowing-menu .flowing-menu__label{font-weight:600;font-stretch:106%;font-size:clamp(24px,2.7vw,42px);letter-spacing:-.03em}
+.flowing-menu .flowing-menu__part-text{font-weight:600;font-stretch:106%;font-size:clamp(24px,2.7vw,42px);letter-spacing:-.03em}
 .flowing-menu .flowing-menu__meta{font-size:16px;opacity:1;color:#3F4E6B}
 .flowing-menu .flowing-menu__index{display:none}
 .flowing-menu[data-align=left] .flowing-menu__link{grid-template-columns:1fr auto}
@@ -276,13 +271,11 @@ html:not(.motion) .today-a{display:block}html:not(.motion) .today button{display
   .showcase{grid-template-columns:1fr;gap:calc(64px + 20vw);margin-top:72px}
   .lady img{top:-13%}
   .piece h3{margin-top:max(56px,11vw)}
-  .top:not(.has-menu) nav .navlink{display:none}
   .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--gut);scrollbar-width:none}
   .rail::-webkit-scrollbar{display:none}
   .rail li{flex:none;width:min(74vw,340px);scroll-snap-align:start}
   .halves{grid-template-columns:1fr}.half{grid-row:auto;grid-template-rows:none}
   .ask-us{grid-template-columns:1fr}.ask-head{position:static}
-  .study-list a,.flowing-menu .flowing-menu__link{align-content:center}
   .flowing-menu .flowing-menu__end{display:none}
   .write .mail{white-space:nowrap}
 }
